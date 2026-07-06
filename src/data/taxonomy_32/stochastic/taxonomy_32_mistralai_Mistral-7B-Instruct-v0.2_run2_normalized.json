@@ -1,0 +1,253 @@
+{
+  "intents": [
+    {
+      "intent_name": "MoodBoost",
+      "intent_name_canon": "mood boost",
+      "definition": "Listening to music to enhance positive emotions.",
+      "examples": [
+        "Happy",
+        "Energetic"
+      ]
+    },
+    {
+      "intent_name": "FocusImprovement",
+      "intent_name_canon": "focus improvement",
+      "definition": "Listening to music to improve concentration.",
+      "examples": [
+        "Classical",
+        "Ambient"
+      ]
+    },
+    {
+      "intent_name": "MotivationBoost",
+      "intent_name_canon": "motivation boost",
+      "definition": "Listening to music to increase motivation.",
+      "examples": [
+        "Powerful",
+        "Inspirational"
+      ]
+    },
+    {
+      "intent_name": "Relaxation",
+      "intent_name_canon": "relaxation",
+      "definition": "Listening to music to reduce stress and promote relaxation.",
+      "examples": [
+        "Calm",
+        "Soothing"
+      ]
+    },
+    {
+      "intent_name": "MoodRepair",
+      "intent_name_canon": "mood repair",
+      "definition": "Listening to music to repair negative emotions.",
+      "examples": [
+        "Sad",
+        "Healing"
+      ]
+    },
+    {
+      "intent_name": "IdentityExpression",
+      "intent_name_canon": "identity expression",
+      "definition": "Listening to music to express personal identity.",
+      "examples": [
+        "Alternative",
+        "Indie"
+      ]
+    },
+    {
+      "intent_name": "MemoryRecall",
+      "intent_name_canon": "memory recall",
+      "definition": "Listening to music to recall memories.",
+      "examples": [
+        "Nostalgic",
+        "Familiar"
+      ]
+    },
+    {
+      "intent_name": "CreativityBoost",
+      "intent_name_canon": "creativity boost",
+      "definition": "Listening to music to boost creativity.",
+      "examples": [
+        "Innovative",
+        "Experimental"
+      ]
+    },
+    {
+      "intent_name": "SocialConnection",
+      "intent_name_canon": "social connection",
+      "definition": "Listening to music to connect with others.",
+      "examples": [
+        "SharedExperience",
+        "Community"
+      ]
+    },
+    {
+      "intent_name": "ArousalIncrease",
+      "intent_name_canon": "arousal increase",
+      "definition": "Listening to music to increase arousal.",
+      "examples": [
+        "Exciting",
+        "Intense"
+      ]
+    },
+    {
+      "intent_name": "ArousalDecrease",
+      "intent_name_canon": "arousal decrease",
+      "definition": "Listening to music to decrease arousal.",
+      "examples": [
+        "Calming",
+        "Relaxing"
+      ]
+    },
+    {
+      "intent_name": "MoodSynchronization",
+      "intent_name_canon": "mood synchronization",
+      "definition": "Listening to music to synchronize moods.",
+      "examples": [
+        "EmotionalConnection",
+        "Empathy"
+      ]
+    },
+    {
+      "intent_name": "MotivationSustainment",
+      "intent_name_canon": "motivation sustainment",
+      "definition": "Listening to music to sustain motivation.",
+      "examples": [
+        "Consistent",
+        "Persistent"
+      ]
+    },
+    {
+      "intent_name": "EmotionalCatharsis",
+      "intent_name_canon": "emotional catharsis",
+      "definition": "Listening to music to release emotional tension.",
+      "examples": [
+        "Expressive",
+        "Cathartic"
+      ]
+    },
+    {
+      "intent_name": "MoodEnhancement",
+      "intent_name_canon": "mood enhancement",
+      "definition": "Listening to music to enhance existing mood.",
+      "examples": [
+        "EnhanceHappiness",
+        "AmplifyExcitement"
+      ]
+    },
+    {
+      "intent_name": "MoodTransition",
+      "intent_name_canon": "mood transition",
+      "definition": "Listening to music to transition between moods.",
+      "examples": [
+        "MoodShift",
+        "TransitionEmotion"
+      ]
+    },
+    {
+      "intent_name": "MoodStabilization",
+      "intent_name_canon": "mood stabilization",
+      "definition": "Listening to music to stabilize mood.",
+      "examples": [
+        "ConsistentEmotion",
+        "StableMood"
+      ]
+    },
+    {
+      "intent_name": "MoodDiversification",
+      "intent_name_canon": "mood diversification",
+      "definition": "Listening to music to experience a range of moods.",
+      "examples": [
+        "Variety",
+        "DiverseEmotions"
+      ]
+    },
+    {
+      "intent_name": "MoodElevation",
+      "intent_name_canon": "mood elevation",
+      "definition": "Listening to music to elevate mood to a higher level.",
+      "examples": [
+        "ElevatedEmotion",
+        "Euphoria"
+      ]
+    },
+    {
+      "intent_name": "placeholder_1",
+      "intent_name_canon": "placeholder_1",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_2",
+      "intent_name_canon": "placeholder_2",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_3",
+      "intent_name_canon": "placeholder_3",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_4",
+      "intent_name_canon": "placeholder_4",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_5",
+      "intent_name_canon": "placeholder_5",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_6",
+      "intent_name_canon": "placeholder_6",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_7",
+      "intent_name_canon": "placeholder_7",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_8",
+      "intent_name_canon": "placeholder_8",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_9",
+      "intent_name_canon": "placeholder_9",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_10",
+      "intent_name_canon": "placeholder_10",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_11",
+      "intent_name_canon": "placeholder_11",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_12",
+      "intent_name_canon": "placeholder_12",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_13",
+      "intent_name_canon": "placeholder_13",
+      "definition": "",
+      "examples": []
+    }
+  ]
+}

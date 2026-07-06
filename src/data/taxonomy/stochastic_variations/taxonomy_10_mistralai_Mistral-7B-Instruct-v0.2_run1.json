@@ -1,0 +1,84 @@
+{
+  "intents": [
+    {
+      "intent_name": "MoodBoost",
+      "definition": "Listening to music to enhance positive emotions and improve mood.",
+      "examples": [
+        "Happy music",
+        "Uplifting playlist"
+      ]
+    },
+    {
+      "intent_name": "FocusEnhance",
+      "definition": "Listening to music to improve concentration and enhance cognitive performance.",
+      "examples": [
+        "Classical music",
+        "Instrumental playlist"
+      ]
+    },
+    {
+      "intent_name": "SocialConnection",
+      "definition": "Listening to music with others to strengthen relationships and create shared experiences.",
+      "examples": [
+        "Group listening session",
+        "Collaborative playlist"
+      ]
+    },
+    {
+      "intent_name": "IdentityExpression",
+      "definition": "Listening to music to express personal identity and individuality.",
+      "examples": [
+        "Genre-specific playlist",
+        "Artist-focused playlist"
+      ]
+    },
+    {
+      "intent_name": "MotivationBoost",
+      "definition": "Listening to music to increase motivation and productivity.",
+      "examples": [
+        "Energetic music",
+        "Motivational playlist"
+      ]
+    },
+    {
+      "intent_name": "ArousalModulation",
+      "definition": "Listening to music to manage arousal levels and regulate emotions.",
+      "examples": [
+        "Calming music",
+        "Relaxation playlist"
+      ]
+    },
+    {
+      "intent_name": "NostalgiaEvocation",
+      "definition": "Listening to music to evoke fond memories and feelings of nostalgia.",
+      "examples": [
+        "Oldies playlist",
+        "Memories mix"
+      ]
+    },
+    {
+      "intent_name": "EmotionRegulation",
+      "definition": "Listening to music to manage and cope with negative emotions.",
+      "examples": [
+        "Sad music",
+        "Healing playlist"
+      ]
+    },
+    {
+      "intent_name": "MoodRepair",
+      "definition": "Listening to music to recover from negative emotions and improve mood.",
+      "examples": [
+        "Cheerful music",
+        "Mood-lifting playlist"
+      ]
+    },
+    {
+      "intent_name": "CreativityBoost",
+      "definition": "Listening to music to stimulate creativity and inspire new ideas.",
+      "examples": [
+        "Experimental music",
+        "Inspiring playlist"
+      ]
+    }
+  ]
+}

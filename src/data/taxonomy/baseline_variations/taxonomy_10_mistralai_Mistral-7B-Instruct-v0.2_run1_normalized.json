@@ -1,0 +1,94 @@
+{
+  "intents": [
+    {
+      "intent_name": "MoodBoost",
+      "intent_name_canon": "mood boost",
+      "definition": "Listening to music to enhance positive emotions and improve mood.",
+      "examples": [
+        "Happy music",
+        "Upbeat playlist"
+      ]
+    },
+    {
+      "intent_name": "FocusEnhancement",
+      "intent_name_canon": "focus enhancement",
+      "definition": "Listening to music to improve concentration and reduce distractions.",
+      "examples": [
+        "Classical music",
+        "Instrumental playlist"
+      ]
+    },
+    {
+      "intent_name": "MotivationBoost",
+      "intent_name_canon": "motivation boost",
+      "definition": "Listening to music to increase motivation and energy.",
+      "examples": [
+        "Power music",
+        "Energetic playlist"
+      ]
+    },
+    {
+      "intent_name": "IdentityExpression",
+      "intent_name_canon": "identity expression",
+      "definition": "Listening to music to express or explore personal identity.",
+      "examples": [
+        "Genre-specific playlist",
+        "Music from childhood"
+      ]
+    },
+    {
+      "intent_name": "EmotionRegulation",
+      "intent_name_canon": "emotion regulation",
+      "definition": "Listening to music to manage and regulate emotions.",
+      "examples": [
+        "Calming music",
+        "Relaxing playlist"
+      ]
+    },
+    {
+      "intent_name": "SocialConnection",
+      "intent_name_canon": "social connection",
+      "definition": "Listening to music to facilitate social connections and interactions.",
+      "examples": [
+        "Shared playlists",
+        "Music during gatherings"
+      ]
+    },
+    {
+      "intent_name": "MoodRepair",
+      "intent_name_canon": "mood repair",
+      "definition": "Listening to music to repair or improve a negative mood.",
+      "examples": [
+        "Sad music",
+        "Healing playlist"
+      ]
+    },
+    {
+      "intent_name": "ArousalModulation",
+      "intent_name_canon": "arousal modulation",
+      "definition": "Listening to music to increase or decrease arousal levels.",
+      "examples": [
+        "Relaxing music",
+        "Exciting playlist"
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "intent_name_canon": "nostalgia",
+      "definition": "Listening to music to evoke fond memories and feelings of nostalgia.",
+      "examples": [
+        "Oldies playlist",
+        "Music from past experiences"
+      ]
+    },
+    {
+      "intent_name": "CreativityBoost",
+      "intent_name_canon": "creativity boost",
+      "definition": "Listening to music to stimulate creativity and inspiration.",
+      "examples": [
+        "Inspiring music",
+        "Creative playlist"
+      ]
+    }
+  ]
+}

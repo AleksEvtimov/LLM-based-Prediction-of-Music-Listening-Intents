@@ -1,0 +1,292 @@
+{
+  "intents": [
+    {
+      "intent_name": "Anxiety Relief",
+      "intent_name_canon": "anxiety relief",
+      "definition": "Music intended to reduce feelings of anxiety and stress.",
+      "examples": [
+        "calm music for stress relief",
+        "soothing music for anxiety"
+      ]
+    },
+    {
+      "intent_name": "Calm Focus",
+      "intent_name_canon": "calm focus",
+      "definition": "Music intended to promote relaxation and concentration.",
+      "examples": [
+        "relaxing music for focus",
+        "music for calm concentration"
+      ]
+    },
+    {
+      "intent_name": "Catharsis",
+      "intent_name_canon": "catharsis",
+      "definition": "Music intended to express and release strong emotions.",
+      "examples": [
+        "emotional music for release",
+        "music for emotional expression"
+      ]
+    },
+    {
+      "intent_name": "Cognitive Boost",
+      "intent_name_canon": "cognitive boost",
+      "definition": "Music intended to enhance mental clarity and focus.",
+      "examples": [
+        "upbeat music for productivity",
+        "music for mental clarity"
+      ]
+    },
+    {
+      "intent_name": "Confidence Boost",
+      "intent_name_canon": "confidence boost",
+      "definition": "Music intended to increase self-confidence and motivation.",
+      "examples": [
+        "motivational music for confidence",
+        "music for self-confidence"
+      ]
+    },
+    {
+      "intent_name": "Energy Boost",
+      "intent_name_canon": "energy boost",
+      "definition": "Music intended to increase energy and alertness.",
+      "examples": [
+        "upbeat music for energy",
+        "music for morning motivation"
+      ]
+    },
+    {
+      "intent_name": "Escape",
+      "intent_name_canon": "escape",
+      "definition": "Music intended to provide a mental escape from daily life.",
+      "examples": [
+        "music for escapism",
+        "relaxing music for escape"
+      ]
+    },
+    {
+      "intent_name": "Exploration",
+      "intent_name_canon": "exploration",
+      "definition": "Music intended to spark curiosity and exploration.",
+      "examples": [
+        "discovery music for exploration",
+        "music for discovery"
+      ]
+    },
+    {
+      "intent_name": "Focus Enhancement",
+      "intent_name_canon": "focus enhancement",
+      "definition": "Music intended to improve concentration and focus.",
+      "examples": [
+        "music for focus and productivity",
+        "concentration music for studying"
+      ]
+    },
+    {
+      "intent_name": "Fun",
+      "intent_name_canon": "fun",
+      "definition": "Music intended to create a lighthearted and playful atmosphere.",
+      "examples": [
+        "upbeat music for fun",
+        "music for a good time"
+      ]
+    },
+    {
+      "intent_name": "Inspiration",
+      "intent_name_canon": "inspiration",
+      "definition": "Music intended to inspire creativity and imagination.",
+      "examples": [
+        "inspirational music for creativity",
+        "music for inspiration"
+      ]
+    },
+    {
+      "intent_name": "Mood Boost",
+      "intent_name_canon": "mood boost",
+      "definition": "Music intended to improve and stabilize mood.",
+      "examples": [
+        "happy music for mood boost",
+        "music for a good mood"
+      ]
+    },
+    {
+      "intent_name": "Motivation",
+      "intent_name_canon": "motivation",
+      "definition": "Music intended to increase motivation and drive.",
+      "examples": [
+        "motivational music for exercise",
+        "music for motivation"
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "intent_name_canon": "nostalgia",
+      "definition": "Music intended to evoke memories and nostalgia.",
+      "examples": [
+        "music for nostalgia",
+        "retro music for nostalgia"
+      ]
+    },
+    {
+      "intent_name": "Relaxation",
+      "intent_name_canon": "relaxation",
+      "definition": "Music intended to reduce physical and mental tension.",
+      "examples": [
+        "relaxing music for sleep",
+        "music for relaxation"
+      ]
+    },
+    {
+      "intent_name": "Self-Discovery",
+      "intent_name_canon": "self-discovery",
+      "definition": "Music intended to facilitate self-reflection and introspection.",
+      "examples": [
+        "music for self-discovery",
+        "reflective music for introspection"
+      ]
+    },
+    {
+      "intent_name": "Social Connection",
+      "intent_name_canon": "social connection",
+      "definition": "Music intended to facilitate social bonding and connection.",
+      "examples": [
+        "music for social connection",
+        "party music for socializing"
+      ]
+    },
+    {
+      "intent_name": "Stress Relief",
+      "intent_name_canon": "stress relief",
+      "definition": "Music intended to reduce feelings of stress and anxiety.",
+      "examples": [
+        "calm music for stress relief",
+        "music for stress reduction"
+      ]
+    },
+    {
+      "intent_name": "Upliftment",
+      "intent_name_canon": "upliftment",
+      "definition": "Music intended to improve and stabilize mood.",
+      "examples": [
+        "uplifting music for mood",
+        "music for upliftment"
+      ]
+    },
+    {
+      "intent_name": "Workout",
+      "intent_name_canon": "workout",
+      "definition": "Music intended to enhance physical performance and motivation during exercise.",
+      "examples": [
+        "workout music for exercise",
+        "music for physical activity"
+      ]
+    },
+    {
+      "intent_name": "Calmness",
+      "intent_name_canon": "calmness",
+      "definition": "Music intended to promote a state of calmness and serenity.",
+      "examples": [
+        "calm music for relaxation",
+        "soothing music for calmness"
+      ]
+    },
+    {
+      "intent_name": "Cathartic Release",
+      "intent_name_canon": "cathartic release",
+      "definition": "Music intended to express and release strong emotions.",
+      "examples": [
+        "emotional music for release",
+        "music for emotional expression"
+      ]
+    },
+    {
+      "intent_name": "Clarity",
+      "intent_name_canon": "clarity",
+      "definition": "Music intended to promote mental clarity and focus.",
+      "examples": [
+        "clear music for focus",
+        "music for mental clarity"
+      ]
+    },
+    {
+      "intent_name": "Confidence",
+      "intent_name_canon": "confidence",
+      "definition": "Music intended to increase self-confidence and motivation.",
+      "examples": [
+        "motivational music for confidence",
+        "music for self-confidence"
+      ]
+    },
+    {
+      "intent_name": "Energy",
+      "intent_name_canon": "energy",
+      "definition": "Music intended to increase energy and alertness.",
+      "examples": [
+        "upbeat music for energy",
+        "music for morning motivation"
+      ]
+    },
+    {
+      "intent_name": "Escape Reality",
+      "intent_name_canon": "escape reality",
+      "definition": "Music intended to provide a mental escape from daily life.",
+      "examples": [
+        "music for escapism",
+        "relaxing music for escape"
+      ]
+    },
+    {
+      "intent_name": "Exploratory",
+      "intent_name_canon": "exploratory",
+      "definition": "Music intended to spark curiosity and exploration.",
+      "examples": [
+        "discovery music for exploration",
+        "music for discovery"
+      ]
+    },
+    {
+      "intent_name": "Fun and Playful",
+      "intent_name_canon": "fun and playful",
+      "definition": "Music intended to create a lighthearted and playful atmosphere.",
+      "examples": [
+        "upbeat music for fun",
+        "music for a good time"
+      ]
+    },
+    {
+      "intent_name": "Inspiration and Creativity",
+      "intent_name_canon": "inspiration and creativity",
+      "definition": "Music intended to inspire creativity and imagination.",
+      "examples": [
+        "inspirational music for creativity",
+        "music for inspiration"
+      ]
+    },
+    {
+      "intent_name": "Mood Stabilization",
+      "intent_name_canon": "mood stabilization",
+      "definition": "Music intended to improve and stabilize mood.",
+      "examples": [
+        "happy music for mood boost",
+        "music for a good mood"
+      ]
+    },
+    {
+      "intent_name": "Motivational Drive",
+      "intent_name_canon": "motivational drive",
+      "definition": "Music intended to increase motivation and drive.",
+      "examples": [
+        "motivational music for exercise",
+        "music for motivation"
+      ]
+    },
+    {
+      "intent_name": "Nostalgic Memories",
+      "intent_name_canon": "nostalgic memories",
+      "definition": "Music intended to evoke memories and nostalgia.",
+      "examples": [
+        "music for nostalgia",
+        "retro music for nostalgia"
+      ]
+    }
+  ]
+}

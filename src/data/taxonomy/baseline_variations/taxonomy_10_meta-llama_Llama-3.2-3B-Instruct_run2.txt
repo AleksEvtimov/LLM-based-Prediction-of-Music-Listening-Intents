@@ -1,0 +1,54 @@
+{
+  "intents": [
+    {
+      "intent_name": "Mood Boost",
+      "definition": "Seeking to improve one's current mood or emotional state.",
+      "examples": ["Upbeat music", "Happy memories"]
+    },
+    {
+      "intent_name": "Focus Flow",
+      "definition": "Creating a state of heightened concentration and productivity.",
+      "examples": ["Instrumental music", "Nature sounds"]
+    },
+    {
+      "intent_name": "Relaxation",
+      "definition": "Reducing stress and promoting relaxation.",
+      "examples": ["Calming music", "White noise"]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "definition": "Indulging in sentimental memories and emotions.",
+      "examples": ["Childhood songs", "Old favorites"]
+    },
+    {
+      "intent_name": "Energy Boost",
+      "definition": "Increasing energy and motivation.",
+      "examples": ["Upbeat playlists", "Energizing beats"]
+    },
+    {
+      "intent_name": "Calm Focus",
+      "definition": "Achieving a state of calm concentration.",
+      "examples": ["Instrumental tracks", "Meditative music"]
+    },
+    {
+      "intent_name": "Social Bonding",
+      "definition": "Creating a sense of connection with others.",
+      "examples": ["Group playlists", "Collaborative music"]
+    },
+    {
+      "intent_name": "Emotional Release",
+      "definition": "Expressing and processing emotions.",
+      "examples": ["Power ballads", "Emotional lyrics"]
+    },
+    {
+      "intent_name": "Identity Expression",
+      "definition": "Exploring and expressing one's personality.",
+      "examples": ["Personal playlists", "Genre-bending music"]
+    },
+    {
+      "intent_name": "Mood Repair",
+      "definition": "Recovering from a negative emotional state.",
+      "examples": ["Comfort music", "Uplifting anthems"]
+    }
+  ]
+}

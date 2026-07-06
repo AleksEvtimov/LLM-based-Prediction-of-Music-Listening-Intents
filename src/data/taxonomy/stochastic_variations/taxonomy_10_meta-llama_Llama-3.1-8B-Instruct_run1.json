@@ -1,0 +1,92 @@
+{
+  "intents": [
+    {
+      "intent_name": "EmotionRegulation",
+      "definition": "To manage and regulate one's emotions through music.",
+      "examples": [
+        "calm down with music",
+        "mood booster"
+      ]
+    },
+    {
+      "intent_name": "MotivationBoost",
+      "definition": "To increase motivation and energy through music.",
+      "examples": [
+        "get pumped up",
+        "morning motivation"
+      ]
+    },
+    {
+      "intent_name": "FocusEnhance",
+      "definition": "To improve concentration and focus through music.",
+      "examples": [
+        "study music",
+        "concentration aid"
+      ]
+    },
+    {
+      "intent_name": "SocialBonding",
+      "definition": "To connect with others through shared musical experiences.",
+      "examples": [
+        "dance party",
+        "shared playlist"
+      ]
+    },
+    {
+      "intent_name": "MemoryNostalgia",
+      "definition": "To evoke memories and nostalgia through music.",
+      "examples": [
+        "throwback playlist",
+        "childhood memories"
+      ]
+    },
+    {
+      "intent_name": "Relaxation",
+      "definition": "To relax and reduce stress through music.",
+      "examples": [
+        "meditation music",
+        "stress relief"
+      ]
+    },
+    {
+      "intent_name": "CognitiveStimulation",
+      "definition": "To engage and stimulate the mind through music.",
+      "examples": [
+        "brain training",
+        "learning aid"
+      ]
+    },
+    {
+      "intent_name": "IdentityExpression",
+      "definition": "To express and explore one's identity through music.",
+      "examples": [
+        "self-expression",
+        "personal style"
+      ]
+    },
+    {
+      "intent_name": "MoodRepair",
+      "definition": "To repair and improve one's mood through music.",
+      "examples": [
+        "mood lift",
+        "sadness relief"
+      ]
+    },
+    {
+      "intent_name": "ArousalRegulation",
+      "definition": "To control and regulate one's level of arousal through music.",
+      "examples": [
+        "energy boost",
+        "calm down"
+      ]
+    },
+    {
+      "intent_name": "EscapeMechanism",
+      "definition": "To temporarily escape from reality through music.",
+      "examples": [
+        "get away",
+        "mental escape"
+      ]
+    }
+  ]
+}

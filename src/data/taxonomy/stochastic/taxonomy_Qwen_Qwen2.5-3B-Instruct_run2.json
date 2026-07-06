@@ -1,0 +1,84 @@
+{
+  "intents": [
+    {
+      "intent_name": "Regulate Mood",
+      "definition": "The act of using music to manage and adjust one's emotional state.",
+      "examples": [
+        "Listening to calming songs to feel less anxious.",
+        "Playing upbeat tracks to boost energy levels."
+      ]
+    },
+    {
+      "intent_name": "Motivate Action",
+      "definition": "Using music to inspire and energize oneself for tasks or activities.",
+      "examples": [
+        "Playing motivational songs before a workout session.",
+        "Listening to inspiring tunes to get through a tough day at work."
+      ]
+    },
+    {
+      "intent_name": "Enhance Focus",
+      "definition": "Utilizing music to concentrate and stay attentive during specific tasks.",
+      "examples": [
+        "Listening to instrumental music while studying.",
+        "Playing soft background music during a work meeting."
+      ]
+    },
+    {
+      "intent_name": "Cognitive Stimulation",
+      "definition": "Engaging with music to improve cognitive functions such as memory and problem-solving.",
+      "examples": [
+        "Listening to classical music to enhance memory recall.",
+        "Playing jazz to stimulate creative thinking."
+      ]
+    },
+    {
+      "intent_name": "Identity Exploration",
+      "definition": "Exploring one's sense of self through music, often related to cultural or personal identity.",
+      "examples": [
+        "Listening to diverse genres to understand different cultures.",
+        "Choosing playlists based on personal life events."
+      ]
+    },
+    {
+      "intent_name": "Social Bonding",
+      "definition": "Using music to connect and bond with others, fostering social relationships.",
+      "examples": [
+        "Sharing favorite songs with friends to strengthen friendships.",
+        "Attending concerts or parties to meet new people."
+      ]
+    },
+    {
+      "intent_name": "Nostalgia Trigger",
+      "definition": "Using music to evoke memories and feelings from past experiences.",
+      "examples": [
+        "Listening to old favorites to reminisce about past times.",
+        "Playing songs from childhood to feel connected to younger years."
+      ]
+    },
+    {
+      "intent_name": "Emotional Release",
+      "definition": "Expressing and processing emotions through music, often in a cathartic way.",
+      "examples": [
+        "Listening to sad songs to process difficult emotions.",
+        "Playing loud music to release stress and tension."
+      ]
+    },
+    {
+      "intent_name": "Arousal Enhancement",
+      "definition": "Using music to increase excitement and arousal, often for physical activities or social gatherings.",
+      "examples": [
+        "Playing energetic music before a dance party.",
+        "Listening to fast-paced songs to feel more alive during workouts."
+      ]
+    },
+    {
+      "intent_name": "Cognitive Stimulation",
+      "definition": "Engaging with music to improve cognitive functions such as memory and problem-solving.",
+      "examples": [
+        "Listening to classical music to enhance memory recall.",
+        "Playing jazz to stimulate creative thinking."
+      ]
+    }
+  ]
+}

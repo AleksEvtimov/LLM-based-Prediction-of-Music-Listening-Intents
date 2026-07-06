@@ -1,0 +1,94 @@
+{
+  "intents": [
+    {
+      "intent_name": "EmotionRegulation",
+      "intent_name_canon": "emotion regulation",
+      "definition": "To manage and regulate one's emotions through music.",
+      "examples": [
+        "calm down with music",
+        "mood booster"
+      ]
+    },
+    {
+      "intent_name": "MotivationBoost",
+      "intent_name_canon": "motivation boost",
+      "definition": "To increase motivation and energy through music.",
+      "examples": [
+        "get pumped up",
+        "morning motivation"
+      ]
+    },
+    {
+      "intent_name": "FocusEnhance",
+      "intent_name_canon": "focus enhance",
+      "definition": "To improve concentration and focus through music.",
+      "examples": [
+        "study music",
+        "concentration aid"
+      ]
+    },
+    {
+      "intent_name": "SocialBonding",
+      "intent_name_canon": "social bonding",
+      "definition": "To connect with others through shared musical experiences.",
+      "examples": [
+        "dance party",
+        "shared playlist"
+      ]
+    },
+    {
+      "intent_name": "MemoryNostalgia",
+      "intent_name_canon": "memory nostalgia",
+      "definition": "To evoke memories and nostalgia through music.",
+      "examples": [
+        "throwback playlist",
+        "childhood memories"
+      ]
+    },
+    {
+      "intent_name": "Relaxation",
+      "intent_name_canon": "relaxation",
+      "definition": "To relax and reduce stress through music.",
+      "examples": [
+        "meditation music",
+        "stress relief"
+      ]
+    },
+    {
+      "intent_name": "CognitiveStimulation",
+      "intent_name_canon": "cognitive stimulation",
+      "definition": "To engage and stimulate the mind through music.",
+      "examples": [
+        "brain training",
+        "learning aid"
+      ]
+    },
+    {
+      "intent_name": "IdentityExpression",
+      "intent_name_canon": "identity expression",
+      "definition": "To express and explore one's identity through music.",
+      "examples": [
+        "self-expression",
+        "personal style"
+      ]
+    },
+    {
+      "intent_name": "MoodRepair",
+      "intent_name_canon": "mood repair",
+      "definition": "To repair and improve one's mood through music.",
+      "examples": [
+        "mood lift",
+        "sadness relief"
+      ]
+    },
+    {
+      "intent_name": "ArousalRegulation",
+      "intent_name_canon": "arousal regulation",
+      "definition": "To control and regulate one's level of arousal through music.",
+      "examples": [
+        "energy boost",
+        "calm down"
+      ]
+    }
+  ]
+}

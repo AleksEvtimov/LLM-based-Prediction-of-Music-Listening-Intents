@@ -1,0 +1,84 @@
+{
+  "intents": [
+    {
+      "intent_name": "Emotional Release",
+      "definition": "To express and release strong emotions through music.",
+      "examples": [
+        "I'm feeling sad and need to cry.",
+        "I'm angry and need to let it out."
+      ]
+    },
+    {
+      "intent_name": "Motivation Boost",
+      "definition": "To increase motivation and energy through music.",
+      "examples": [
+        "I need to get pumped up for a workout.",
+        "I'm feeling stuck and need a motivation boost."
+      ]
+    },
+    {
+      "intent_name": "Memory Recall",
+      "definition": "To recall and reminisce about past memories through music.",
+      "examples": [
+        "I want to remember my childhood.",
+        "I'm feeling nostalgic for my college days."
+      ]
+    },
+    {
+      "intent_name": "Focus Enhancement",
+      "definition": "To improve concentration and focus through music.",
+      "examples": [
+        "I need to study for an exam.",
+        "I'm trying to write a creative piece."
+      ]
+    },
+    {
+      "intent_name": "Social Connection",
+      "definition": "To connect with others through shared musical experiences.",
+      "examples": [
+        "I want to bond with my friends.",
+        "I'm feeling lonely and need to connect with someone."
+      ]
+    },
+    {
+      "intent_name": "Relaxation",
+      "definition": "To reduce stress and anxiety through calming music.",
+      "examples": [
+        "I'm feeling overwhelmed and need to relax.",
+        "I'm trying to fall asleep."
+      ]
+    },
+    {
+      "intent_name": "Catharsis",
+      "definition": "To purge negative emotions through intense music.",
+      "examples": [
+        "I'm feeling frustrated and need to let it out.",
+        "I'm going through a tough breakup."
+      ]
+    },
+    {
+      "intent_name": "Mood Enhancement",
+      "definition": "To improve one's current mood through music.",
+      "examples": [
+        "I'm feeling down and need a pick-me-up.",
+        "I want to feel happy and uplifted."
+      ]
+    },
+    {
+      "intent_name": "Identity Expression",
+      "definition": "To express and explore one's personality through music.",
+      "examples": [
+        "I want to discover my musical tastes.",
+        "I'm trying to find my style."
+      ]
+    },
+    {
+      "intent_name": "Escape",
+      "definition": "To temporarily escape from reality through music.",
+      "examples": [
+        "I need a break from my daily routine.",
+        "I'm feeling overwhelmed and need to escape."
+      ]
+    }
+  ]
+}

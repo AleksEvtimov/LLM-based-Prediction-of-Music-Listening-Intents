@@ -1,0 +1,94 @@
+{
+  "intents": [
+    {
+      "intent_name": "MoodBoost",
+      "intent_name_canon": "mood boost",
+      "definition": "Listening to music to enhance positive emotions and improve mood.",
+      "examples": [
+        "Cheer up",
+        "Feel happy"
+      ]
+    },
+    {
+      "intent_name": "FocusImprovement",
+      "intent_name_canon": "focus improvement",
+      "definition": "Listening to music to enhance concentration and improve focus.",
+      "examples": [
+        "Study music",
+        "Work music"
+      ]
+    },
+    {
+      "intent_name": "MotivationBoost",
+      "intent_name_canon": "motivation boost",
+      "definition": "Listening to music to increase motivation and energy.",
+      "examples": [
+        "Workout music",
+        "Power music"
+      ]
+    },
+    {
+      "intent_name": "IdentityExpression",
+      "intent_name_canon": "identity expression",
+      "definition": "Listening to music to express or explore personal identity.",
+      "examples": [
+        "Self-discovery music",
+        "Identity music"
+      ]
+    },
+    {
+      "intent_name": "EmotionRegulation",
+      "intent_name_canon": "emotion regulation",
+      "definition": "Listening to music to manage and regulate emotions.",
+      "examples": [
+        "Calming music",
+        "Anger management music"
+      ]
+    },
+    {
+      "intent_name": "MemoryRecall",
+      "intent_name_canon": "memory recall",
+      "definition": "Listening to music to recall memories and reminisce.",
+      "examples": [
+        "Nostalgic music",
+        "Memories music"
+      ]
+    },
+    {
+      "intent_name": "SocialConnection",
+      "intent_name_canon": "social connection",
+      "definition": "Listening to music to facilitate social connections and bonding.",
+      "examples": [
+        "Shared music",
+        "Social music"
+      ]
+    },
+    {
+      "intent_name": "CreativityBoost",
+      "intent_name_canon": "creativity boost",
+      "definition": "Listening to music to enhance creativity and inspiration.",
+      "examples": [
+        "Inspiring music",
+        "Creative music"
+      ]
+    },
+    {
+      "intent_name": "Relaxation",
+      "intent_name_canon": "relaxation",
+      "definition": "Listening to music to promote relaxation and reduce stress.",
+      "examples": [
+        "Relaxing music",
+        "Calming music"
+      ]
+    },
+    {
+      "intent_name": "ArousalModulation",
+      "intent_name_canon": "arousal modulation",
+      "definition": "Listening to music to increase or decrease arousal levels.",
+      "examples": [
+        "Exciting music",
+        "Calming music"
+      ]
+    }
+  ]
+}

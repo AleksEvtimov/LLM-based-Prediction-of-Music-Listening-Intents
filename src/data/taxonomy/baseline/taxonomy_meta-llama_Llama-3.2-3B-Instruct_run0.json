@@ -1,0 +1,84 @@
+{
+  "intents": [
+    {
+      "intent_name": "Mood Boost",
+      "definition": "Seeking to improve one's current mood or emotional state.",
+      "examples": [
+        "Upbeat music",
+        "Happy memories"
+      ]
+    },
+    {
+      "intent_name": "Focus Flow",
+      "definition": "Creating a state of heightened concentration and productivity.",
+      "examples": [
+        "Instrumental music",
+        "No lyrics"
+      ]
+    },
+    {
+      "intent_name": "Relaxation",
+      "definition": "Reducing stress and promoting relaxation.",
+      "examples": [
+        "Nature sounds",
+        "Slow tempo"
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "definition": "Indulging in sentimental memories and emotions.",
+      "examples": [
+        "Childhood songs",
+        "Old favorites"
+      ]
+    },
+    {
+      "intent_name": "Energy Boost",
+      "definition": "Increasing energy and motivation.",
+      "examples": [
+        "Upbeat playlists",
+        "Energizing beats"
+      ]
+    },
+    {
+      "intent_name": "Calm Down",
+      "definition": "Reducing anxiety and agitation.",
+      "examples": [
+        "Slow music",
+        "Nature sounds"
+      ]
+    },
+    {
+      "intent_name": "Social Connection",
+      "definition": "Creating a sense of community and belonging.",
+      "examples": [
+        "Group playlists",
+        "Collaborative music"
+      ]
+    },
+    {
+      "intent_name": "Self-Expression",
+      "definition": "Exploring and expressing one's personality.",
+      "examples": [
+        "Experimental music",
+        "Personal playlists"
+      ]
+    },
+    {
+      "intent_name": "Emotional Release",
+      "definition": "Processing and releasing strong emotions.",
+      "examples": [
+        "Powerful lyrics",
+        "Intense music"
+      ]
+    },
+    {
+      "intent_name": "Mindfulness",
+      "definition": "Being present and fully engaged.",
+      "examples": [
+        "Instrumental music",
+        "Meditative sounds"
+      ]
+    }
+  ]
+}

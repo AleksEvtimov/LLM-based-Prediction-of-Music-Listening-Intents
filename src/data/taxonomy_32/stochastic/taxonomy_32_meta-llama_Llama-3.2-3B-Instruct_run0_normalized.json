@@ -1,0 +1,259 @@
+{
+  "intents": [
+    {
+      "intent_name": "relaxation",
+      "intent_name_canon": "relaxation",
+      "definition": "To calm down and reduce stress or anxiety.",
+      "examples": [
+        "listen to calming music",
+        "unwind with soothing sounds"
+      ]
+    },
+    {
+      "intent_name": "focus",
+      "intent_name_canon": "focus",
+      "definition": "To concentrate and be productive.",
+      "examples": [
+        "listen to instrumental music",
+        "block distracting sounds"
+      ]
+    },
+    {
+      "intent_name": "energy boost",
+      "intent_name_canon": "energy boost",
+      "definition": "To increase alertness and motivation.",
+      "examples": [
+        "listen to upbeat music",
+        "energizing playlist"
+      ]
+    },
+    {
+      "intent_name": "nostalgia",
+      "intent_name_canon": "nostalgia",
+      "definition": "To evoke feelings of fond memories and sentiment.",
+      "examples": [
+        "listen to childhood favorites",
+        "classic music"
+      ]
+    },
+    {
+      "intent_name": "social bonding",
+      "intent_name_canon": "social bonding",
+      "definition": "To connect with others through shared experiences.",
+      "examples": [
+        "listen to music with friends",
+        "group playlist"
+      ]
+    },
+    {
+      "intent_name": "self-expression",
+      "intent_name_canon": "self-expression",
+      "definition": "To convey emotions and personality through music.",
+      "examples": [
+        "listen to personal playlists",
+        "discover new artists"
+      ]
+    },
+    {
+      "intent_name": "mood repair",
+      "intent_name_canon": "mood repair",
+      "definition": "To improve one's emotional state.",
+      "examples": [
+        "listen to uplifting music",
+        "healing sounds"
+      ]
+    },
+    {
+      "intent_name": "emotional regulation",
+      "intent_name_canon": "emotional regulation",
+      "definition": "To manage and balance emotions.",
+      "examples": [
+        "listen to calming music",
+        "regulate mood"
+      ]
+    },
+    {
+      "intent_name": "creativity spark",
+      "intent_name_canon": "creativity spark",
+      "definition": "To stimulate imagination and inspiration.",
+      "examples": [
+        "listen to experimental music",
+        "innovative sounds"
+      ]
+    },
+    {
+      "intent_name": "identity exploration",
+      "intent_name_canon": "identity exploration",
+      "definition": "To discover and express one's personality.",
+      "examples": [
+        "listen to eclectic music",
+        "discovery playlist"
+      ]
+    },
+    {
+      "intent_name": "catharsis",
+      "intent_name_canon": "catharsis",
+      "definition": "To release and process emotions.",
+      "examples": [
+        "listen to emotional music",
+        "healing sounds"
+      ]
+    },
+    {
+      "intent_name": "arousal modulation",
+      "intent_name_canon": "arousal modulation",
+      "definition": "To adjust emotional intensity.",
+      "examples": [
+        "listen to calming music",
+        "energizing playlist"
+      ]
+    },
+    {
+      "intent_name": "emotional validation",
+      "intent_name_canon": "emotional validation",
+      "definition": "To acknowledge and accept emotions.",
+      "examples": [
+        "listen to emotional music",
+        "emotional release"
+      ]
+    },
+    {
+      "intent_name": "motivation boost",
+      "intent_name_canon": "motivation boost",
+      "definition": "To increase drive and enthusiasm.",
+      "examples": [
+        "listen to uplifting music",
+        "inspirational playlist"
+      ]
+    },
+    {
+      "intent_name": "self-care",
+      "intent_name_canon": "self-care",
+      "definition": "To prioritize one's well-being.",
+      "examples": [
+        "listen to calming music",
+        "relaxing sounds"
+      ]
+    },
+    {
+      "intent_name": "emotional awareness",
+      "intent_name_canon": "emotional awareness",
+      "definition": "To recognize and understand emotions.",
+      "examples": [
+        "listen to emotional music",
+        "emotional intelligence"
+      ]
+    },
+    {
+      "intent_name": "mindfulness",
+      "intent_name_canon": "mindfulness",
+      "definition": "To be present and aware.",
+      "examples": [
+        "listen to calming music",
+        "meditative sounds"
+      ]
+    },
+    {
+      "intent_name": "emotional release",
+      "intent_name_canon": "emotional release",
+      "definition": "To express and let go of emotions.",
+      "examples": [
+        "listen to emotional music",
+        "healing sounds"
+      ]
+    },
+    {
+      "intent_name": "cognitive development",
+      "intent_name_canon": "cognitive development",
+      "definition": "To improve mental clarity and focus.",
+      "examples": [
+        "listen to instrumental music",
+        "brain training"
+      ]
+    },
+    {
+      "intent_name": "self-reflection",
+      "intent_name_canon": "self-reflection",
+      "definition": "To examine and understand oneself.",
+      "examples": [
+        "listen to introspective music",
+        "self-discovery"
+      ]
+    },
+    {
+      "intent_name": "emotional intelligence",
+      "intent_name_canon": "emotional intelligence",
+      "definition": "To understand and manage emotions.",
+      "examples": [
+        "listen to emotional music",
+        "emotional awareness"
+      ]
+    },
+    {
+      "intent_name": "placeholder_1",
+      "intent_name_canon": "placeholder_1",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_2",
+      "intent_name_canon": "placeholder_2",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_3",
+      "intent_name_canon": "placeholder_3",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_4",
+      "intent_name_canon": "placeholder_4",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_5",
+      "intent_name_canon": "placeholder_5",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_6",
+      "intent_name_canon": "placeholder_6",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_7",
+      "intent_name_canon": "placeholder_7",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_8",
+      "intent_name_canon": "placeholder_8",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_9",
+      "intent_name_canon": "placeholder_9",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_10",
+      "intent_name_canon": "placeholder_10",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_11",
+      "intent_name_canon": "placeholder_11",
+      "definition": "",
+      "examples": []
+    }
+  ]
+}

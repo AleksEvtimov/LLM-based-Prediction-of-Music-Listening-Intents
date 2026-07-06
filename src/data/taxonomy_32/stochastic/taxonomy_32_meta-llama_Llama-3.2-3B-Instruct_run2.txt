@@ -1,0 +1,428 @@
+{
+  "intents": [
+    {
+      "intent_name": "Relaxation",
+      "definition": "To calm down and reduce stress, promoting relaxation and tranquility.",
+      "examples": [
+        "Listen to calming music",
+        "Unwind with soothing melodies"
+      ]
+    },
+    {
+      "intent_name": "Focus",
+      "definition": "To concentrate and maintain attention, improving productivity and mental clarity.",
+      "examples": [
+        "Listen to instrumental music",
+        "Improve concentration with classical"
+      ]
+    },
+    {
+      "intent_name": "Motivation",
+      "definition": "To boost energy and enthusiasm, increasing drive and ambition.",
+      "examples": [
+        "Listen to uplifting music",
+        "Get pumped up with energetic beats"
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "definition": "To evoke fond memories and emotions, connecting with the past.",
+      "examples": [
+        "Listen to childhood favorites",
+        "Relive happy memories with music"
+      ]
+    },
+    {
+      "intent_name": "Mood Repair",
+      "definition": "To improve or change one's emotional state, alleviating sadness or anxiety.",
+      "examples": [
+        "Listen to happy music",
+        "Cure a bad day with upbeat tunes"
+      ]
+    },
+    {
+      "intent_name": "Social Connection",
+      "definition": "To feel connected to others, fostering a sense of belonging.",
+      "examples": [
+        "Listen to music with friends",
+        "Connect with others through shared tastes"
+      ]
+    },
+    {
+      "intent_name": "Emotional Expression",
+      "definition": "To express and communicate emotions, validating feelings.",
+      "examples": [
+        "Listen to emotional music",
+        "Express myself through song"
+      ]
+    },
+    {
+      "intent_name": "Cognitive Development",
+      "definition": "To learn and understand new information, improving knowledge and insight.",
+      "examples": [
+        "Listen to educational music",
+        "Learn something new with podcasts"
+      ]
+    },
+    {
+      "intent_name": "Identity Formation",
+      "definition": "To explore and discover one's personality, values, and interests.",
+      "examples": [
+        "Listen to music that defines me",
+        "Discover new artists and genres"
+      ]
+    },
+    {
+      "intent_name": "Arousal Modulation",
+      "definition": "To regulate and manage one's emotional arousal, balancing excitement and calm.",
+      "examples": [
+        "Listen to calming music before bed",
+        "Get pumped up with energetic music before a workout"
+      ]
+    },
+    {
+      "intent_name": "Emotional Regulation",
+      "definition": "To manage and control one's emotions, maintaining emotional balance.",
+      "examples": [
+        "Listen to music that helps me relax",
+        "Calm down with soothing melodies"
+      ]
+    },
+    {
+      "intent_name": "Mood Enhancement",
+      "definition": "To improve and elevate one's mood, increasing happiness.",
+      "examples": [
+        "Listen to happy music",
+        "Cure a bad day with upbeat tunes"
+      ]
+    },
+    {
+      "intent_name": "Catharsis",
+      "definition": "To release and process emotions, providing emotional relief.",
+      "examples": [
+        "Listen to music that helps me process emotions",
+        "Cathartically release through song"
+      ]
+    },
+    {
+      "intent_name": "Self-Discovery",
+      "definition": "To explore and understand oneself, gaining insight and awareness.",
+      "examples": [
+        "Listen to music that inspires self-reflection",
+        "Discover new aspects of myself through music"
+      ]
+    },
+    {
+      "intent_name": "Empathy",
+      "definition": "To understand and connect with others' emotions, fostering compassion.",
+      "examples": [
+        "Listen to music that evokes empathy",
+        "Connect with others through shared emotions"
+      ]
+    },
+    {
+      "intent_name": "Inspiration",
+      "definition": "To stimulate creativity and imagination, sparking new ideas.",
+      "examples": [
+        "Listen to music that inspires creativity",
+        "Get inspired with uplifting melodies"
+      ]
+    },
+    {
+      "intent_name": "Relief",
+      "definition": "To alleviate physical or emotional pain, providing comfort.",
+      "examples": [
+        "Listen to soothing music for pain relief",
+        "Find comfort with calming melodies"
+      ]
+    },
+    {
+      "intent_name": "Joy",
+      "definition": "To experience and express happiness, delighting in pleasure.",
+      "examples": [
+        "Listen to music that makes me happy",
+        "Indulge in joyful melodies"
+      ]
+    },
+    {
+      "intent_name": "Curiosity",
+      "definition": "To explore and discover new things, sparking interest and engagement.",
+      "examples": [
+        "Listen to music that sparks curiosity",
+        "Discover new artists and genres"
+      ]
+    },
+    {
+      "intent_name": "Flow",
+      "definition": "To enter a state of complete absorption and engagement, losing track of time.",
+      "examples": [
+        "Listen to music that induces flow",
+        "Get lost in the music"
+      ]
+    },
+    {
+      "intent_name": "Guilt",
+      "definition": "To acknowledge and confront negative emotions, taking responsibility.",
+      "examples": [
+        "Listen to music that acknowledges guilt",
+        "Confront my guilt through song"
+      ]
+    },
+    {
+      "intent_name": "Gratitude",
+      "definition": "To express and appreciate appreciation, fostering a positive attitude.",
+      "examples": [
+        "Listen to music that evokes gratitude",
+        "Express gratitude with uplifting melodies"
+      ]
+    },
+    {
+      "intent_name": "Humor",
+      "definition": "To entertain and amuse, bringing laughter and joy.",
+      "examples": [
+        "Listen to music that makes me laugh",
+        "Find humor in the music"
+      ]
+    },
+    {
+      "intent_name": "Empowerment",
+      "definition": "To boost confidence and self-esteem, promoting personal growth.",
+      "examples": [
+        "Listen to music that empowers me",
+        "Feel empowered with uplifting melodies"
+      ]
+    },
+    {
+      "intent_name": "Mindfulness",
+      "definition": "To be present and aware, cultivating a sense of calm and clarity.",
+      "examples": [
+        "Listen to music that promotes mindfulness",
+        "Practice mindfulness with soothing melodies"
+      ]
+    },
+    {
+      "intent_name": "Nostalgia for the Future",
+      "definition": "To look forward to the future with optimism and excitement.",
+      "examples": [
+        "Listen to music that looks forward to the future",
+        "Anticipate the future with uplifting melodies"
+      ]
+    },
+    {
+      "intent_name": "Regret",
+      "definition": "To acknowledge and learn from past mistakes, moving forward.",
+      "examples": [
+        "Listen to music that acknowledges regret",
+        "Confront my regret through song"
+      ]
+    },
+    {
+      "intent_name": "Self-Expression",
+      "definition": "To express and communicate one's thoughts and feelings, validating identity.",
+      "examples": [
+        "Listen to music that expresses myself",
+        "Express my thoughts through song"
+      ]
+    },
+    {
+      "intent_name": "Social Comparison",
+      "definition": "To evaluate and assess oneself relative to others, fostering self-awareness.",
+      "examples": [
+        "Listen to music that sparks social comparison",
+        "Compare myself to others through music"
+      ]
+    },
+    {
+      "intent_name": "Emotional Validation",
+      "definition": "To acknowledge and accept one's emotions, promoting emotional intelligence.",
+      "examples": [
+        "Listen to music that validates emotions",
+        "Acknowledge my emotions with soothing melodies"
+      ]
+    },
+    {
+      "intent_name": "Cognitive Development",
+      "definition": "To learn and understand new concepts, expanding knowledge and insight.",
+      "examples": [
+        "Listen to educational music",
+        "Learn something new with podcasts"
+      ]
+    },
+    {
+      "intent_name": "Identity Formation",
+      "definition": "To explore and discover one's personality, values, and interests.",
+      "examples": [
+        "Listen to music that defines me",
+        "Discover new artists and genres"
+      ]
+    },
+    {
+      "intent_name": "Arousal Regulation",
+      "definition": "To manage and control one's emotional arousal, balancing excitement and calm.",
+      "examples": [
+        "Listen to calming music before bed",
+        "Get pumped up with energetic music before a workout"
+      ]
+    },
+    {
+      "intent_name": "Emotional Regulation",
+      "definition": "To manage and control one's emotions, maintaining emotional balance.",
+      "examples": [
+        "Listen to music that helps me relax",
+        "Calm down with soothing melodies"
+      ]
+    },
+    {
+      "intent_name": "Mood Enhancement",
+      "definition": "To improve and elevate one's mood, increasing happiness.",
+      "examples": [
+        "Listen to happy music",
+        "Cure a bad day with upbeat tunes"
+      ]
+    },
+    {
+      "intent_name": "Catharsis",
+      "definition": "To release and process emotions, providing emotional relief.",
+      "examples": [
+        "Listen to music that helps me process emotions",
+        "Cathartically release through song"
+      ]
+    },
+    {
+      "intent_name": "Self-Discovery",
+      "definition": "To explore and understand oneself, gaining insight and awareness.",
+      "examples": [
+        "Listen to music that inspires self-reflection",
+        "Discover new aspects of myself through music"
+      ]
+    },
+    {
+      "intent_name": "Empathy",
+      "definition": "To understand and connect with others' emotions, fostering compassion.",
+      "examples": [
+        "Listen to music that evokes empathy",
+        "Connect with others through shared emotions"
+      ]
+    },
+    {
+      "intent_name": "Inspiration",
+      "definition": "To stimulate creativity and imagination, sparking new ideas.",
+      "examples": [
+        "Listen to music that inspires creativity",
+        "Get inspired with uplifting melodies"
+      ]
+    },
+    {
+      "intent_name": "Relief",
+      "definition": "To alleviate physical or emotional pain, providing comfort.",
+      "examples": [
+        "Listen to soothing music for pain relief",
+        "Find comfort with calming melodies"
+      ]
+    },
+    {
+      "intent_name": "Joy",
+      "definition": "To experience and express happiness, delighting in pleasure.",
+      "examples": [
+        "Listen to music that makes me happy",
+        "Indulge in joyful melodies"
+      ]
+    },
+    {
+      "intent_name": "Curiosity",
+      "definition": "To explore and discover new things, sparking interest and engagement.",
+      "examples": [
+        "Listen to music that sparks curiosity",
+        "Discover new artists and genres"
+      ]
+    },
+    {
+      "intent_name": "Flow",
+      "definition": "To enter a state of complete absorption and engagement, losing track of time.",
+      "examples": [
+        "Listen to music that induces flow",
+        "Get lost in the music"
+      ]
+    },
+    {
+      "intent_name": "Guilt",
+      "definition": "To acknowledge and confront negative emotions, taking responsibility.",
+      "examples": [
+        "Listen to music that acknowledges guilt",
+        "Confront my guilt through song"
+      ]
+    },
+    {
+      "intent_name": "Gratitude",
+      "definition": "To express and appreciate appreciation, fostering a positive attitude.",
+      "examples": [
+        "Listen to music that evokes gratitude",
+        "Express gratitude with uplifting melodies"
+      ]
+    },
+    {
+      "intent_name": "Humor",
+      "definition": "To entertain and amuse, bringing laughter and joy.",
+      "examples": [
+        "Listen to music that makes me laugh",
+        "Find humor in the music"
+      ]
+    },
+    {
+      "intent_name": "Empowerment",
+      "definition": "To boost confidence and self-esteem, promoting personal growth.",
+      "examples": [
+        "Listen to music that empowers me",
+        "Feel empowered with uplifting melodies"
+      ]
+    },
+    {
+      "intent_name": "Mindfulness",
+      "definition": "To be present and aware, cultivating a sense of calm and clarity.",
+      "examples": [
+        "Listen to music that promotes mindfulness",
+        "Practice mindfulness with soothing melodies"
+      ]
+    },
+    {
+      "intent_name": "Nostalgia for the Past",
+      "definition": "To reminisce and reflect on past experiences, fostering a sense of connection.",
+      "examples": [
+        "Listen to music that reminisces the past",
+        "Reflect on happy memories with music"
+      ]
+    },
+    {
+      "intent_name": "Regret",
+      "definition": "To acknowledge and learn from past mistakes, moving forward.",
+      "examples": [
+        "Listen to music that acknowledges regret",
+        "Confront my regret through song"
+      ]
+    },
+    {
+      "intent_name": "Self-Expression",
+      "definition": "To express and communicate one's thoughts and feelings, validating identity.",
+      "examples": [
+        "Listen to music that expresses myself",
+        "Express my thoughts through song"
+      ]
+    },
+    {
+      "intent_name": "Social Comparison",
+      "definition": "To evaluate and assess oneself relative to others, fostering self-awareness.",
+      "examples": [
+        "Listen to music that sparks social comparison",
+        "Compare myself to others through music"
+      ]
+    },
+    {
+      "intent_name": "Emotional Validation",
+      "definition": "To acknowledge and accept one's emotions, promoting emotional intelligence.",
+      "examples": [
+        "Listen to music that validates emotions",
+        "Acknowledge my emotions with soothing melodies"
+      ]
+    }
+  ]
+}

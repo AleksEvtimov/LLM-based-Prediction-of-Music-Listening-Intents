@@ -1,0 +1,260 @@
+{
+  "intents": [
+    {
+      "intent_name": "Relaxation",
+      "definition": "Arousal modulation for stress relief and calmness.",
+      "examples": [
+        "Listening to soft piano music",
+        "Calm ambient soundscapes"
+      ]
+    },
+    {
+      "intent_name": "Motivation",
+      "definition": "Boosting energy and focus for tasks.",
+      "examples": [
+        "Upbeat pop songs for work",
+        "High-energy EDM for exercise"
+      ]
+    },
+    {
+      "intent_name": "Focus",
+      "definition": "Enhancing concentration and mental clarity.",
+      "examples": [
+        "Classical music for studying",
+        "Silent instrumental tracks for meditation"
+      ]
+    },
+    {
+      "intent_name": "Cognition",
+      "definition": "Improving memory and learning through music.",
+      "examples": [
+        "Learning a new language with lyrical songs",
+        "Memorizing facts with catchy tunes"
+      ]
+    },
+    {
+      "intent_name": "Identity",
+      "definition": "Expressing personal style and self-expression.",
+      "examples": [
+        "Listening to indie rock for individuality",
+        "Playing classical guitar for artistic expression"
+      ]
+    },
+    {
+      "intent_name": "Emotion",
+      "definition": "Regulating and experiencing emotions through music.",
+      "examples": [
+        "Sad ballads for emotional release",
+        "Happy pop songs for joy"
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "definition": "Recalling past experiences and memories.",
+      "examples": [
+        "Listening to old favorites from childhood",
+        "Songs from significant life events"
+      ]
+    },
+    {
+      "intent_name": "Social Connection",
+      "definition": "Building and maintaining social bonds through shared music.",
+      "examples": [
+        "Listening to popular hits with friends",
+        "Sharing favorite artists on social media"
+      ]
+    },
+    {
+      "intent_name": "Stress Relief",
+      "definition": "Reducing anxiety and tension through soothing music.",
+      "examples": [
+        "Listening to slow jazz before bed",
+        "Ambient sounds for relaxation"
+      ]
+    },
+    {
+      "intent_name": "Inspiration",
+      "definition": "Finding motivation and creativity through music.",
+      "examples": [
+        "Listening to inspirational speeches in the background",
+        "Listening to electronic music for dance floor inspiration"
+      ]
+    },
+    {
+      "intent_name": "Creativity",
+      "definition": "Fostering imagination and originality through music.",
+      "examples": [
+        "Writing lyrics while listening to hip-hop",
+        "Drawing while listening to classical compositions"
+      ]
+    },
+    {
+      "intent_name": "Mood Repair",
+      "definition": "Recovering from negative emotions with uplifting music.",
+      "examples": [
+        "Listening to upbeat pop after a breakup",
+        "Listening to happy disco after a bad day"
+      ]
+    },
+    {
+      "intent_name": "Self-Expression",
+      "definition": "Communicating feelings and thoughts through music.",
+      "examples": [
+        "Singing along to express happiness",
+        "Playing sad songs to convey sadness"
+      ]
+    },
+    {
+      "intent_name": "Calmness",
+      "definition": "Achieving a peaceful state of mind through music.",
+      "examples": [
+        "Listening to lullabies before sleep",
+        "Listening to nature sounds for tranquility"
+      ]
+    },
+    {
+      "intent_name": "Joy",
+      "definition": "Eliciting feelings of happiness and pleasure.",
+      "examples": [
+        "Listening to upbeat pop songs",
+        "Listening to joyful children's songs"
+      ]
+    },
+    {
+      "intent_name": "Empathy",
+      "definition": "Understanding and sharing others' emotions through music.",
+      "examples": [
+        "Listening to sad songs to feel others' pain",
+        "Listening to uplifting songs to feel others' joy"
+      ]
+    },
+    {
+      "intent_name": "Confidence",
+      "definition": "Boosting self-esteem and assertiveness through music.",
+      "examples": [
+        "Listening to empowering rap songs",
+        "Listening to confident pop songs"
+      ]
+    },
+    {
+      "intent_name": "Motivation",
+      "definition": "Increasing drive and determination through music.",
+      "examples": [
+        "Listening to motivational speeches during workouts",
+        "Listening to energetic pop songs for study sessions"
+      ]
+    },
+    {
+      "intent_name": "Cognition",
+      "definition": "Enhancing cognitive functions through music.",
+      "examples": [
+        "Listening to classical music for better brain function",
+        "Using music to improve memory retention"
+      ]
+    },
+    {
+      "intent_name": "Identity",
+      "definition": "Expressing personal style and self-expression.",
+      "examples": [
+        "Listening to indie rock for individuality",
+        "Playing classical guitar for artistic expression"
+      ]
+    },
+    {
+      "intent_name": "Emotion",
+      "definition": "Regulating and experiencing emotions through music.",
+      "examples": [
+        "Sad ballads for emotional release",
+        "Happy pop songs for joy"
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "definition": "Recalling past experiences and memories.",
+      "examples": [
+        "Listening to old favorites from childhood",
+        "Songs from significant life events"
+      ]
+    },
+    {
+      "intent_name": "Social Connection",
+      "definition": "Building and maintaining social bonds through shared music.",
+      "examples": [
+        "Listening to popular hits with friends",
+        "Sharing favorite artists on social media"
+      ]
+    },
+    {
+      "intent_name": "Stress Relief",
+      "definition": "Reducing anxiety and tension through soothing music.",
+      "examples": [
+        "Listening to slow jazz before bed",
+        "Ambient sounds for relaxation"
+      ]
+    },
+    {
+      "intent_name": "Inspiration",
+      "definition": "Finding motivation and creativity through music.",
+      "examples": [
+        "Listening to inspirational speeches in the background",
+        "Listening to electronic music for dance floor inspiration"
+      ]
+    },
+    {
+      "intent_name": "Creativity",
+      "definition": "Fostering imagination and originality through music.",
+      "examples": [
+        "Writing lyrics while listening to hip-hop",
+        "Drawing while listening to classical compositions"
+      ]
+    },
+    {
+      "intent_name": "Mood Repair",
+      "definition": "Recovering from negative emotions with uplifting music.",
+      "examples": [
+        "Listening to upbeat pop after a breakup",
+        "Listening to happy disco after a bad day"
+      ]
+    },
+    {
+      "intent_name": "Self-Expression",
+      "definition": "Communicating feelings and thoughts through music.",
+      "examples": [
+        "Singing along to express happiness",
+        "Playing sad songs to convey sadness"
+      ]
+    },
+    {
+      "intent_name": "Calmness",
+      "definition": "Achieving a peaceful state of mind through music.",
+      "examples": [
+        "Listening to lullabies before sleep",
+        "Listening to nature sounds for tranquility"
+      ]
+    },
+    {
+      "intent_name": "Joy",
+      "definition": "Eliciting feelings of happiness and pleasure.",
+      "examples": [
+        "Listening to upbeat pop songs",
+        "Listening to joyful children's songs"
+      ]
+    },
+    {
+      "intent_name": "Empathy",
+      "definition": "Understanding and sharing others' emotions through music.",
+      "examples": [
+        "Listening to sad songs to feel others' pain",
+        "Listening to uplifting songs to feel others' joy"
+      ]
+    },
+    {
+      "intent_name": "Confidence",
+      "definition": "Boosting self-esteem and assertiveness through music.",
+      "examples": [
+        "Listening to empowering rap songs",
+        "Listening to confident pop songs"
+      ]
+    }
+  ]
+}

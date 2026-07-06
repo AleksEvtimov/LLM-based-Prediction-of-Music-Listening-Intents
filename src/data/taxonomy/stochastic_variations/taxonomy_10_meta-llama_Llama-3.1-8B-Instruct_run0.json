@@ -1,0 +1,84 @@
+{
+  "intents": [
+    {
+      "intent_name": "EmotionRegulation",
+      "definition": "The process of managing and expressing emotions through music.",
+      "examples": [
+        "calm down with music",
+        "mood booster"
+      ]
+    },
+    {
+      "intent_name": "MotivationBoost",
+      "definition": "The use of music to increase motivation and energy.",
+      "examples": [
+        "get pumped up",
+        "morning motivation"
+      ]
+    },
+    {
+      "intent_name": "CognitiveFocus",
+      "definition": "The use of music to enhance concentration and mental clarity.",
+      "examples": [
+        "study music",
+        "focus music"
+      ]
+    },
+    {
+      "intent_name": "SocialConnection",
+      "definition": "The use of music to connect with others or feel a sense of community.",
+      "examples": [
+        "dance party",
+        "sing along"
+      ]
+    },
+    {
+      "intent_name": "MoodRepair",
+      "definition": "The use of music to improve or repair a negative mood.",
+      "examples": [
+        "sad song",
+        "cheer me up"
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "definition": "The use of music to evoke memories and nostalgia.",
+      "examples": [
+        "throwback music",
+        "childhood memories"
+      ]
+    },
+    {
+      "intent_name": "Relaxation",
+      "definition": "The use of music to reduce stress and promote relaxation.",
+      "examples": [
+        "meditation music",
+        "sleep music"
+      ]
+    },
+    {
+      "intent_name": "EnergyBoost",
+      "definition": "The use of music to increase energy and alertness.",
+      "examples": [
+        "workout music",
+        "morning energizer"
+      ]
+    },
+    {
+      "intent_name": "SelfDiscovery",
+      "definition": "The use of music to explore and understand oneself.",
+      "examples": [
+        "inspirational music",
+        "self-reflection"
+      ]
+    },
+    {
+      "intent_name": "MemoryTrigger",
+      "definition": "The use of music to recall memories and experiences.",
+      "examples": [
+        "memory lane",
+        "favorite song"
+      ]
+    }
+  ]
+}

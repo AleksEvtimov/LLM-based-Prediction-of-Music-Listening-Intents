@@ -1,0 +1,271 @@
+{
+  "intents": [
+    {
+      "intent_name": "Relaxation",
+      "intent_name_canon": "relaxation",
+      "definition": "Arousal modulation for stress relief and calmness.",
+      "examples": [
+        "Listening to soft piano music before bed.",
+        "Using ambient sounds to unwind after work."
+      ]
+    },
+    {
+      "intent_name": "Motivation",
+      "intent_name_canon": "motivation",
+      "definition": "Boosting energy and focus for tasks.",
+      "examples": [
+        "Playing upbeat songs during workouts.",
+        "Listening to energizing tracks while studying."
+      ]
+    },
+    {
+      "intent_name": "Calmness",
+      "intent_name_canon": "calmness",
+      "definition": "Emotion regulation to reduce anxiety and tension.",
+      "examples": [
+        "Listening to classical music before exams.",
+        "Using slow beats to manage post-work stress."
+      ]
+    },
+    {
+      "intent_name": "Inspiration",
+      "intent_name_canon": "inspiration",
+      "definition": "Stimulating creativity and imagination.",
+      "examples": [
+        "Creating playlists based on favorite quotes.",
+        "Listening to jazz to spark new ideas."
+      ]
+    },
+    {
+      "intent_name": "Focus",
+      "intent_name_canon": "focus",
+      "definition": "Enhancing concentration and mental clarity.",
+      "examples": [
+        "Wearing noise-cancelling headphones to study.",
+        "Listening to instrumental music during work breaks."
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "intent_name_canon": "nostalgia",
+      "definition": "Recalling past experiences and emotions.",
+      "examples": [
+        "Listening to old songs from high school.",
+        "Creating playlists of favorite childhood tunes."
+      ]
+    },
+    {
+      "intent_name": "Identity",
+      "intent_name_canon": "identity",
+      "definition": "Expressing personal tastes and values through music.",
+      "examples": [
+        "Forming a playlist that represents your personality.",
+        "Choosing songs that align with your lifestyle."
+      ]
+    },
+    {
+      "intent_name": "Regulation",
+      "intent_name_canon": "regulation",
+      "definition": "Managing emotions and behaviors through music.",
+      "examples": [
+        "Listening to calming music when feeling overwhelmed.",
+        "Using upbeat songs to boost mood after a bad day."
+      ]
+    },
+    {
+      "intent_name": "Social Connection",
+      "intent_name_canon": "social connection",
+      "definition": "Building and maintaining relationships through shared musical experiences.",
+      "examples": [
+        "Hosting a music-themed party with friends.",
+        "Sharing playlists with family members."
+      ]
+    },
+    {
+      "intent_name": "Cognition",
+      "intent_name_canon": "cognition",
+      "definition": "Improving memory and learning through music.",
+      "examples": [
+        "Listening to classical music while studying.",
+        "Using mnemonic devices with song lyrics."
+      ]
+    },
+    {
+      "intent_name": "Mood Repair",
+      "intent_name_canon": "mood repair",
+      "definition": "Recovering from negative emotions through positive music.",
+      "examples": [
+        "Listening to happy songs after a breakup.",
+        "Using uplifting music to feel better after a tough day."
+      ]
+    },
+    {
+      "intent_name": "Creativity",
+      "intent_name_canon": "creativity",
+      "definition": "Fostering artistic expression and innovation.",
+      "examples": [
+        "Writing songs inspired by nature.",
+        "Creating playlists that reflect different moods."
+      ]
+    },
+    {
+      "intent_name": "Self-Expression",
+      "intent_name_canon": "self-expression",
+      "definition": "Communicating feelings and thoughts through music.",
+      "examples": [
+        "Writing lyrics about personal struggles.",
+        "Listening to music that reflects your inner state."
+      ]
+    },
+    {
+      "intent_name": "Emotional Support",
+      "intent_name_canon": "emotional support",
+      "definition": "Providing comfort and encouragement through music.",
+      "examples": [
+        "Listening to comforting songs during hard times.",
+        "Using uplifting music to boost morale."
+      ]
+    },
+    {
+      "intent_name": "Learning",
+      "intent_name_canon": "learning",
+      "definition": "Enhancing knowledge and understanding through music.",
+      "examples": [
+        "Listening to educational podcasts while commuting.",
+        "Using songs to memorize historical facts."
+      ]
+    },
+    {
+      "intent_name": "Focus Enhancement",
+      "intent_name_canon": "focus enhancement",
+      "definition": "Improving concentration and mental sharpness.",
+      "examples": [
+        "Listening to instrumental music during work.",
+        "Using music to stay alert during long meetings."
+      ]
+    },
+    {
+      "intent_name": "Stress Reduction",
+      "intent_name_canon": "stress reduction",
+      "definition": "Alleviating physical and mental stress.",
+      "examples": [
+        "Listening to soothing music before bed.",
+        "Using relaxation tracks during meditation."
+      ]
+    },
+    {
+      "intent_name": "Memory Improvement",
+      "intent_name_canon": "memory improvement",
+      "definition": "Boosting recall and retention of information.",
+      "examples": [
+        "Listening to music while studying.",
+        "Using songs to remember important dates."
+      ]
+    },
+    {
+      "intent_name": "Motivational Boost",
+      "intent_name_canon": "motivational boost",
+      "definition": "Increasing energy and drive for daily activities.",
+      "examples": [
+        "Listening to energetic music before starting a project.",
+        "Using upbeat songs to get through a workout."
+      ]
+    },
+    {
+      "intent_name": "Reflection",
+      "intent_name_canon": "reflection",
+      "definition": "Reflecting on experiences and emotions.",
+      "examples": [
+        "Listening to sad songs to process difficult memories.",
+        "Creating playlists to reminisce about past events."
+      ]
+    },
+    {
+      "intent_name": "Inspiration and Creativity",
+      "intent_name_canon": "inspiration and creativity",
+      "definition": "Generating new ideas and artistic expressions.",
+      "examples": [
+        "Listening to jazz to spark new creative projects.",
+        "Using music to inspire poetry and writing."
+      ]
+    },
+    {
+      "intent_name": "Social Bonding",
+      "intent_name_canon": "social bonding",
+      "definition": "Building connections and camaraderie through shared musical interests.",
+      "examples": [
+        "Going to concerts with friends.",
+        "Sharing playlists with coworkers."
+      ]
+    },
+    {
+      "intent_name": "Personal Growth",
+      "intent_name_canon": "personal growth",
+      "definition": "Developing self-awareness and improving personal qualities.",
+      "examples": [
+        "Listening to motivational music to set goals.",
+        "Using music to explore different aspects of oneself."
+      ]
+    },
+    {
+      "intent_name": "Emotional Healing",
+      "intent_name_canon": "emotional healing",
+      "definition": "Healing emotional wounds through music.",
+      "examples": [
+        "Listening to healing songs after a breakup.",
+        "Using music to cope with grief."
+      ]
+    },
+    {
+      "intent_name": "Cognitive Enhancement",
+      "intent_name_canon": "cognitive enhancement",
+      "definition": "Improving cognitive functions such as memory and problem-solving.",
+      "examples": [
+        "Listening to classical music to enhance brain function.",
+        "Using music to improve focus and concentration."
+      ]
+    },
+    {
+      "intent_name": "placeholder_1",
+      "intent_name_canon": "placeholder_1",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_2",
+      "intent_name_canon": "placeholder_2",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_3",
+      "intent_name_canon": "placeholder_3",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_4",
+      "intent_name_canon": "placeholder_4",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_5",
+      "intent_name_canon": "placeholder_5",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_6",
+      "intent_name_canon": "placeholder_6",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_7",
+      "intent_name_canon": "placeholder_7",
+      "definition": "",
+      "examples": []
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "intents": [
+    {
+      "intent_name": "MoodBoost",
+      "definition": "Listening to music for enhancing positive emotions and mood.",
+      "examples": ["Cheer up", "Feel good"]
+    },
+    {
+      "intent_name": "FocusImprovement",
+      "definition": "Listening to music for improving concentration and cognitive performance.",
+      "examples": ["Study music", "Work music"]
+    },
+    {
+      "intent_name": "StressRelief",
+      "definition": "Listening to music for reducing stress and anxiety.",
+      "examples": ["Relaxing music", "Calming music"]
+    },
+    {
+      "intent_name": "MotivationBoost",
+      "definition": "Listening to music for increasing motivation and energy.",
+      "examples": ["Power music", "Workout music"]
+    },
+    {
+      "intent_name": "MemoryRecall",
+      "definition": "Listening to music for enhancing memory and learning.",
+      "examples": ["Brain music", "Study music"]
+    },
+    {
+      "intent_name": "IdentityExpression",
+      "definition": "Listening to music for expressing personal identity and emotions.",
+      "examples": ["My music", "Self-expression"]
+    },
+    {
+      "intent_name": "SocialConnection",
+      "definition": "Listening to music for enhancing social connections and relationships.",
+      "examples": ["Sharing music", "Music for friends"]
+    },
+    {
+      "intent_name": "CreativityBoost",
+      "definition": "Listening to music for enhancing creativity and imagination.",
+      "examples": ["Inspiring music", "Artistic music"]
+    },
+    {
+      "intent_name": "MoodRepair",
+      "definition": "Listening to music for repairing negative emotions and mood.",
+      "examples": ["Healing music", "Sad music"]
+    },
+    {
+      "intent_name": "ArousalModulation",
+      "definition": "Listening to music for modulating arousal levels and alertness.",
+      "examples": ["Alert music", "Relaxing music"]
+    }
+  ]
+}

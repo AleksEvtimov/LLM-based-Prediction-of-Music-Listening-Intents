@@ -1,0 +1,84 @@
+{
+  "intents": [
+    {
+      "intent_name": "MoodBoost",
+      "definition": "Listening to music to improve one's mood or reduce stress.",
+      "examples": [
+        "I'm feeling sad and need something to lift my mood.",
+        "I'm stressed and need music to calm me down."
+      ]
+    },
+    {
+      "intent_name": "FocusEnhance",
+      "definition": "Using music to improve concentration and productivity.",
+      "examples": [
+        "I need music to help me focus on this task.",
+        "I'm trying to study for an exam and need music to concentrate."
+      ]
+    },
+    {
+      "intent_name": "MemoryNostalgia",
+      "definition": "Listening to music to evoke memories or nostalgia.",
+      "examples": [
+        "I'm listening to this song because it reminds me of my childhood.",
+        "This song brings back memories of my first love."
+      ]
+    },
+    {
+      "intent_name": "SocialBonding",
+      "definition": "Sharing music with others to create a sense of connection or community.",
+      "examples": [
+        "I'm making a playlist for my friends to listen to on our road trip.",
+        "I'm sharing this song with my partner because it's our favorite."
+      ]
+    },
+    {
+      "intent_name": "EmotionalRelease",
+      "definition": "Using music to express or release strong emotions.",
+      "examples": [
+        "I'm listening to this song because it helps me process my emotions.",
+        "I need to scream out my frustrations and this song is perfect."
+      ]
+    },
+    {
+      "intent_name": "MotivationBoost",
+      "definition": "Listening to music to increase motivation or energy.",
+      "examples": [
+        "I need something to get me pumped up for a workout.",
+        "I'm listening to this song to get me motivated for the day."
+      ]
+    },
+    {
+      "intent_name": "IdentityExpression",
+      "definition": "Using music to express or explore one's identity or personality.",
+      "examples": [
+        "I'm listening to this genre because it reflects my personality.",
+        "This song represents who I am and what I stand for."
+      ]
+    },
+    {
+      "intent_name": "Relaxation",
+      "definition": "Listening to music to calm or soothe oneself.",
+      "examples": [
+        "I'm listening to this music to relax after a long day.",
+        "I need something calming to help me fall asleep."
+      ]
+    },
+    {
+      "intent_name": "CognitiveStimulation",
+      "definition": "Using music to stimulate or engage one's mind.",
+      "examples": [
+        "I'm listening to this music to challenge my musical knowledge.",
+        "This song is too complex for me to fully understand."
+      ]
+    },
+    {
+      "intent_name": "SocialValidation",
+      "definition": "Using music to validate or connect with others socially.",
+      "examples": [
+        "I'm listening to this song because it's popular among my friends.",
+        "This artist is a favorite among my social circle."
+      ]
+    }
+  ]
+}

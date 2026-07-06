@@ -1,0 +1,84 @@
+{
+  "intents": [
+    {
+      "intent_name": "MoodBoost",
+      "definition": "To improve one's emotional state by listening to uplifting music.",
+      "examples": [
+        "I want to feel happy today.",
+        "I'm feeling down and need something to lift my mood."
+      ]
+    },
+    {
+      "intent_name": "FocusEnhance",
+      "definition": "To concentrate and stay focused while listening to music.",
+      "examples": [
+        "I need to study for an exam.",
+        "I'm trying to meet a deadline."
+      ]
+    },
+    {
+      "intent_name": "MemoryNostalgia",
+      "definition": "To evoke memories and nostalgia through music.",
+      "examples": [
+        "I want to remember my childhood.",
+        "I'm feeling nostalgic for the past."
+      ]
+    },
+    {
+      "intent_name": "SocialBond",
+      "definition": "To connect with others through shared musical experiences.",
+      "examples": [
+        "I'm hosting a party and want to create a playlist.",
+        "I want to bond with my friends over music."
+      ]
+    },
+    {
+      "intent_name": "EmotionalRelease",
+      "definition": "To express and release strong emotions through music.",
+      "examples": [
+        "I'm feeling angry and need to let it out.",
+        "I'm going through a tough breakup."
+      ]
+    },
+    {
+      "intent_name": "MotivationBoost",
+      "definition": "To increase motivation and energy through music.",
+      "examples": [
+        "I need to get pumped up for a workout.",
+        "I'm feeling unmotivated and need a boost."
+      ]
+    },
+    {
+      "intent_name": "CalmDown",
+      "definition": "To reduce stress and anxiety through calming music.",
+      "examples": [
+        "I'm feeling overwhelmed and need to relax.",
+        "I'm trying to fall asleep."
+      ]
+    },
+    {
+      "intent_name": "IdentityExpression",
+      "definition": "To express one's personality and style through music.",
+      "examples": [
+        "I want to show off my musical taste.",
+        "I'm trying to fit in with a certain crowd."
+      ]
+    },
+    {
+      "intent_name": "EnergyBoost",
+      "definition": "To increase energy and alertness through music.",
+      "examples": [
+        "I'm feeling tired and need a pick-me-up.",
+        "I'm getting ready to go out."
+      ]
+    },
+    {
+      "intent_name": "MindfulRelaxation",
+      "definition": "To relax and be present in the moment through music.",
+      "examples": [
+        "I'm trying to meditate.",
+        "I want to unwind after a long day."
+      ]
+    }
+  ]
+}

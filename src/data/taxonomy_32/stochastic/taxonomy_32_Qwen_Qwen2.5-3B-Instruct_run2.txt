@@ -1,0 +1,260 @@
+{
+  "intents": [
+    {
+      "intent_name": "Relaxation",
+      "definition": "Arousal modulation for stress relief and calmness.",
+      "examples": [
+        "Listening to slow piano music before bed.",
+        "Using instrumental tracks to unwind after work."
+      ]
+    },
+    {
+      "intent_name": "Motivation",
+      "definition": "Boosting energy and focus for tasks.",
+      "examples": [
+        "Playing upbeat songs during workouts.",
+        "Listening to energetic music to study effectively."
+      ]
+    },
+    {
+      "intent_name": "Inspiration",
+      "definition": "Generating creative ideas and enthusiasm.",
+      "examples": [
+        "Listening to jazz to spark new songwriting ideas.",
+        "Using classical music to brainstorm business concepts."
+      ]
+    },
+    {
+      "intent_name": "Cognition",
+      "definition": "Enhancing memory and concentration.",
+      "examples": [
+        "Listening to classical music while studying.",
+        "Using ambient sounds to improve focus on tasks."
+      ]
+    },
+    {
+      "intent_name": "Identity",
+      "definition": "Expressing personal style and self-expression.",
+      "examples": [
+        "Wearing headphones to listen to indie music.",
+        "Creating playlists based on favorite bands."
+      ]
+    },
+    {
+      "intent_name": "Emotion",
+      "definition": "Regulating and experiencing emotions through music.",
+      "examples": [
+        "Listening to sad songs to process grief.",
+        "Using happy music to celebrate achievements."
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "definition": "Recalling past experiences and feelings.",
+      "examples": [
+        "Listening to old favorites from childhood.",
+        "Creating playlists of songs from specific years."
+      ]
+    },
+    {
+      "intent_name": "Focus",
+      "definition": "Concentration and mental clarity.",
+      "examples": [
+        "Listening to calming music during meditation.",
+        "Using soft instrumental music to write."
+      ]
+    },
+    {
+      "intent_name": "Mood Repair",
+      "definition": "Improving mood and reducing negative emotions.",
+      "examples": [
+        "Listening to uplifting music after a bad day.",
+        "Using happy songs to feel better after a breakup."
+      ]
+    },
+    {
+      "intent_name": "Social Connection",
+      "definition": "Building and maintaining social bonds.",
+      "examples": [
+        "Sharing playlists with friends on Spotify.",
+        "Listening to popular songs to feel part of a group."
+      ]
+    },
+    {
+      "intent_name": "Regulation",
+      "definition": "Managing and controlling emotions and behaviors.",
+      "examples": [
+        "Listening to soothing music to manage anxiety.",
+        "Using upbeat music to boost confidence."
+      ]
+    },
+    {
+      "intent_name": "Cognition Enhancement",
+      "definition": "Improving cognitive functions like memory and learning.",
+      "examples": [
+        "Listening to classical music to enhance memory retention.",
+        "Using binaural beats to improve focus and concentration."
+      ]
+    },
+    {
+      "intent_name": "Creativity Boost",
+      "definition": "Fostering creativity and innovative thinking.",
+      "examples": [
+        "Listening to experimental music to inspire new ideas.",
+        "Using ambient sounds to generate art."
+      ]
+    },
+    {
+      "intent_name": "Stress Reduction",
+      "definition": "Decreasing stress levels and promoting relaxation.",
+      "examples": [
+        "Listening to slow music before exams.",
+        "Using relaxing melodies to reduce work-related stress."
+      ]
+    },
+    {
+      "intent_name": "Self-Expression",
+      "definition": "Expressing oneself through music choices and playlists.",
+      "examples": [
+        "Creating playlists that reflect one's personality.",
+        "Listening to music that aligns with one's values."
+      ]
+    },
+    {
+      "intent_name": "Memory Improvement",
+      "definition": "Enhancing memory recall and retention.",
+      "examples": [
+        "Listening to music while studying for better retention.",
+        "Using familiar songs to jog memories."
+      ]
+    },
+    {
+      "intent_name": "Empathy",
+      "definition": "Understanding and sharing others' emotions.",
+      "examples": [
+        "Listening to songs that resonate with others' experiences.",
+        "Using music to connect with people who share similar interests."
+      ]
+    },
+    {
+      "intent_name": "Learning Motivation",
+      "definition": "Increasing motivation to learn and acquire knowledge.",
+      "examples": [
+        "Listening to educational podcasts while exercising.",
+        "Using motivational songs to study for exams."
+      ]
+    },
+    {
+      "intent_name": "Arousal Increase",
+      "definition": "Boosting energy and excitement.",
+      "examples": [
+        "Listening to loud music to get pumped up.",
+        "Using fast-paced songs to energize workouts."
+      ]
+    },
+    {
+      "intent_name": "Emotional Support",
+      "definition": "Providing emotional comfort and reassurance.",
+      "examples": [
+        "Listening to comforting music during tough times.",
+        "Using uplifting songs to lift spirits."
+      ]
+    },
+    {
+      "intent_name": "Identity Exploration",
+      "definition": "Exploring and defining one's identity through music.",
+      "examples": [
+        "Discovering new genres to understand different aspects of oneself.",
+        "Creating playlists that represent various stages of life."
+      ]
+    },
+    {
+      "intent_name": "Cognitive Stimulation",
+      "definition": "Engaging the mind with stimulating musical content.",
+      "examples": [
+        "Listening to complex compositions to challenge the brain.",
+        "Using challenging songs to enhance problem-solving skills."
+      ]
+    },
+    {
+      "intent_name": "Social Bonding",
+      "definition": "Building and strengthening social connections.",
+      "examples": [
+        "Participating in group music sessions with friends.",
+        "Sharing playlists with colleagues to bond over shared interests."
+      ]
+    },
+    {
+      "intent_name": "Emotional Regulation",
+      "definition": "Managing and adjusting emotional responses.",
+      "examples": [
+        "Listening to calming music to regulate anger.",
+        "Using uplifting songs to manage sadness."
+      ]
+    },
+    {
+      "intent_name": "Memory Consolidation",
+      "definition": "Helping to consolidate memories into long-term storage.",
+      "examples": [
+        "Listening to music while reviewing important information.",
+        "Using mnemonic devices with catchy tunes."
+      ]
+    },
+    {
+      "intent_name": "Empathy Development",
+      "definition": "Developing the ability to understand and share others' emotions.",
+      "examples": [
+        "Listening to diverse music to broaden empathy.",
+        "Using music to connect with people from different backgrounds."
+      ]
+    },
+    {
+      "intent_name": "Learning Engagement",
+      "definition": "Increasing engagement and interest in learning activities.",
+      "examples": [
+        "Listening to interesting music to stay motivated during lectures.",
+        "Using engaging songs to make learning more enjoyable."
+      ]
+    },
+    {
+      "intent_name": "Arousal Control",
+      "definition": "Controlling and managing arousal levels.",
+      "examples": [
+        "Listening to quiet music to calm down.",
+        "Using fast-paced songs to increase energy levels."
+      ]
+    },
+    {
+      "intent_name": "Mood Enhancement",
+      "definition": "Improving overall mood and emotional state.",
+      "examples": [
+        "Listening to happy music to feel happier.",
+        "Using uplifting songs to boost spirits."
+      ]
+    },
+    {
+      "intent_name": "Identity Reinforcement",
+      "definition": "Reaffirming and reinforcing one's sense of self.",
+      "examples": [
+        "Listening to music that represents one's values.",
+        "Creating playlists that reflect one's core beliefs."
+      ]
+    },
+    {
+      "intent_name": "Cognitive Flexibility",
+      "definition": "Enhancing the ability to think flexibly and adapt.",
+      "examples": [
+        "Listening to diverse genres to expand cognitive flexibility.",
+        "Using music to solve problems in unique ways."
+      ]
+    },
+    {
+      "intent_name": "Social Integration",
+      "definition": "Fostering integration and belonging within social groups.",
+      "examples": [
+        "Joining a band to integrate into a community.",
+        "Participating in music festivals to connect with others."
+      ]
+    }
+  ]
+}

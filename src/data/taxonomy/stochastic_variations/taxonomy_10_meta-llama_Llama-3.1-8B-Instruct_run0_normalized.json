@@ -1,0 +1,94 @@
+{
+  "intents": [
+    {
+      "intent_name": "EmotionRegulation",
+      "intent_name_canon": "emotion regulation",
+      "definition": "The process of managing and expressing emotions through music.",
+      "examples": [
+        "calm down with music",
+        "mood booster"
+      ]
+    },
+    {
+      "intent_name": "MotivationBoost",
+      "intent_name_canon": "motivation boost",
+      "definition": "The use of music to increase motivation and energy.",
+      "examples": [
+        "get pumped up",
+        "morning motivation"
+      ]
+    },
+    {
+      "intent_name": "CognitiveFocus",
+      "intent_name_canon": "cognitive focus",
+      "definition": "The use of music to enhance concentration and mental clarity.",
+      "examples": [
+        "study music",
+        "focus music"
+      ]
+    },
+    {
+      "intent_name": "SocialConnection",
+      "intent_name_canon": "social connection",
+      "definition": "The use of music to connect with others or feel a sense of community.",
+      "examples": [
+        "dance party",
+        "sing along"
+      ]
+    },
+    {
+      "intent_name": "MoodRepair",
+      "intent_name_canon": "mood repair",
+      "definition": "The use of music to improve or repair a negative mood.",
+      "examples": [
+        "sad song",
+        "cheer me up"
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "intent_name_canon": "nostalgia",
+      "definition": "The use of music to evoke memories and nostalgia.",
+      "examples": [
+        "throwback music",
+        "childhood memories"
+      ]
+    },
+    {
+      "intent_name": "Relaxation",
+      "intent_name_canon": "relaxation",
+      "definition": "The use of music to reduce stress and promote relaxation.",
+      "examples": [
+        "meditation music",
+        "sleep music"
+      ]
+    },
+    {
+      "intent_name": "EnergyBoost",
+      "intent_name_canon": "energy boost",
+      "definition": "The use of music to increase energy and alertness.",
+      "examples": [
+        "workout music",
+        "morning energizer"
+      ]
+    },
+    {
+      "intent_name": "SelfDiscovery",
+      "intent_name_canon": "self discovery",
+      "definition": "The use of music to explore and understand oneself.",
+      "examples": [
+        "inspirational music",
+        "self-reflection"
+      ]
+    },
+    {
+      "intent_name": "MemoryTrigger",
+      "intent_name_canon": "memory trigger",
+      "definition": "The use of music to recall memories and experiences.",
+      "examples": [
+        "memory lane",
+        "favorite song"
+      ]
+    }
+  ]
+}

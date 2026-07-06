@@ -1,0 +1,22 @@
+name: thesis310
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - ipykernel
+  - pandas
+  - numpy
+  - matplotlib
+  - seaborn
+  - pip
+  - pip:
+      - torch=2.1.2+cu118
+      - transformers=4.48.3
+      - accelerate=0.30.1
+      - tokenizers
+      - mistral-common
+      - sentence-transformers
+      - umap-learn
+      - plotly
+      - nbformat

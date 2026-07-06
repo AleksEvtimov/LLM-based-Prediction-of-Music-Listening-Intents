@@ -1,0 +1,84 @@
+{
+  "intents": [
+    {
+      "intent_name": "Mood Boost",
+      "definition": "Seeking to improve one's mood or emotional state.",
+      "examples": [
+        "Upbeat music",
+        "Happy memories"
+      ]
+    },
+    {
+      "intent_name": "Focus Flow",
+      "definition": "Creating an environment for concentration and productivity.",
+      "examples": [
+        "Instrumental music",
+        "Nature sounds"
+      ]
+    },
+    {
+      "intent_name": "Relaxation",
+      "definition": "Reducing stress and promoting relaxation.",
+      "examples": [
+        "Calming music",
+        "White noise"
+      ]
+    },
+    {
+      "intent_name": "Social Connection",
+      "definition": "Creating a sense of community or belonging.",
+      "examples": [
+        "Group playlists",
+        "Collaborative music projects"
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "definition": "Evoking memories of the past.",
+      "examples": [
+        "Childhood songs",
+        "Retro playlists"
+      ]
+    },
+    {
+      "intent_name": "Energy Boost",
+      "definition": "Increasing energy and motivation.",
+      "examples": [
+        "Upbeat playlists",
+        "Energizing music"
+      ]
+    },
+    {
+      "intent_name": "Emotional Expression",
+      "definition": "Exploring and expressing emotions through music.",
+      "examples": [
+        "Emotional lyrics",
+        "Experimental music"
+      ]
+    },
+    {
+      "intent_name": "Cognitive Stimulation",
+      "definition": "Engaging the mind and promoting cognitive function.",
+      "examples": [
+        "Complex music",
+        "Music puzzles"
+      ]
+    },
+    {
+      "intent_name": "Identity Formation",
+      "definition": "Exploring and expressing one's identity through music.",
+      "examples": [
+        "Personal playlists",
+        "Music discovery"
+      ]
+    },
+    {
+      "intent_name": "Regulation",
+      "definition": "Managing and regulating emotions through music.",
+      "examples": [
+        "Meditative music",
+        "Calming music"
+      ]
+    }
+  ]
+}

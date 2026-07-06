@@ -1,0 +1,94 @@
+{
+  "intents": [
+    {
+      "intent_name": "Anxiety Relief",
+      "intent_name_canon": "anxiety relief",
+      "definition": "Music intended to calm and soothe the listener, reducing feelings of anxiety and stress.",
+      "examples": [
+        "I'm feeling overwhelmed and need something calming to listen to.",
+        "I'm anxious before a big exam."
+      ]
+    },
+    {
+      "intent_name": "Focus Enhancement",
+      "intent_name_canon": "focus enhancement",
+      "definition": "Music intended to improve concentration and mental clarity, often used for productivity and work.",
+      "examples": [
+        "I need music to help me focus on my task.",
+        "I'm trying to study for an exam."
+      ]
+    },
+    {
+      "intent_name": "Mood Boost",
+      "intent_name_canon": "mood boost",
+      "definition": "Music intended to uplift and improve the listener's mood, often used to combat depression or sadness.",
+      "examples": [
+        "I'm feeling down and need something to cheer me up.",
+        "I need music to lift my spirits."
+      ]
+    },
+    {
+      "intent_name": "Memory Recall",
+      "intent_name_canon": "memory recall",
+      "definition": "Music intended to evoke memories and nostalgia, often used to reminisce or reflect on the past.",
+      "examples": [
+        "I want to listen to music that reminds me of my childhood.",
+        "I'm trying to remember a specific song from my past."
+      ]
+    },
+    {
+      "intent_name": "Relaxation",
+      "intent_name_canon": "relaxation",
+      "definition": "Music intended to calm and relax the listener, often used for unwinding or sleep.",
+      "examples": [
+        "I'm feeling stressed and need something to relax me.",
+        "I'm trying to fall asleep."
+      ]
+    },
+    {
+      "intent_name": "Social Connection",
+      "intent_name_canon": "social connection",
+      "definition": "Music intended to create a sense of community and shared experience, often used for social gatherings or events.",
+      "examples": [
+        "I want to listen to music with friends at a party.",
+        "I'm trying to create a playlist for a wedding."
+      ]
+    },
+    {
+      "intent_name": "Stress Relief",
+      "intent_name_canon": "stress relief",
+      "definition": "Music intended to reduce feelings of stress and tension, often used for exercise or physical activity.",
+      "examples": [
+        "I'm feeling stressed and need something to release tension.",
+        "I'm going for a run and need music to help me relax."
+      ]
+    },
+    {
+      "intent_name": "Calm Down",
+      "intent_name_canon": "calm down",
+      "definition": "Music intended to slow down the listener's heart rate and calm their emotions, often used in times of crisis.",
+      "examples": [
+        "I'm feeling overwhelmed and need something to calm me down.",
+        "I'm having a panic attack."
+      ]
+    },
+    {
+      "intent_name": "Energy Boost",
+      "intent_name_canon": "energy boost",
+      "definition": "Music intended to increase the listener's energy and motivation, often used for exercise or work.",
+      "examples": [
+        "I need music to get me pumped up for a workout.",
+        "I'm trying to stay focused during a long task."
+      ]
+    },
+    {
+      "intent_name": "Self-Discovery",
+      "intent_name_canon": "self-discovery",
+      "definition": "Music intended to help the listener explore their emotions and identity, often used for personal growth and reflection.",
+      "examples": [
+        "I'm trying to understand myself better through music.",
+        "I'm looking for music that resonates with my emotions."
+      ]
+    }
+  ]
+}

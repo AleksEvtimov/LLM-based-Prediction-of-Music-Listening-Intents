@@ -1,0 +1,84 @@
+{
+  "intents": [
+    {
+      "intent_name": "MoodBoost",
+      "definition": "Listening to music to enhance positive emotions and improve mood.",
+      "examples": [
+        "Happy music",
+        "Upbeat playlist"
+      ]
+    },
+    {
+      "intent_name": "FocusEnhancement",
+      "definition": "Listening to music to improve concentration and reduce distractions.",
+      "examples": [
+        "Classical music",
+        "Instrumental playlist"
+      ]
+    },
+    {
+      "intent_name": "MotivationBoost",
+      "definition": "Listening to music to increase motivation and energy.",
+      "examples": [
+        "Power music",
+        "Energetic playlist"
+      ]
+    },
+    {
+      "intent_name": "IdentityExpression",
+      "definition": "Listening to music to express or explore personal identity.",
+      "examples": [
+        "Genre-specific playlist",
+        "Music from childhood"
+      ]
+    },
+    {
+      "intent_name": "EmotionRegulation",
+      "definition": "Listening to music to manage and regulate emotions.",
+      "examples": [
+        "Calming music",
+        "Relaxing playlist"
+      ]
+    },
+    {
+      "intent_name": "SocialConnection",
+      "definition": "Listening to music to facilitate social connections and interactions.",
+      "examples": [
+        "Shared playlists",
+        "Music during gatherings"
+      ]
+    },
+    {
+      "intent_name": "MoodRepair",
+      "definition": "Listening to music to repair or improve a negative mood.",
+      "examples": [
+        "Sad music",
+        "Healing playlist"
+      ]
+    },
+    {
+      "intent_name": "ArousalModulation",
+      "definition": "Listening to music to increase or decrease arousal levels.",
+      "examples": [
+        "Relaxing music",
+        "Exciting playlist"
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "definition": "Listening to music to evoke fond memories and feelings of nostalgia.",
+      "examples": [
+        "Oldies playlist",
+        "Music from past experiences"
+      ]
+    },
+    {
+      "intent_name": "CreativityBoost",
+      "definition": "Listening to music to stimulate creativity and inspiration.",
+      "examples": [
+        "Inspiring music",
+        "Creative playlist"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "intents": [
+    {
+      "intent_name": "MoodBoost",
+      "definition": "Listening to music to enhance positive emotions and improve mood.",
+      "examples": [
+        "I'm feeling down, let me listen to some music to boost my mood.",
+        "I'm looking for music to help me feel happier."
+      ]
+    },
+    {
+      "intent_name": "FocusImprovement",
+      "definition": "Listening to music to enhance concentration and improve focus.",
+      "examples": [
+        "I need to focus on my work, let me find some music that will help me concentrate.",
+        "I'm having trouble focusing, let me listen to some music to help me stay on task."
+      ]
+    },
+    {
+      "intent_name": "IdentityExploration",
+      "definition": "Listening to music to explore and express personal identity.",
+      "examples": [
+        "I'm feeling confused about who I am, let me listen to some music that resonates with me and helps me explore my identity.",
+        "I want to create a playlist that represents who I am and my personal experiences."
+      ]
+    },
+    {
+      "intent_name": "SocialConnection",
+      "definition": "Listening to music to facilitate social connections and interactions.",
+      "examples": [
+        "I want to create a playlist to share with my friends and connect with them.",
+        "Let's listen to some music together and bond over our shared tastes."
+      ]
+    },
+    {
+      "intent_name": "MotivationBoost",
+      "definition": "Listening to music to increase motivation and productivity.",
+      "examples": [
+        "I need to get motivated to finish this project, let me listen to some music that will help me stay focused and productive.",
+        "I'm feeling unmotivated, let me find some music that will inspire me to take action."
+      ]
+    },
+    {
+      "intent_name": "EmotionRegulation",
+      "definition": "Listening to music to regulate and manage emotions.",
+      "examples": [
+        "I'm feeling angry and need to calm down, let me listen to some calming music.",
+        "I'm feeling anxious and need to relax, let me find some soothing music."
+      ]
+    },
+    {
+      "intent_name": "MemoryLane",
+      "definition": "Listening to music to evoke memories and nostalgia.",
+      "examples": [
+        "I want to create a playlist of songs that remind me of my childhood.",
+        "Let me listen to this song, it always takes me back to a special moment in my life."
+      ]
+    },
+    {
+      "intent_name": "CreativityBoost",
+      "definition": "Listening to music to enhance creativity and inspiration.",
+      "examples": [
+        "I'm feeling stuck in my creative process, let me listen to some music that will help me think outside the box.",
+        "I need some inspiration, let me find some music that will help me generate new ideas."
+      ]
+    },
+    {
+      "intent_name": "Relaxation",
+      "definition": "Listening to music to promote relaxation and reduce stress.",
+      "examples": [
+        "I'm feeling stressed and need to relax, let me find some calming music.",
+        "Let me listen to some soothing music before bed to help me unwind."
+      ]
+    },
+    {
+      "intent_name": "MoodRepair",
+      "definition": "Listening to music to repair and heal emotional wounds.",
+      "examples": [
+        "I'm feeling hurt and need to heal, let me listen to some music that will help me process my emotions.",
+        "Let me find some music that will help me feel better after a difficult day."
+      ]
+    }
+  ]
+}

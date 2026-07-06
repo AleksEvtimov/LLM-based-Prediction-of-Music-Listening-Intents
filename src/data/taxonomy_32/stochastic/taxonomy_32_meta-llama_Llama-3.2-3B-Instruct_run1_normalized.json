@@ -1,0 +1,292 @@
+{
+  "intents": [
+    {
+      "intent_name": "relaxation",
+      "intent_name_canon": "relaxation",
+      "definition": "To calm down and reduce stress.",
+      "examples": [
+        "listen to calming music",
+        "meditate to music"
+      ]
+    },
+    {
+      "intent_name": "focus",
+      "intent_name_canon": "focus",
+      "definition": "To concentrate and be productive.",
+      "examples": [
+        "listen to instrumental music",
+        "study with background noise"
+      ]
+    },
+    {
+      "intent_name": "energy boost",
+      "intent_name_canon": "energy boost",
+      "definition": "To increase motivation and energy.",
+      "examples": [
+        "listen to upbeat music",
+        "dance to energetic tracks"
+      ]
+    },
+    {
+      "intent_name": "nostalgia",
+      "intent_name_canon": "nostalgia",
+      "definition": "To evoke feelings of nostalgia and sentimentality.",
+      "examples": [
+        "listen to childhood songs",
+        "hear favorite childhood music"
+      ]
+    },
+    {
+      "intent_name": "mood repair",
+      "intent_name_canon": "mood repair",
+      "definition": "To improve one's current mood.",
+      "examples": [
+        "listen to happy music",
+        "hear uplifting songs"
+      ]
+    },
+    {
+      "intent_name": "emotional release",
+      "intent_name_canon": "emotional release",
+      "definition": "To express and release strong emotions.",
+      "examples": [
+        "listen to emotional music",
+        "cry to sad songs"
+      ]
+    },
+    {
+      "intent_name": "social bonding",
+      "intent_name_canon": "social bonding",
+      "definition": "To connect with others through music.",
+      "examples": [
+        "listen to music with friends",
+        "share favorite songs with family"
+      ]
+    },
+    {
+      "intent_name": "identity formation",
+      "intent_name_canon": "identity formation",
+      "definition": "To explore and express one's identity through music.",
+      "examples": [
+        "listen to music that inspires me",
+        "create playlists for different moods"
+      ]
+    },
+    {
+      "intent_name": "cognitive development",
+      "intent_name_canon": "cognitive development",
+      "definition": "To learn and improve cognitive skills through music.",
+      "examples": [
+        "listen to educational music",
+        "practice singing to improve vocal skills"
+      ]
+    },
+    {
+      "intent_name": "emotional regulation",
+      "intent_name_canon": "emotional regulation",
+      "definition": "To manage and regulate emotions through music.",
+      "examples": [
+        "listen to calming music before bed",
+        "hear soothing music during meditation"
+      ]
+    },
+    {
+      "intent_name": "creativity spark",
+      "intent_name_canon": "creativity spark",
+      "definition": "To stimulate creativity and imagination.",
+      "examples": [
+        "listen to experimental music",
+        "hear music that inspires creativity"
+      ]
+    },
+    {
+      "intent_name": "motivation boost",
+      "intent_name_canon": "motivation boost",
+      "definition": "To increase motivation and drive.",
+      "examples": [
+        "listen to motivational speeches",
+        "hear inspiring music"
+      ]
+    },
+    {
+      "intent_name": "self-reflection",
+      "intent_name_canon": "self-reflection",
+      "definition": "To reflect and introspect through music.",
+      "examples": [
+        "listen to music that evokes emotions",
+        "hear songs that tell a story"
+      ]
+    },
+    {
+      "intent_name": "arousal modulation",
+      "intent_name_canon": "arousal modulation",
+      "definition": "To adjust one's level of arousal through music.",
+      "examples": [
+        "listen to calming music before bed",
+        "hear energetic music to wake up"
+      ]
+    },
+    {
+      "intent_name": "relief",
+      "intent_name_canon": "relief",
+      "definition": "To find comfort and solace through music.",
+      "examples": [
+        "listen to soothing music",
+        "hear music that calms anxiety"
+      ]
+    },
+    {
+      "intent_name": "inspiration",
+      "intent_name_canon": "inspiration",
+      "definition": "To find inspiration and motivation through music.",
+      "examples": [
+        "listen to uplifting music",
+        "hear music that sparks creativity"
+      ]
+    },
+    {
+      "intent_name": "expression",
+      "intent_name_canon": "expression",
+      "definition": "To express oneself through music.",
+      "examples": [
+        "sing along to favorite songs",
+        "create music that reflects my mood"
+      ]
+    },
+    {
+      "intent_name": "self-care",
+      "intent_name_canon": "self-care",
+      "definition": "To prioritize one's well-being through music.",
+      "examples": [
+        "listen to calming music before bed",
+        "hear music that promotes relaxation"
+      ]
+    },
+    {
+      "intent_name": "joy",
+      "intent_name_canon": "joy",
+      "definition": "To experience happiness and joy through music.",
+      "examples": [
+        "listen to happy music",
+        "hear music that makes me smile"
+      ]
+    },
+    {
+      "intent_name": "excitement",
+      "intent_name_canon": "excitement",
+      "definition": "To experience excitement and enthusiasm through music.",
+      "examples": [
+        "listen to energetic music",
+        "hear music that gets me pumped up"
+      ]
+    },
+    {
+      "intent_name": "calmness",
+      "intent_name_canon": "calmness",
+      "definition": "To experience a sense of calmness and serenity.",
+      "examples": [
+        "listen to calming music",
+        "hear soothing sounds"
+      ]
+    },
+    {
+      "intent_name": "focus enhancement",
+      "intent_name_canon": "focus enhancement",
+      "definition": "To improve concentration and focus through music.",
+      "examples": [
+        "listen to instrumental music",
+        "hear music that blocks distractions"
+      ]
+    },
+    {
+      "intent_name": "emotional validation",
+      "intent_name_canon": "emotional validation",
+      "definition": "To acknowledge and validate emotions through music.",
+      "examples": [
+        "listen to music that understands me",
+        "hear songs that validate my feelings"
+      ]
+    },
+    {
+      "intent_name": "identity exploration",
+      "intent_name_canon": "identity exploration",
+      "definition": "To explore and discover new aspects of oneself through music.",
+      "examples": [
+        "listen to music that challenges me",
+        "hear songs that make me think"
+      ]
+    },
+    {
+      "intent_name": "catharsis",
+      "intent_name_canon": "catharsis",
+      "definition": "To release pent-up emotions through music.",
+      "examples": [
+        "listen to music that expresses my emotions",
+        "hear songs that help me process my feelings"
+      ]
+    },
+    {
+      "intent_name": "self-awareness",
+      "intent_name_canon": "self-awareness",
+      "definition": "To gain insight and understanding through music.",
+      "examples": [
+        "listen to music that inspires self-reflection",
+        "hear songs that make me think"
+      ]
+    },
+    {
+      "intent_name": "motivational boost",
+      "intent_name_canon": "motivational boost",
+      "definition": "To increase motivation and drive through music.",
+      "examples": [
+        "listen to motivational speeches",
+        "hear inspiring music"
+      ]
+    },
+    {
+      "intent_name": "relaxation response",
+      "intent_name_canon": "relaxation response",
+      "definition": "To induce a state of relaxation and calmness.",
+      "examples": [
+        "listen to calming music",
+        "hear soothing sounds"
+      ]
+    },
+    {
+      "intent_name": "emotional expression",
+      "intent_name_canon": "emotional expression",
+      "definition": "To express and convey emotions through music.",
+      "examples": [
+        "sing along to favorite songs",
+        "create music that reflects my mood"
+      ]
+    },
+    {
+      "intent_name": "insight",
+      "intent_name_canon": "insight",
+      "definition": "To gain new understanding and perspective through music.",
+      "examples": [
+        "listen to music that inspires self-reflection",
+        "hear songs that make me think"
+      ]
+    },
+    {
+      "intent_name": "self-care routine",
+      "intent_name_canon": "self-care routine",
+      "definition": "To prioritize self-care and well-being through music.",
+      "examples": [
+        "listen to calming music before bed",
+        "hear music that promotes relaxation"
+      ]
+    },
+    {
+      "intent_name": "emotional connection",
+      "intent_name_canon": "emotional connection",
+      "definition": "To form emotional connections through music.",
+      "examples": [
+        "listen to music that evokes emotions",
+        "hear songs that resonate with me"
+      ]
+    }
+  ]
+}

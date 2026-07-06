@@ -1,0 +1,84 @@
+{
+  "intents": [
+    {
+      "intent_name": "MoodBoost",
+      "definition": "Listening to music to enhance positive emotions and feelings.",
+      "examples": [
+        "Cheer me up",
+        "Feel happy"
+      ]
+    },
+    {
+      "intent_name": "FocusEnhancement",
+      "definition": "Listening to music to improve concentration and mental clarity.",
+      "examples": [
+        "Study music",
+        "Work music"
+      ]
+    },
+    {
+      "intent_name": "SocialConnection",
+      "definition": "Listening to music to strengthen relationships and bond with others.",
+      "examples": [
+        "Music for friends",
+        "Shared playlist"
+      ]
+    },
+    {
+      "intent_name": "IdentityExpression",
+      "definition": "Listening to music to express personal identity and individuality.",
+      "examples": [
+        "My genre",
+        "My style"
+      ]
+    },
+    {
+      "intent_name": "MotivationBoost",
+      "definition": "Listening to music to increase motivation and energy.",
+      "examples": [
+        "Workout music",
+        "Power song"
+      ]
+    },
+    {
+      "intent_name": "MoodRepair",
+      "definition": "Listening to music to alleviate negative emotions and feelings.",
+      "examples": [
+        "Sad music",
+        "Healing music"
+      ]
+    },
+    {
+      "intent_name": "MemoryRecall",
+      "definition": "Listening to music to stimulate memory and recall past experiences.",
+      "examples": [
+        "Nostalgic music",
+        "Oldies playlist"
+      ]
+    },
+    {
+      "intent_name": "CreativityBoost",
+      "definition": "Listening to music to stimulate creativity and inspiration.",
+      "examples": [
+        "Artistic music",
+        "Inspiring music"
+      ]
+    },
+    {
+      "intent_name": "Relaxation",
+      "definition": "Listening to music to promote relaxation and reduce stress.",
+      "examples": [
+        "Calming music",
+        "Spa music"
+      ]
+    },
+    {
+      "intent_name": "ArousalModulation",
+      "definition": "Listening to music to increase or decrease arousal levels.",
+      "examples": [
+        "Exciting music",
+        "Relaxing music"
+      ]
+    }
+  ]
+}

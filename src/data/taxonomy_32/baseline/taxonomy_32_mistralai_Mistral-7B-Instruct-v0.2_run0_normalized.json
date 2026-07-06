@@ -1,0 +1,256 @@
+{
+  "intents": [
+    {
+      "intent_name": "MoodBoost",
+      "intent_name_canon": "mood boost",
+      "definition": "Listening to music to enhance positive emotions and improve mood.",
+      "examples": [
+        "Cheer up",
+        "Feel happy"
+      ]
+    },
+    {
+      "intent_name": "FocusImprovement",
+      "intent_name_canon": "focus improvement",
+      "definition": "Listening to music to enhance concentration and improve focus.",
+      "examples": [
+        "Study music",
+        "Work music"
+      ]
+    },
+    {
+      "intent_name": "MotivationBoost",
+      "intent_name_canon": "motivation boost",
+      "definition": "Listening to music to increase motivation and energy.",
+      "examples": [
+        "Get pumped up",
+        "Feel energized"
+      ]
+    },
+    {
+      "intent_name": "Relaxation",
+      "intent_name_canon": "relaxation",
+      "definition": "Listening to music to reduce stress and promote relaxation.",
+      "examples": [
+        "Calm down",
+        "Unwind"
+      ]
+    },
+    {
+      "intent_name": "MemoryRecall",
+      "intent_name_canon": "memory recall",
+      "definition": "Listening to music to aid in memory recall and learning.",
+      "examples": [
+        "Study music",
+        "Learn a language"
+      ]
+    },
+    {
+      "intent_name": "IdentityExpression",
+      "intent_name_canon": "identity expression",
+      "definition": "Listening to music to express or explore personal identity.",
+      "examples": [
+        "Self-discovery",
+        "Express emotions"
+      ]
+    },
+    {
+      "intent_name": "SocialConnection",
+      "intent_name_canon": "social connection",
+      "definition": "Listening to music to facilitate social connections and communication.",
+      "examples": [
+        "Share music",
+        "Connect with others"
+      ]
+    },
+    {
+      "intent_name": "EmotionRegulation",
+      "intent_name_canon": "emotion regulation",
+      "definition": "Listening to music to regulate and manage emotions.",
+      "examples": [
+        "Calm down",
+        "Cry it out"
+      ]
+    },
+    {
+      "intent_name": "CreativityBoost",
+      "intent_name_canon": "creativity boost",
+      "definition": "Listening to music to enhance creativity and imagination.",
+      "examples": [
+        "Inspire creativity",
+        "Think outside the box"
+      ]
+    },
+    {
+      "intent_name": "MoodRepair",
+      "intent_name_canon": "mood repair",
+      "definition": "Listening to music to repair or improve a damaged mood.",
+      "examples": [
+        "Cheer up after a breakup",
+        "Feel better after a bad day"
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "intent_name_canon": "nostalgia",
+      "definition": "Listening to music to evoke feelings of nostalgia and reminisce.",
+      "examples": [
+        "Remember the past",
+        "Relive memories"
+      ]
+    },
+    {
+      "intent_name": "ArousalModulation",
+      "intent_name_canon": "arousal modulation",
+      "definition": "Listening to music to increase or decrease arousal levels.",
+      "examples": [
+        "Get excited",
+        "Calm down"
+      ]
+    },
+    {
+      "intent_name": "MoodSynchronization",
+      "intent_name_canon": "mood synchronization",
+      "definition": "Listening to music to synchronize moods with others.",
+      "examples": [
+        "Share a mood",
+        "Connect emotionally"
+      ]
+    },
+    {
+      "intent_name": "IdentityAffirmation",
+      "intent_name_canon": "identity affirmation",
+      "definition": "Listening to music to affirm and strengthen personal identity.",
+      "examples": [
+        "Affirm beliefs",
+        "Reinforce values"
+      ]
+    },
+    {
+      "intent_name": "MoodEnhancement",
+      "intent_name_canon": "mood enhancement",
+      "definition": "Listening to music to enhance and intensify positive emotions.",
+      "examples": [
+        "Feel elated",
+        "Feel euphoric"
+      ]
+    },
+    {
+      "intent_name": "MoodAlteration",
+      "intent_name_canon": "mood alteration",
+      "definition": "Listening to music to alter or change moods.",
+      "examples": [
+        "Change mood",
+        "Shift emotions"
+      ]
+    },
+    {
+      "intent_name": "IdentityExploration",
+      "intent_name_canon": "identity exploration",
+      "definition": "Listening to music to explore and discover new aspects of personal identity.",
+      "examples": [
+        "Discover new music",
+        "Expand musical tastes"
+      ]
+    },
+    {
+      "intent_name": "MoodElevation",
+      "intent_name_canon": "mood elevation",
+      "definition": "Listening to music to elevate moods to a higher level.",
+      "examples": [
+        "Feel ecstatic",
+        "Feel elated"
+      ]
+    },
+    {
+      "intent_name": "MoodElevationIntense",
+      "intent_name_canon": "mood elevation intense",
+      "definition": "Listening to music to elevate moods to an intense level.",
+      "examples": [
+        "Feel exhilarated",
+        "Feel ecstatic"
+      ]
+    },
+    {
+      "intent_name": "MoodElevationRelaxed",
+      "intent_name_canon": "mood elevation relaxed",
+      "definition": "Listening to music to elevate moods in a relaxed way.",
+      "examples": [
+        "Feel content",
+        "Feel peaceful"
+      ]
+    },
+    {
+      "intent_name": "placeholder_1",
+      "intent_name_canon": "placeholder_1",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_2",
+      "intent_name_canon": "placeholder_2",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_3",
+      "intent_name_canon": "placeholder_3",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_4",
+      "intent_name_canon": "placeholder_4",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_5",
+      "intent_name_canon": "placeholder_5",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_6",
+      "intent_name_canon": "placeholder_6",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_7",
+      "intent_name_canon": "placeholder_7",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_8",
+      "intent_name_canon": "placeholder_8",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_9",
+      "intent_name_canon": "placeholder_9",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_10",
+      "intent_name_canon": "placeholder_10",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_11",
+      "intent_name_canon": "placeholder_11",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_12",
+      "intent_name_canon": "placeholder_12",
+      "definition": "",
+      "examples": []
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "intents": [
+    {
+      "intent_name": "Mood Boost",
+      "definition": "Seeking to improve current emotional state or alleviate sadness.",
+      "examples": [
+        "Upbeat music",
+        "Happy memories"
+      ]
+    },
+    {
+      "intent_name": "Focus Flow",
+      "definition": "Engaging music to enhance concentration and productivity.",
+      "examples": [
+        "Instrumental tracks",
+        "Lo-fi beats"
+      ]
+    },
+    {
+      "intent_name": "Relaxation",
+      "definition": "Calming music to reduce stress and anxiety.",
+      "examples": [
+        "Nature sounds",
+        "Soft jazz"
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "definition": "Music evoking memories of the past.",
+      "examples": [
+        "Childhood songs",
+        "Old favorites"
+      ]
+    },
+    {
+      "intent_name": "Energy Boost",
+      "definition": "Music to increase energy and motivation.",
+      "examples": [
+        "Upbeat playlists",
+        "Energizing tracks"
+      ]
+    },
+    {
+      "intent_name": "Social Bonding",
+      "definition": "Music to facilitate social connection and community.",
+      "examples": [
+        "Group playlists",
+        "Duet songs"
+      ]
+    },
+    {
+      "intent_name": "Emotional Release",
+      "definition": "Music to express and process emotions.",
+      "examples": [
+        "Sad songs",
+        "Angsty lyrics"
+      ]
+    },
+    {
+      "intent_name": "Identity Expression",
+      "definition": "Music that reflects personal identity and style.",
+      "examples": [
+        "Personal playlists",
+        "Genre-specific music"
+      ]
+    },
+    {
+      "intent_name": "Cognitive Stimulation",
+      "definition": "Music to challenge and engage cognitive abilities.",
+      "examples": [
+        "Complex compositions",
+        "Musical puzzles"
+      ]
+    },
+    {
+      "intent_name": "Mood Repair",
+      "definition": "Music to alleviate and repair emotional pain.",
+      "examples": [
+        "Comforting songs",
+        "Soothing melodies"
+      ]
+    }
+  ]
+}

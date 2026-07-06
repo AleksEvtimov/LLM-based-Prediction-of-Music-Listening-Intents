@@ -1,0 +1,250 @@
+{
+  "intents": [
+    {
+      "intent_name": "Relaxation",
+      "intent_name_canon": "relaxation",
+      "definition": "Arousal modulation for stress relief and calmness.",
+      "examples": [
+        "Listening to soft piano music before bed.",
+        "Using ambient sounds to unwind after work."
+      ]
+    },
+    {
+      "intent_name": "Motivation",
+      "intent_name_canon": "motivation",
+      "definition": "Boosting energy and focus for tasks.",
+      "examples": [
+        "Playing upbeat songs during workouts.",
+        "Listening to motivational speeches while studying."
+      ]
+    },
+    {
+      "intent_name": "Calmness",
+      "intent_name_canon": "calmness",
+      "definition": "Emotion regulation through soothing music.",
+      "examples": [
+        "Listening to classical music during exams.",
+        "Using lullabies to fall asleep."
+      ]
+    },
+    {
+      "intent_name": "Inspiration",
+      "intent_name_canon": "inspiration",
+      "definition": "Stimulating creativity and ideas.",
+      "examples": [
+        "Listening to jazz in brainstorming sessions.",
+        "Using electronic music for art projects."
+      ]
+    },
+    {
+      "intent_name": "Focus",
+      "intent_name_canon": "focus",
+      "definition": "Enhancing concentration and mental clarity.",
+      "examples": [
+        "Playing instrumental music during work breaks.",
+        "Listening to calming music while reading."
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "intent_name_canon": "nostalgia",
+      "definition": "Recalling past experiences and emotions.",
+      "examples": [
+        "Listening to old favorites on repeat.",
+        "Using nostalgic playlists during holidays."
+      ]
+    },
+    {
+      "intent_name": "Identity",
+      "intent_name_canon": "identity",
+      "definition": "Expressing personal style and self-expression.",
+      "examples": [
+        "Wearing matching headphones with favorite bands.",
+        "Creating playlists based on personal memories."
+      ]
+    },
+    {
+      "intent_name": "Social Connection",
+      "intent_name_canon": "social connection",
+      "definition": "Building and maintaining relationships through music.",
+      "examples": [
+        "Sharing playlists with friends.",
+        "Listening to popular songs together online."
+      ]
+    },
+    {
+      "intent_name": "Regulation",
+      "intent_name_canon": "regulation",
+      "definition": "Managing emotions and behaviors through music.",
+      "examples": [
+        "Listening to calming music when feeling anxious.",
+        "Using upbeat music to boost mood."
+      ]
+    },
+    {
+      "intent_name": "Creativity",
+      "intent_name_canon": "creativity",
+      "definition": "Fostering imagination and artistic expression.",
+      "examples": [
+        "Writing lyrics while listening to indie music.",
+        "Using music to inspire poetry."
+      ]
+    },
+    {
+      "intent_name": "Mood Repair",
+      "intent_name_canon": "mood repair",
+      "definition": "Improving emotional state through music.",
+      "examples": [
+        "Listening to happy songs after a breakup.",
+        "Using sad music to process grief."
+      ]
+    },
+    {
+      "intent_name": "Reflection",
+      "intent_name_canon": "reflection",
+      "definition": "Reflecting on life experiences and feelings.",
+      "examples": [
+        "Listening to slow ballads while journaling.",
+        "Using music to reminisce about past events."
+      ]
+    },
+    {
+      "intent_name": "Energy Boost",
+      "intent_name_canon": "energy boost",
+      "definition": "Increasing vitality and enthusiasm.",
+      "examples": [
+        "Listening to energetic pop songs before a workout.",
+        "Using fast-paced music to get ready for a day."
+      ]
+    },
+    {
+      "intent_name": "Learning",
+      "intent_name_canon": "learning",
+      "definition": "Enhancing knowledge and understanding through music.",
+      "examples": [
+        "Listening to educational podcasts while commuting.",
+        "Using music to memorize facts."
+      ]
+    },
+    {
+      "intent_name": "Self-Expression",
+      "intent_name_canon": "self-expression",
+      "definition": "Communicating thoughts and feelings through music.",
+      "examples": [
+        "Creating playlists based on personal moods.",
+        "Using music to express anger or sadness."
+      ]
+    },
+    {
+      "intent_name": "Empathy",
+      "intent_name_canon": "empathy",
+      "definition": "Understanding and sharing others' emotions.",
+      "examples": [
+        "Listening to songs from different cultures.",
+        "Using music to connect with people who have similar experiences."
+      ]
+    },
+    {
+      "intent_name": "Memory Aid",
+      "intent_name_canon": "memory aid",
+      "definition": "Helping to remember information or events.",
+      "examples": [
+        "Using songs to recall important dates.",
+        "Listening to music from childhood to remember places."
+      ]
+    },
+    {
+      "intent_name": "Cognition",
+      "intent_name_canon": "cognition",
+      "definition": "Improving cognitive functions like memory and attention.",
+      "examples": [
+        "Listening to classical music while studying.",
+        "Using music to enhance problem-solving skills."
+      ]
+    },
+    {
+      "intent_name": "placeholder_1",
+      "intent_name_canon": "placeholder_1",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_2",
+      "intent_name_canon": "placeholder_2",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_3",
+      "intent_name_canon": "placeholder_3",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_4",
+      "intent_name_canon": "placeholder_4",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_5",
+      "intent_name_canon": "placeholder_5",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_6",
+      "intent_name_canon": "placeholder_6",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_7",
+      "intent_name_canon": "placeholder_7",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_8",
+      "intent_name_canon": "placeholder_8",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_9",
+      "intent_name_canon": "placeholder_9",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_10",
+      "intent_name_canon": "placeholder_10",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_11",
+      "intent_name_canon": "placeholder_11",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_12",
+      "intent_name_canon": "placeholder_12",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_13",
+      "intent_name_canon": "placeholder_13",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_14",
+      "intent_name_canon": "placeholder_14",
+      "definition": "",
+      "examples": []
+    }
+  ]
+}

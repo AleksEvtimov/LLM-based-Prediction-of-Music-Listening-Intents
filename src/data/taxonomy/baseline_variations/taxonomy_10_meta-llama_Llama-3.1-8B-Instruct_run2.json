@@ -1,0 +1,84 @@
+{
+  "intents": [
+    {
+      "intent_name": "MoodBoost",
+      "definition": "To improve one's current emotional state by listening to uplifting music.",
+      "examples": [
+        "I want to feel happier",
+        "I'm feeling down and need something to lift me up"
+      ]
+    },
+    {
+      "intent_name": "FocusEnhance",
+      "definition": "To concentrate and stay focused on a task by listening to music that aids productivity.",
+      "examples": [
+        "I need to study for an exam",
+        "I'm trying to meet a deadline"
+      ]
+    },
+    {
+      "intent_name": "MemoryNostalgia",
+      "definition": "To evoke memories and nostalgia by listening to music from a specific time period or genre.",
+      "examples": [
+        "I want to remember my childhood",
+        "I'm feeling nostalgic for the past"
+      ]
+    },
+    {
+      "intent_name": "SocialBond",
+      "definition": "To connect with others through shared musical experiences and emotions.",
+      "examples": [
+        "I'm going to a concert with friends",
+        "I want to bond with my family"
+      ]
+    },
+    {
+      "intent_name": "EmotionRegulate",
+      "definition": "To manage and regulate one's emotions through music.",
+      "examples": [
+        "I'm feeling anxious and need to calm down",
+        "I'm feeling overwhelmed and need to release my emotions"
+      ]
+    },
+    {
+      "intent_name": "MotivationBoost",
+      "definition": "To increase motivation and energy by listening to music that inspires and energizes.",
+      "examples": [
+        "I need to get pumped up for a workout",
+        "I'm feeling unmotivated and need a boost"
+      ]
+    },
+    {
+      "intent_name": "CognitiveRelax",
+      "definition": "To relax and reduce cognitive load by listening to calming music.",
+      "examples": [
+        "I'm feeling stressed and need to unwind",
+        "I'm trying to fall asleep"
+      ]
+    },
+    {
+      "intent_name": "IdentityExpression",
+      "definition": "To express and showcase one's personality, values, and style through music choices.",
+      "examples": [
+        "I want to show off my musical taste",
+        "I'm trying to fit in with a certain crowd"
+      ]
+    },
+    {
+      "intent_name": "SocialEscape",
+      "definition": "To temporarily escape from social pressures and stress by immersing oneself in music.",
+      "examples": [
+        "I need a break from social media",
+        "I'm feeling overwhelmed by social situations"
+      ]
+    },
+    {
+      "intent_name": "EmotionExplore",
+      "definition": "To explore and understand one's emotions through music.",
+      "examples": [
+        "I'm trying to understand why I'm feeling a certain way",
+        "I want to process my emotions"
+      ]
+    }
+  ]
+}

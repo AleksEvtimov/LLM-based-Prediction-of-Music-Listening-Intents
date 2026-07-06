@@ -1,0 +1,84 @@
+{
+  "intents": [
+    {
+      "intent_name": "Relaxation",
+      "definition": "A psychological state of calmness and reduced stress for emotional regulation.",
+      "examples": [
+        "Listening to soft piano music before bed.",
+        "Using ambient sounds to unwind after work."
+      ]
+    },
+    {
+      "intent_name": "Motivation",
+      "definition": "Boosting energy and focus for increased productivity and engagement.",
+      "examples": [
+        "Playing upbeat music during workouts.",
+        "Listening to motivational speeches while studying."
+      ]
+    },
+    {
+      "intent_name": "Calmness",
+      "definition": "Achieving a peaceful state of mind for emotional stability.",
+      "examples": [
+        "Soothing classical music during meditation.",
+        "Listening to lullabies before bedtime."
+      ]
+    },
+    {
+      "intent_name": "Inspiration",
+      "definition": "Generating creative ideas and enhancing cognitive functions.",
+      "examples": [
+        "Listening to jazz while brainstorming.",
+        "Using electronic music for artistic inspiration."
+      ]
+    },
+    {
+      "intent_name": "Identity",
+      "definition": "Establishing personal identity through music choices.",
+      "examples": [
+        "Choosing indie rock to express individuality.",
+        "Selecting pop songs to align with current trends."
+      ]
+    },
+    {
+      "intent_name": "Connection",
+      "definition": "Enhancing social bonds through shared musical experiences.",
+      "examples": [
+        "Listening to the same album with friends.",
+        "Participating in karaoke night to bond."
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "definition": "Recalling past experiences and emotions through music.",
+      "examples": [
+        "Listening to old favorites on a rainy day.",
+        "Playing music from childhood at a family gathering."
+      ]
+    },
+    {
+      "intent_name": "Focus",
+      "definition": "Concentrating on tasks by reducing distractions and increasing mental clarity.",
+      "examples": [
+        "Listening to instrumental music while working.",
+        "Using calming music during exams."
+      ]
+    },
+    {
+      "intent_name": "Emotional Release",
+      "definition": "Expressing and processing emotions through music.",
+      "examples": [
+        "Listening to sad songs when feeling down.",
+        "Playing upbeat music to celebrate."
+      ]
+    },
+    {
+      "intent_name": "Stimulation",
+      "definition": "Increasing alertness and energy levels for heightened awareness.",
+      "examples": [
+        "Playing fast-paced music during study sessions.",
+        "Listening to energetic music before a workout."
+      ]
+    }
+  ]
+}

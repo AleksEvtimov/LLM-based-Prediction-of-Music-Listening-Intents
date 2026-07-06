@@ -1,0 +1,84 @@
+{
+  "intents": [
+    {
+      "intent_name": "Relaxation",
+      "definition": "Reduces stress and promotes calmness for emotional regulation.",
+      "examples": [
+        "Listening to soft instrumental music before bed",
+        "Using ambient sounds to unwind after work"
+      ]
+    },
+    {
+      "intent_name": "Motivation",
+      "definition": "Boosts energy and focus for increased productivity and engagement.",
+      "examples": [
+        "Playing upbeat music during workouts",
+        "Listening to motivational speeches while studying"
+      ]
+    },
+    {
+      "intent_name": "Cognition",
+      "definition": "Enhances memory and cognitive functions through specific types of music.",
+      "examples": [
+        "Listening to classical music while learning a new language",
+        "Using jazz to improve problem-solving skills"
+      ]
+    },
+    {
+      "intent_name": "Identity",
+      "definition": "Fosters personal expression and self-identity through music choices.",
+      "examples": [
+        "Choosing indie rock to align with personal values",
+        "Listening to folk music to connect with cultural heritage"
+      ]
+    },
+    {
+      "intent_name": "Social Bonding",
+      "definition": "Facilitates social interaction and connection through shared musical experiences.",
+      "examples": [
+        "Listening to the same album with friends",
+        "Participating in karaoke night to bond with colleagues"
+      ]
+    },
+    {
+      "intent_name": "Arousal",
+      "definition": "Increases excitement and energy levels for heightened emotions.",
+      "examples": [
+        "Listening to loud electronic dance music at a club",
+        "Using fast-paced music to energize during a run"
+      ]
+    },
+    {
+      "intent_name": "Focus",
+      "definition": "Improves concentration and mental clarity through specific musical styles.",
+      "examples": [
+        "Listening to classical music while writing",
+        "Using instrumental tracks to enhance reading comprehension"
+      ]
+    },
+    {
+      "intent_name": "Mood Repair",
+      "definition": "Helps alleviate negative feelings and uplifts spirits.",
+      "examples": [
+        "Listening to happy pop songs after a breakup",
+        "Using uplifting music to cope with sadness"
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "definition": "Recalls past experiences and emotions through familiar music.",
+      "examples": [
+        "Listening to old favorites from college days",
+        "Using nostalgic tunes to remember childhood memories"
+      ]
+    },
+    {
+      "intent_name": "Inspiration",
+      "definition": "Stimulates creativity and imagination through inspiring music.",
+      "examples": [
+        "Listening to experimental music to spark artistic ideas",
+        "Using inspirational songs to motivate creative projects"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "intents": [
+    {
+      "intent_name": "Mood Boost",
+      "definition": "Seeking a boost in energy and happiness.",
+      "examples": [
+        "Upbeat music",
+        "Happy memories"
+      ]
+    },
+    {
+      "intent_name": "Focus Flow",
+      "definition": "Improving concentration and mental clarity.",
+      "examples": [
+        "Instrumental music",
+        "Nature sounds"
+      ]
+    },
+    {
+      "intent_name": "Relaxation",
+      "definition": "Reducing stress and promoting calmness.",
+      "examples": [
+        "Calming music",
+        "Nature sounds"
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "definition": "Evoking memories and emotions from the past.",
+      "examples": [
+        "Childhood songs",
+        "Classic hits"
+      ]
+    },
+    {
+      "intent_name": "Energy Surge",
+      "definition": "Increasing motivation and physical energy.",
+      "examples": [
+        "Upbeat dance tracks",
+        "Energizing playlists"
+      ]
+    },
+    {
+      "intent_name": "Mood Repair",
+      "definition": "Coping with negative emotions and improving mood.",
+      "examples": [
+        "Soothing music",
+        "Comforting melodies"
+      ]
+    },
+    {
+      "intent_name": "Social Connection",
+      "definition": "Feeling connected to others through music.",
+      "examples": [
+        "Group playlists",
+        "Collaborative music projects"
+      ]
+    },
+    {
+      "intent_name": "Emotional Expression",
+      "definition": "Exploring and expressing emotions through music.",
+      "examples": [
+        "Emotional lyrics",
+        "Vocal music"
+      ]
+    },
+    {
+      "intent_name": "Cognitive Stimulation",
+      "definition": "Improving mental agility and problem-solving.",
+      "examples": [
+        "Complex music",
+        "Musical puzzles"
+      ]
+    },
+    {
+      "intent_name": "Identity Exploration",
+      "definition": "Discovering and expressing personal identity through music.",
+      "examples": [
+        "Personal playlists",
+        "Music discovery"
+      ]
+    }
+  ]
+}

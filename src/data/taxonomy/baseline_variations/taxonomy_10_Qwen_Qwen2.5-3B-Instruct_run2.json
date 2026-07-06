@@ -1,0 +1,84 @@
+{
+  "intents": [
+    {
+      "intent_name": "Relaxation",
+      "definition": "Arousal modulation for stress relief and calmness.",
+      "examples": [
+        "Listening to soft piano music before bed.",
+        "Using ambient sounds to unwind after work."
+      ]
+    },
+    {
+      "intent_name": "Motivation",
+      "definition": "Boosting energy and focus for tasks at hand.",
+      "examples": [
+        "Playing upbeat songs during workouts.",
+        "Listening to motivational speeches while studying."
+      ]
+    },
+    {
+      "intent_name": "Cognition",
+      "definition": "Enhancing mental clarity and memory retention.",
+      "examples": [
+        "Listening to classical music while reading.",
+        "Using instrumental tracks for concentration exercises."
+      ]
+    },
+    {
+      "intent_name": "Identity",
+      "definition": "Expressing personal style and self-expression through music.",
+      "examples": [
+        "Wearing concert t-shirts to feel connected to a band.",
+        "Creating playlists based on favorite artists."
+      ]
+    },
+    {
+      "intent_name": "Social",
+      "definition": "Facilitating social bonding and connection.",
+      "examples": [
+        "Sharing playlists with friends.",
+        "Attending concerts with peers."
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "definition": "Recalling past experiences and emotions through music.",
+      "examples": [
+        "Listening to old favorites from high school.",
+        "Playing music from childhood holidays."
+      ]
+    },
+    {
+      "intent_name": "Emotion",
+      "definition": "Regulating and expressing emotions through music.",
+      "examples": [
+        "Listening to sad songs when feeling down.",
+        "Playing happy tunes to celebrate."
+      ]
+    },
+    {
+      "intent_name": "Focus",
+      "definition": "Improving concentration and attention span.",
+      "examples": [
+        "Using instrumental tracks for deep work.",
+        "Listening to calming music during meditation."
+      ]
+    },
+    {
+      "intent_name": "Mood Repair",
+      "definition": "Recovering from negative moods and restoring well-being.",
+      "examples": [
+        "Listening to uplifting songs after a breakup.",
+        "Playing cheerful music after a long day."
+      ]
+    },
+    {
+      "intent_name": "Inspiration",
+      "definition": "Generating creative ideas and motivation.",
+      "examples": [
+        "Listening to jazz while brainstorming.",
+        "Using electronic beats for songwriting sessions."
+      ]
+    }
+  ]
+}

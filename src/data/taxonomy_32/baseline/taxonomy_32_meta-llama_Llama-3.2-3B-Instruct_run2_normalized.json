@@ -1,0 +1,268 @@
+{
+  "intents": [
+    {
+      "intent_name": "relaxation",
+      "intent_name_canon": "relaxation",
+      "definition": "To calm down and reduce stress, promoting a sense of tranquility and peacefulness.",
+      "examples": [
+        "listen to calming music",
+        "unwind with soothing sounds"
+      ]
+    },
+    {
+      "intent_name": "focus",
+      "intent_name_canon": "focus",
+      "definition": "To concentrate and concentrate on a task, improving productivity and mental clarity.",
+      "examples": [
+        "listen to instrumental music",
+        "block distracting sounds"
+      ]
+    },
+    {
+      "intent_name": "energy boost",
+      "intent_name_canon": "energy boost",
+      "definition": "To increase energy levels and motivation, enhancing physical and mental performance.",
+      "examples": [
+        "listen to upbeat music",
+        "dance to energetic beats"
+      ]
+    },
+    {
+      "intent_name": "nostalgia",
+      "intent_name_canon": "nostalgia",
+      "definition": "To evoke feelings of fond memories and sentimental value, promoting emotional connection.",
+      "examples": [
+        "listen to childhood favorites",
+        "hear classic hits"
+      ]
+    },
+    {
+      "intent_name": "inspiration",
+      "intent_name_canon": "inspiration",
+      "definition": "To stimulate creativity and imagination, fostering artistic expression and innovation.",
+      "examples": [
+        "listen to ambient music",
+        "explore new sounds"
+      ]
+    },
+    {
+      "intent_name": "calm down",
+      "intent_name_canon": "calm down",
+      "definition": "To reduce anxiety and stress, promoting relaxation and emotional balance.",
+      "examples": [
+        "listen to calming music",
+        "breathe deeply"
+      ]
+    },
+    {
+      "intent_name": "upbeat",
+      "intent_name_canon": "upbeat",
+      "definition": "To increase happiness and positivity, enhancing mood and social interaction.",
+      "examples": [
+        "listen to happy music",
+        "dance with friends"
+      ]
+    },
+    {
+      "intent_name": "mindfulness",
+      "intent_name_canon": "mindfulness",
+      "definition": "To cultivate present-moment awareness, promoting mental clarity and inner peace.",
+      "examples": [
+        "listen to nature sounds",
+        "meditate with music"
+      ]
+    },
+    {
+      "intent_name": "creativity",
+      "intent_name_canon": "creativity",
+      "definition": "To stimulate imagination and innovation, fostering artistic expression and problem-solving.",
+      "examples": [
+        "listen to experimental music",
+        "explore new genres"
+      ]
+    },
+    {
+      "intent_name": "relate",
+      "intent_name_canon": "relate",
+      "definition": "To connect with others, promoting social bonding and emotional understanding.",
+      "examples": [
+        "listen to music with friends",
+        "share favorite songs"
+      ]
+    },
+    {
+      "intent_name": "motivate",
+      "intent_name_canon": "motivate",
+      "definition": "To increase motivation and drive, enhancing goal-oriented behavior and achievement.",
+      "examples": [
+        "listen to motivational music",
+        "set goals with music"
+      ]
+    },
+    {
+      "intent_name": "emotional regulation",
+      "intent_name_canon": "emotional regulation",
+      "definition": "To manage and regulate emotions, promoting emotional balance and well-being.",
+      "examples": [
+        "listen to calming music",
+        "reflect on emotions"
+      ]
+    },
+    {
+      "intent_name": "identity",
+      "intent_name_canon": "identity",
+      "definition": "To explore and express personal identity, promoting self-awareness and confidence.",
+      "examples": [
+        "listen to music that resonates",
+        "create playlists"
+      ]
+    },
+    {
+      "intent_name": "social connection",
+      "intent_name_canon": "social connection",
+      "definition": "To feel connected to others, promoting social bonding and community.",
+      "examples": [
+        "listen to music with friends",
+        "share favorite artists"
+      ]
+    },
+    {
+      "intent_name": "arousal",
+      "intent_name_canon": "arousal",
+      "definition": "To increase or decrease physical and emotional arousal, enhancing or calming the body.",
+      "examples": [
+        "listen to energetic music",
+        "relax with soothing sounds"
+      ]
+    },
+    {
+      "intent_name": "catharsis",
+      "intent_name_canon": "catharsis",
+      "definition": "To release and process emotions, promoting emotional release and healing.",
+      "examples": [
+        "listen to emotional music",
+        "write about feelings"
+      ]
+    },
+    {
+      "intent_name": "insight",
+      "intent_name_canon": "insight",
+      "definition": "To gain new understanding and perspective, promoting mental clarity and growth.",
+      "examples": [
+        "listen to thought-provoking music",
+        "reflect on experiences"
+      ]
+    },
+    {
+      "intent_name": "self-care",
+      "intent_name_canon": "self-care",
+      "definition": "To prioritize personal well-being, promoting relaxation and rejuvenation.",
+      "examples": [
+        "listen to calming music",
+        "take breaks"
+      ]
+    },
+    {
+      "intent_name": "excitement",
+      "intent_name_canon": "excitement",
+      "definition": "To increase enthusiasm and excitement, enhancing motivation and engagement.",
+      "examples": [
+        "listen to energetic music",
+        "explore new artists"
+      ]
+    },
+    {
+      "intent_name": "healing",
+      "intent_name_canon": "healing",
+      "definition": "To promote physical and emotional healing, enhancing well-being and recovery.",
+      "examples": [
+        "listen to soothing music",
+        "meditate with nature"
+      ]
+    },
+    {
+      "intent_name": "emotional expression",
+      "intent_name_canon": "emotional expression",
+      "definition": "To express and communicate emotions, promoting emotional intelligence and connection.",
+      "examples": [
+        "listen to emotional music",
+        "write about feelings"
+      ]
+    },
+    {
+      "intent_name": "creativity boost",
+      "intent_name_canon": "creativity boost",
+      "definition": "To stimulate imagination and innovation, fostering artistic expression and problem-solving.",
+      "examples": [
+        "listen to experimental music",
+        "explore new genres"
+      ]
+    },
+    {
+      "intent_name": "self-discovery",
+      "intent_name_canon": "self-discovery",
+      "definition": "To explore and understand personal identity, promoting self-awareness and confidence.",
+      "examples": [
+        "listen to music that resonates",
+        "create playlists"
+      ]
+    },
+    {
+      "intent_name": "social bonding",
+      "intent_name_canon": "social bonding",
+      "definition": "To feel connected to others, promoting social bonding and community.",
+      "examples": [
+        "listen to music with friends",
+        "share favorite artists"
+      ]
+    },
+    {
+      "intent_name": "placeholder_1",
+      "intent_name_canon": "placeholder_1",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_2",
+      "intent_name_canon": "placeholder_2",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_3",
+      "intent_name_canon": "placeholder_3",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_4",
+      "intent_name_canon": "placeholder_4",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_5",
+      "intent_name_canon": "placeholder_5",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_6",
+      "intent_name_canon": "placeholder_6",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_7",
+      "intent_name_canon": "placeholder_7",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_8",
+      "intent_name_canon": "placeholder_8",
+      "definition": "",
+      "examples": []
+    }
+  ]
+}

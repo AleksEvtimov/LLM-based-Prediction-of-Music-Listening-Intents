@@ -1,0 +1,369 @@
+{
+  "intents": [
+    {
+      "intent_name": "relaxation",
+      "definition": "To calm down and reduce stress or anxiety.",
+      "examples": ["listen to calming music", "unwind with soothing sounds"]
+    },
+    {
+      "intent_name": "focus",
+      "definition": "To concentrate and be productive.",
+      "examples": ["listen to instrumental music", "block distracting sounds"]
+    },
+    {
+      "intent_name": "energy boost",
+      "definition": "To increase alertness and motivation.",
+      "examples": ["listen to upbeat music", "energizing playlist"]
+    },
+    {
+      "intent_name": "nostalgia",
+      "definition": "To evoke feelings of fond memories and sentiment.",
+      "examples": ["listen to childhood favorites", "classic music"]
+    },
+    {
+      "intent_name": "social bonding",
+      "definition": "To connect with others through shared experiences.",
+      "examples": ["listen to music with friends", "group playlist"]
+    },
+    {
+      "intent_name": "self-expression",
+      "definition": "To convey emotions and personality through music.",
+      "examples": ["listen to personal playlists", "discover new artists"]
+    },
+    {
+      "intent_name": "mood repair",
+      "definition": "To improve one's emotional state.",
+      "examples": ["listen to uplifting music", "healing sounds"]
+    },
+    {
+      "intent_name": "emotional regulation",
+      "definition": "To manage and balance emotions.",
+      "examples": ["listen to calming music", "regulate mood"]
+    },
+    {
+      "intent_name": "creativity spark",
+      "definition": "To stimulate imagination and inspiration.",
+      "examples": ["listen to experimental music", "innovative sounds"]
+    },
+    {
+      "intent_name": "identity exploration",
+      "definition": "To discover and express one's personality.",
+      "examples": ["listen to eclectic music", "discovery playlist"]
+    },
+    {
+      "intent_name": "catharsis",
+      "definition": "To release and process emotions.",
+      "examples": ["listen to emotional music", "healing sounds"]
+    },
+    {
+      "intent_name": "arousal modulation",
+      "definition": "To adjust emotional intensity.",
+      "examples": ["listen to calming music", "energizing playlist"]
+    },
+    {
+      "intent_name": "emotional validation",
+      "definition": "To acknowledge and accept emotions.",
+      "examples": ["listen to emotional music", "emotional release"]
+    },
+    {
+      "intent_name": "motivation boost",
+      "definition": "To increase drive and enthusiasm.",
+      "examples": ["listen to uplifting music", "inspirational playlist"]
+    },
+    {
+      "intent_name": "self-care",
+      "definition": "To prioritize one's well-being.",
+      "examples": ["listen to calming music", "relaxing sounds"]
+    },
+    {
+      "intent_name": "emotional awareness",
+      "definition": "To recognize and understand emotions.",
+      "examples": ["listen to emotional music", "emotional intelligence"]
+    },
+    {
+      "intent_name": "mindfulness",
+      "definition": "To be present and aware.",
+      "examples": ["listen to calming music", "meditative sounds"]
+    },
+    {
+      "intent_name": "emotional release",
+      "definition": "To express and let go of emotions.",
+      "examples": ["listen to emotional music", "healing sounds"]
+    },
+    {
+      "intent_name": "cognitive development",
+      "definition": "To improve mental clarity and focus.",
+      "examples": ["listen to instrumental music", "brain training"]
+    },
+    {
+      "intent_name": "emotional regulation",
+      "definition": "To manage and balance emotions.",
+      "examples": ["listen to calming music", "regulate mood"]
+    },
+    {
+      "intent_name": "self-reflection",
+      "definition": "To examine and understand oneself.",
+      "examples": ["listen to introspective music", "self-discovery"]
+    },
+    {
+      "intent_name": "emotional intelligence",
+      "definition": "To understand and manage emotions.",
+      "examples": ["listen to emotional music", "emotional awareness"]
+    },
+    {
+      "intent_name": "creativity spark",
+      "definition": "To stimulate imagination and inspiration.",
+      "examples": ["listen to experimental music", "innovative sounds"]
+    },
+    {
+      "intent_name": "identity exploration",
+      "definition": "To discover and express one's personality.",
+      "examples": ["listen to eclectic music", "discovery playlist"]
+    },
+    {
+      "intent_name": "catharsis",
+      "definition": "To release and process emotions.",
+      "examples": ["listen to emotional music", "healing sounds"]
+    },
+    {
+      "intent_name": "arousal modulation",
+      "definition": "To adjust emotional intensity.",
+      "examples": ["listen to calming music", "energizing playlist"]
+    },
+    {
+      "intent_name": "emotional validation",
+      "definition": "To acknowledge and accept emotions.",
+      "examples": ["listen to emotional music", "emotional release"]
+    },
+    {
+      "intent_name": "motivation boost",
+      "definition": "To increase drive and enthusiasm.",
+      "examples": ["listen to uplifting music", "inspirational playlist"]
+    },
+    {
+      "intent_name": "self-care",
+      "definition": "To prioritize one's well-being.",
+      "examples": ["listen to calming music", "relaxing sounds"]
+    },
+    {
+      "intent_name": "emotional awareness",
+      "definition": "To recognize and understand emotions.",
+      "examples": ["listen to emotional music", "emotional intelligence"]
+    },
+    {
+      "intent_name": "mindfulness",
+      "definition": "To be present and aware.",
+      "examples": ["listen to calming music", "meditative sounds"]
+    },
+    {
+      "intent_name": "emotional release",
+      "definition": "To express and let go of emotions.",
+      "examples": ["listen to emotional music", "healing sounds"]
+    },
+    {
+      "intent_name": "cognitive development",
+      "definition": "To improve mental clarity and focus.",
+      "examples": ["listen to instrumental music", "brain training"]
+    },
+    {
+      "intent_name": "emotional regulation",
+      "definition": "To manage and balance emotions.",
+      "examples": ["listen to calming music", "regulate mood"]
+    },
+    {
+      "intent_name": "self-reflection",
+      "definition": "To examine and understand oneself.",
+      "examples": ["listen to introspective music", "self-discovery"]
+    },
+    {
+      "intent_name": "emotional intelligence",
+      "definition": "To understand and manage emotions.",
+      "examples": ["listen to emotional music", "emotional awareness"]
+    },
+    {
+      "intent_name": "creativity spark",
+      "definition": "To stimulate imagination and inspiration.",
+      "examples": ["listen to experimental music", "innovative sounds"]
+    },
+    {
+      "intent_name": "identity exploration",
+      "definition": "To discover and express one's personality.",
+      "examples": ["listen to eclectic music", "discovery playlist"]
+    },
+    {
+      "intent_name": "catharsis",
+      "definition": "To release and process emotions.",
+      "examples": ["listen to emotional music", "healing sounds"]
+    },
+    {
+      "intent_name": "arousal modulation",
+      "definition": "To adjust emotional intensity.",
+      "examples": ["listen to calming music", "energizing playlist"]
+    },
+    {
+      "intent_name": "emotional validation",
+      "definition": "To acknowledge and accept emotions.",
+      "examples": ["listen to emotional music", "emotional release"]
+    },
+    {
+      "intent_name": "motivation boost",
+      "definition": "To increase drive and enthusiasm.",
+      "examples": ["listen to uplifting music", "inspirational playlist"]
+    },
+    {
+      "intent_name": "self-care",
+      "definition": "To prioritize one's well-being.",
+      "examples": ["listen to calming music", "relaxing sounds"]
+    },
+    {
+      "intent_name": "emotional awareness",
+      "definition": "To recognize and understand emotions.",
+      "examples": ["listen to emotional music", "emotional intelligence"]
+    },
+    {
+      "intent_name": "mindfulness",
+      "definition": "To be present and aware.",
+      "examples": ["listen to calming music", "meditative sounds"]
+    },
+    {
+      "intent_name": "emotional release",
+      "definition": "To express and let go of emotions.",
+      "examples": ["listen to emotional music", "healing sounds"]
+    },
+    {
+      "intent_name": "cognitive development",
+      "definition": "To improve mental clarity and focus.",
+      "examples": ["listen to instrumental music", "brain training"]
+    },
+    {
+      "intent_name": "emotional regulation",
+      "definition": "To manage and balance emotions.",
+      "examples": ["listen to calming music", "regulate mood"]
+    },
+    {
+      "intent_name": "self-reflection",
+      "definition": "To examine and understand oneself.",
+      "examples": ["listen to introspective music", "self-discovery"]
+    },
+    {
+      "intent_name": "emotional intelligence",
+      "definition": "To understand and manage emotions.",
+      "examples": ["listen to emotional music", "emotional awareness"]
+    },
+    {
+      "intent_name": "creativity spark",
+      "definition": "To stimulate imagination and inspiration.",
+      "examples": ["listen to experimental music", "innovative sounds"]
+    },
+    {
+      "intent_name": "identity exploration",
+      "definition": "To discover and express one's personality.",
+      "examples": ["listen to eclectic music", "discovery playlist"]
+    },
+    {
+      "intent_name": "catharsis",
+      "definition": "To release and process emotions.",
+      "examples": ["listen to emotional music", "healing sounds"]
+    },
+    {
+      "intent_name": "arousal modulation",
+      "definition": "To adjust emotional intensity.",
+      "examples": ["listen to calming music", "energizing playlist"]
+    },
+    {
+      "intent_name": "emotional validation",
+      "definition": "To acknowledge and accept emotions.",
+      "examples": ["listen to emotional music", "emotional release"]
+    },
+    {
+      "intent_name": "motivation boost",
+      "definition": "To increase drive and enthusiasm.",
+      "examples": ["listen to uplifting music", "inspirational playlist"]
+    },
+    {
+      "intent_name": "self-care",
+      "definition": "To prioritize one's well-being.",
+      "examples": ["listen to calming music", "relaxing sounds"]
+    },
+    {
+      "intent_name": "emotional awareness",
+      "definition": "To recognize and understand emotions.",
+      "examples": ["listen to emotional music", "emotional intelligence"]
+    },
+    {
+      "intent_name": "mindfulness",
+      "definition": "To be present and aware.",
+      "examples": ["listen to calming music", "meditative sounds"]
+    },
+    {
+      "intent_name": "emotional release",
+      "definition": "To express and let go of emotions.",
+      "examples": ["listen to emotional music", "healing sounds"]
+    },
+    {
+      "intent_name": "cognitive development",
+      "definition": "To improve mental clarity and focus.",
+      "examples": ["listen to instrumental music", "brain training"]
+    },
+    {
+      "intent_name": "emotional regulation",
+      "definition": "To manage and balance emotions.",
+      "examples": ["listen to calming music", "regulate mood"]
+    },
+    {
+      "intent_name": "self-reflection",
+      "definition": "To examine and understand oneself.",
+      "examples": ["listen to introspective music", "self-discovery"]
+    },
+    {
+      "intent_name": "emotional intelligence",
+      "definition": "To understand and manage emotions.",
+      "examples": ["listen to emotional music", "emotional awareness"]
+    },
+    {
+      "intent_name": "creativity spark",
+      "definition": "To stimulate imagination and inspiration.",
+      "examples": ["listen to experimental music", "innovative sounds"]
+    },
+    {
+      "intent_name": "identity exploration",
+      "definition": "To discover and express one's personality.",
+      "examples": ["listen to eclectic music", "discovery playlist"]
+    },
+    {
+      "intent_name": "catharsis",
+      "definition": "To release and process emotions.",
+      "examples": ["listen to emotional music", "healing sounds"]
+    },
+    {
+      "intent_name": "arousal modulation",
+      "definition": "To adjust emotional intensity.",
+      "examples": ["listen to calming music", "energizing playlist"]
+    },
+    {
+      "intent_name": "emotional validation",
+      "definition": "To acknowledge and accept emotions.",
+      "examples": ["listen to emotional music", "emotional release"]
+    },
+    {
+      "intent_name": "motivation boost",
+      "definition": "To increase drive and enthusiasm.",
+      "examples": ["listen to uplifting music", "inspirational playlist"]
+    },
+    {
+      "intent_name": "self-care",
+      "definition": "To prioritize one's well-being.",
+      "examples": ["listen to calming music", "relaxing sounds"]
+    },
+    {
+      "intent_name": "emotional awareness",
+      "definition": "To recognize and understand emotions.",
+      "examples": ["listen to emotional music", "emotional intelligence"]
+    },
+    {
+      "intent_name": "mindfulness",
+      "definition": "To be present and aware.",
+      "examples": ["listen to calming music", "meditative sounds"]
+    }
+  ]
+}

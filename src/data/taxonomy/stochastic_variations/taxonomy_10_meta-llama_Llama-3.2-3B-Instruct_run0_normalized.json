@@ -1,0 +1,94 @@
+{
+  "intents": [
+    {
+      "intent_name": "Mood Boost",
+      "intent_name_canon": "mood boost",
+      "definition": "Seeking to improve current mood or emotional state.",
+      "examples": [
+        "upbeat music",
+        "happy memories"
+      ]
+    },
+    {
+      "intent_name": "Focus Flow",
+      "intent_name_canon": "focus flow",
+      "definition": "Creating an environment for concentrated work or productivity.",
+      "examples": [
+        "instrumental music",
+        "white noise"
+      ]
+    },
+    {
+      "intent_name": "Relaxation Mode",
+      "intent_name_canon": "relaxation mode",
+      "definition": "Inducing calmness and reducing stress.",
+      "examples": [
+        "nature sounds",
+        "slow tempo"
+      ]
+    },
+    {
+      "intent_name": "Energy Boost",
+      "intent_name_canon": "energy boost",
+      "definition": "Increasing energy levels and motivation.",
+      "examples": [
+        "upbeat dance tracks",
+        "energizing playlists"
+      ]
+    },
+    {
+      "intent_name": "Memory Lane",
+      "intent_name_canon": "memory lane",
+      "definition": "Nostalgically connecting with past experiences.",
+      "examples": [
+        "childhood songs",
+        "retro playlists"
+      ]
+    },
+    {
+      "intent_name": "Social Connection",
+      "intent_name_canon": "social connection",
+      "definition": "Enhancing social bonding and community.",
+      "examples": [
+        "group playlists",
+        "collaborative music projects"
+      ]
+    },
+    {
+      "intent_name": "Emotional Release",
+      "intent_name_canon": "emotional release",
+      "definition": "Expressing and processing emotions.",
+      "examples": [
+        "power ballads",
+        "sad songs"
+      ]
+    },
+    {
+      "intent_name": "Identity Expression",
+      "intent_name_canon": "identity expression",
+      "definition": "Representing personal identity through music.",
+      "examples": [
+        "personal playlists",
+        "music journals"
+      ]
+    },
+    {
+      "intent_name": "Cognitive Stimulation",
+      "intent_name_canon": "cognitive stimulation",
+      "definition": "Engaging the mind and promoting learning.",
+      "examples": [
+        "complex music theory",
+        "brain teasers"
+      ]
+    },
+    {
+      "intent_name": "Arousal Regulation",
+      "intent_name_canon": "arousal regulation",
+      "definition": "Modulating emotional arousal and sensitivity.",
+      "examples": [
+        "calming music",
+        "energizing beats"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "intents": [
+    {
+      "intent_name": "Anxiety Relief",
+      "intent_name_canon": "anxiety relief",
+      "definition": "Listening to music to calm and reduce feelings of anxiety.",
+      "examples": [
+        "I'm feeling stressed and need something calming.",
+        "I'm anxious about an exam."
+      ]
+    },
+    {
+      "intent_name": "Calm Focus",
+      "intent_name_canon": "calm focus",
+      "definition": "Listening to music to improve concentration and reduce distractions.",
+      "examples": [
+        "I need to focus on my work.",
+        "I'm trying to study for a test."
+      ]
+    },
+    {
+      "intent_name": "Catharsis",
+      "intent_name_canon": "catharsis",
+      "definition": "Listening to music to express and release strong emotions.",
+      "examples": [
+        "I'm feeling overwhelmed and need to scream.",
+        "I'm angry and need to let it out."
+      ]
+    },
+    {
+      "intent_name": "Cognitive Boost",
+      "intent_name_canon": "cognitive boost",
+      "definition": "Listening to music to enhance mental clarity and productivity.",
+      "examples": [
+        "I need a mental boost to get started.",
+        "I'm trying to be more productive."
+      ]
+    },
+    {
+      "intent_name": "Emotional Connection",
+      "intent_name_canon": "emotional connection",
+      "definition": "Listening to music to feel a sense of connection to others.",
+      "examples": [
+        "I'm feeling lonely and need some company.",
+        "I'm trying to connect with my partner."
+      ]
+    },
+    {
+      "intent_name": "Energy Boost",
+      "intent_name_canon": "energy boost",
+      "definition": "Listening to music to increase energy and motivation.",
+      "examples": [
+        "I'm feeling tired and need a pick-me-up.",
+        "I'm trying to get pumped up for a workout."
+      ]
+    },
+    {
+      "intent_name": "Escape",
+      "intent_name_canon": "escape",
+      "definition": "Listening to music to temporarily forget about problems and worries.",
+      "examples": [
+        "I need to get out of my head.",
+        "I'm trying to take a break from reality."
+      ]
+    },
+    {
+      "intent_name": "Exploration",
+      "intent_name_canon": "exploration",
+      "definition": "Listening to music to discover new genres, artists, or styles.",
+      "examples": [
+        "I'm looking for something new to listen to.",
+        "I want to discover some hidden gems."
+      ]
+    },
+    {
+      "intent_name": "Focus Flow",
+      "intent_name_canon": "focus flow",
+      "definition": "Listening to music to enter a state of complete concentration.",
+      "examples": [
+        "I need to get in the zone.",
+        "I'm trying to be fully immersed in my work."
+      ]
+    },
+    {
+      "intent_name": "Fun",
+      "intent_name_canon": "fun",
+      "definition": "Listening to music to have a good time and enjoy oneself.",
+      "examples": [
+        "I'm going to a party and need some fun music.",
+        "I'm trying to have a good time."
+      ]
+    },
+    {
+      "intent_name": "Healing",
+      "intent_name_canon": "healing",
+      "definition": "Listening to music to aid in physical or emotional healing.",
+      "examples": [
+        "I'm recovering from an injury and need some soothing music.",
+        "I'm trying to heal from a breakup."
+      ]
+    },
+    {
+      "intent_name": "Identity Expression",
+      "intent_name_canon": "identity expression",
+      "definition": "Listening to music to express and explore one's identity.",
+      "examples": [
+        "I'm trying to figure out who I am.",
+        "I want to express my individuality."
+      ]
+    },
+    {
+      "intent_name": "Mood Boost",
+      "intent_name_canon": "mood boost",
+      "definition": "Listening to music to improve one's mood and reduce negative emotions.",
+      "examples": [
+        "I'm feeling down and need something to lift my mood.",
+        "I'm trying to be happier."
+      ]
+    },
+    {
+      "intent_name": "Motivation",
+      "intent_name_canon": "motivation",
+      "definition": "Listening to music to increase motivation and drive.",
+      "examples": [
+        "I need to get motivated to start my project.",
+        "I'm trying to push through a difficult task."
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "intent_name_canon": "nostalgia",
+      "definition": "Listening to music to reminisce and connect with the past.",
+      "examples": [
+        "I'm feeling nostalgic for my childhood.",
+        "I want to remember a special memory."
+      ]
+    },
+    {
+      "intent_name": "Relaxation",
+      "intent_name_canon": "relaxation",
+      "definition": "Listening to music to relax and reduce physical tension.",
+      "examples": [
+        "I'm feeling stressed and need to unwind.",
+        "I'm trying to calm down."
+      ]
+    },
+    {
+      "intent_name": "Romance",
+      "intent_name_canon": "romance",
+      "definition": "Listening to music to enhance romantic feelings and intimacy.",
+      "examples": [
+        "I'm trying to impress my partner.",
+        "I want to create a romantic atmosphere."
+      ]
+    },
+    {
+      "intent_name": "Self-Awareness",
+      "intent_name_canon": "self-awareness",
+      "definition": "Listening to music to gain insight into one's thoughts and emotions.",
+      "examples": [
+        "I'm trying to understand myself better.",
+        "I want to reflect on my feelings."
+      ]
+    },
+    {
+      "intent_name": "Social Bonding",
+      "intent_name_canon": "social bonding",
+      "definition": "Listening to music to connect with others and strengthen relationships.",
+      "examples": [
+        "I'm trying to bond with my friends.",
+        "I want to connect with my family."
+      ]
+    },
+    {
+      "intent_name": "Social Proof",
+      "intent_name_canon": "social proof",
+      "definition": "Listening to music to feel a sense of belonging and social validation.",
+      "examples": [
+        "I'm trying to fit in with a group.",
+        "I want to feel accepted by others."
+      ]
+    },
+    {
+      "intent_name": "Stress Relief",
+      "intent_name_canon": "stress relief",
+      "definition": "Listening to music to reduce stress and anxiety.",
+      "examples": [
+        "I'm feeling overwhelmed and need some stress relief.",
+        "I'm trying to manage my anxiety."
+      ]
+    },
+    {
+      "intent_name": "Upliftment",
+      "intent_name_canon": "upliftment",
+      "definition": "Listening to music to improve one's mood and outlook.",
+      "examples": [
+        "I'm feeling down and need something to lift my mood.",
+        "I'm trying to be more optimistic."
+      ]
+    },
+    {
+      "intent_name": "Vulnerability",
+      "intent_name_canon": "vulnerability",
+      "definition": "Listening to music to express and explore one's vulnerability.",
+      "examples": [
+        "I'm trying to be more open and honest.",
+        "I want to express my emotions."
+      ]
+    },
+    {
+      "intent_name": "Workout",
+      "intent_name_canon": "workout",
+      "definition": "Listening to music to enhance physical performance and motivation during exercise.",
+      "examples": [
+        "I need music to get pumped up for my workout.",
+        "I'm trying to improve my athletic performance."
+      ]
+    },
+    {
+      "intent_name": "Yearning",
+      "intent_name_canon": "yearning",
+      "definition": "Listening to music to express and explore feelings of longing or desire.",
+      "examples": [
+        "I'm feeling lonely and need something to fill the void.",
+        "I want to express my deep emotions."
+      ]
+    },
+    {
+      "intent_name": "Zen",
+      "intent_name_canon": "zen",
+      "definition": "Listening to music to achieve a state of inner peace and calm.",
+      "examples": [
+        "I'm trying to find inner peace.",
+        "I want to be more mindful."
+      ]
+    },
+    {
+      "intent_name": "Adrenaline Rush",
+      "intent_name_canon": "adrenaline rush",
+      "definition": "Listening to music to experience a thrilling and exciting feeling.",
+      "examples": [
+        "I'm trying to get pumped up for a thrilling experience.",
+        "I want to feel alive."
+      ]
+    },
+    {
+      "intent_name": "Ambiance",
+      "intent_name_canon": "ambiance",
+      "definition": "Listening to music to create a specific atmosphere or mood.",
+      "examples": [
+        "I'm trying to create a relaxing atmosphere.",
+        "I want to set the mood for a party."
+      ]
+    },
+    {
+      "intent_name": "Cathartic Release",
+      "intent_name_canon": "cathartic release",
+      "definition": "Listening to music to release and express pent-up emotions.",
+      "examples": [
+        "I'm feeling overwhelmed and need to let it out.",
+        "I'm trying to release my emotions."
+      ]
+    },
+    {
+      "intent_name": "Creative Spark",
+      "intent_name_canon": "creative spark",
+      "definition": "Listening to music to inspire creativity and imagination.",
+      "examples": [
+        "I'm trying to get inspired for a creative project.",
+        "I want to spark my imagination."
+      ]
+    },
+    {
+      "intent_name": "Emotional Expression",
+      "intent_name_canon": "emotional expression",
+      "definition": "Listening to music to express and explore one's emotions.",
+      "examples": [
+        "I'm trying to understand my emotions.",
+        "I want to express myself."
+      ]
+    },
+    {
+      "intent_name": "Empowerment",
+      "intent_name_canon": "empowerment",
+      "definition": "Listening to music to feel confident and empowered.",
+      "examples": [
+        "I'm trying to boost my confidence.",
+        "I want to feel strong and capable."
+      ]
+    }
+  ]
+}

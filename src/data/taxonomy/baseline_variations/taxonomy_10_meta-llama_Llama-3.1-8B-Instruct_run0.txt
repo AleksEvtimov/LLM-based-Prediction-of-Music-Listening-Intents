@@ -1,0 +1,84 @@
+{
+  "intents": [
+    {
+      "intent_name": "MoodBoost",
+      "definition": "Listening to music to improve one's mood or reduce stress.",
+      "examples": [
+        "I'm feeling sad and need something to lift my mood.",
+        "I want to relax and feel better after a long day."
+      ]
+    },
+    {
+      "intent_name": "FocusEnhance",
+      "definition": "Listening to music to improve concentration and productivity.",
+      "examples": [
+        "I need music to help me focus on my work.",
+        "I'm trying to study for an exam and need music to concentrate."
+      ]
+    },
+    {
+      "intent_name": "MemoryNostalgia",
+      "definition": "Listening to music that evokes memories of the past.",
+      "examples": [
+        "I want to listen to music that reminds me of my childhood.",
+        "I'm feeling nostalgic for a past time in my life."
+      ]
+    },
+    {
+      "intent_name": "SocialBond",
+      "definition": "Listening to music to connect with others or feel a sense of community.",
+      "examples": [
+        "I want to listen to music with my friends.",
+        "I'm trying to find music that I can share with my family."
+      ]
+    },
+    {
+      "intent_name": "EmotionalRelease",
+      "definition": "Listening to music to express or process strong emotions.",
+      "examples": [
+        "I'm feeling angry and need to listen to music that matches my mood.",
+        "I'm trying to process my emotions after a difficult experience."
+      ]
+    },
+    {
+      "intent_name": "MotivationBoost",
+      "definition": "Listening to music to increase motivation or energy.",
+      "examples": [
+        "I need music to get me pumped up for a workout.",
+        "I'm trying to stay motivated during a long task."
+      ]
+    },
+    {
+      "intent_name": "CalmDown",
+      "definition": "Listening to music to reduce anxiety or stress.",
+      "examples": [
+        "I'm feeling overwhelmed and need something to calm me down.",
+        "I want to relax before bed."
+      ]
+    },
+    {
+      "intent_name": "IdentityExpression",
+      "definition": "Listening to music that reflects one's personal identity or style.",
+      "examples": [
+        "I want to listen to music that represents my personality.",
+        "I'm trying to find music that fits my fashion sense."
+      ]
+    },
+    {
+      "intent_name": "EnergyBoost",
+      "definition": "Listening to music to increase energy or alertness.",
+      "examples": [
+        "I need music to wake me up in the morning.",
+        "I'm trying to stay alert during a long drive."
+      ]
+    },
+    {
+      "intent_name": "MindfulRelaxation",
+      "definition": "Listening to music to promote mindfulness or relaxation.",
+      "examples": [
+        "I want to listen to music that helps me meditate.",
+        "I'm trying to relax and be present in the moment."
+      ]
+    }
+  ]
+}

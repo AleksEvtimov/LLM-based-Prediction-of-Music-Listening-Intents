@@ -1,0 +1,349 @@
+{
+  "intents": [
+    {
+      "intent_name": "relaxation",
+      "definition": "To calm down and reduce stress.",
+      "examples": ["listen to calming music", "meditate to music"]
+    },
+    {
+      "intent_name": "focus",
+      "definition": "To concentrate and be productive.",
+      "examples": ["listen to instrumental music", "avoid lyrics"]
+    },
+    {
+      "intent_name": "energy boost",
+      "definition": "To increase motivation and energy.",
+      "examples": ["upbeat music", "electronic dance music"]
+    },
+    {
+      "intent_name": "nostalgia",
+      "definition": "To evoke memories and emotions from the past.",
+      "examples": ["childhood music", "retro music"]
+    },
+    {
+      "intent_name": "social bonding",
+      "definition": "To connect with others through music.",
+      "examples": ["sing along", "music with friends"]
+    },
+    {
+      "intent_name": "mood repair",
+      "definition": "To improve one's current mood.",
+      "examples": ["happy music", "uplifting songs"]
+    },
+    {
+      "intent_name": "emotional release",
+      "definition": "To express and release emotions through music.",
+      "examples": ["angry music", "emo songs"]
+    },
+    {
+      "intent_name": "creativity spark",
+      "definition": "To inspire creativity and imagination.",
+      "examples": ["experimental music", "influential artists"]
+    },
+    {
+      "intent_name": "identity formation",
+      "definition": "To explore and express one's identity through music.",
+      "examples": ["music that represents me", "personal playlist"]
+    },
+    {
+      "intent_name": "emotional regulation",
+      "definition": "To manage and regulate emotions through music.",
+      "examples": ["calming music", "uplifting music"]
+    },
+    {
+      "intent_name": "self-care",
+      "definition": "To prioritize one's well-being through music.",
+      "examples": ["relaxing music", "meditative music"]
+    },
+    {
+      "intent_name": "inspiration",
+      "definition": "To be motivated and inspired by music.",
+      "examples": ["influential artists", "music that motivates me"]
+    },
+    {
+      "intent_name": "catharsis",
+      "definition": "To process and release emotions through music.",
+      "examples": ["sad music", "heartbreak songs"]
+    },
+    {
+      "intent_name": "arousal modulation",
+      "definition": "To adjust one's level of arousal through music.",
+      "examples": ["slow music", "fast music"]
+    },
+    {
+      "intent_name": "emotional validation",
+      "definition": "To acknowledge and validate emotions through music.",
+      "examples": ["music that understands me", "music that validates my feelings"]
+    },
+    {
+      "intent_name": "self-expression",
+      "definition": "To express oneself through music.",
+      "examples": ["music that represents me", "personal playlist"]
+    },
+    {
+      "intent_name": "mood enhancement",
+      "definition": "To improve one's current mood through music.",
+      "examples": ["happy music", "uplifting songs"]
+    },
+    {
+      "intent_name": "emotional connection",
+      "definition": "To form an emotional connection with music.",
+      "examples": ["music that resonates with me", "music that speaks to me"]
+    },
+    {
+      "intent_name": "identity exploration",
+      "definition": "To explore and discover new aspects of oneself through music.",
+      "examples": ["music that challenges me", "music that inspires me"]
+    },
+    {
+      "intent_name": "emotional healing",
+      "definition": "To heal and recover from emotional pain through music.",
+      "examples": ["soothing music", "comforting songs"]
+    },
+    {
+      "intent_name": "social support",
+      "definition": "To receive support and comfort through music.",
+      "examples": ["music that comforts me", "music that lifts me up"]
+    },
+    {
+      "intent_name": "emotional awareness",
+      "definition": "To increase emotional awareness through music.",
+      "examples": ["music that helps me understand myself", "music that makes me feel"]
+    },
+    {
+      "intent_name": "creativity stimulation",
+      "definition": "To stimulate creativity and imagination through music.",
+      "examples": ["experimental music", "influential artists"]
+    },
+    {
+      "intent_name": "emotional regulation",
+      "definition": "To manage and regulate emotions through music.",
+      "examples": ["calming music", "uplifting music"]
+    },
+    {
+      "intent_name": "self-reflection",
+      "definition": "To reflect and introspect through music.",
+      "examples": ["music that inspires self-reflection", "music that helps me think"]
+    },
+    {
+      "intent_name": "emotional validation",
+      "definition": "To acknowledge and validate emotions through music.",
+      "examples": ["music that understands me", "music that validates my feelings"]
+    },
+    {
+      "intent_name": "mood enhancement",
+      "definition": "To improve one's current mood through music.",
+      "examples": ["happy music", "uplifting songs"]
+    },
+    {
+      "intent_name": "emotional connection",
+      "definition": "To form an emotional connection with music.",
+      "examples": ["music that resonates with me", "music that speaks to me"]
+    },
+    {
+      "intent_name": "identity exploration",
+      "definition": "To explore and discover new aspects of oneself through music.",
+      "examples": ["music that challenges me", "music that inspires me"]
+    },
+    {
+      "intent_name": "emotional healing",
+      "definition": "To heal and recover from emotional pain through music.",
+      "examples": ["soothing music", "comforting songs"]
+    },
+    {
+      "intent_name": "social support",
+      "definition": "To receive support and comfort through music.",
+      "examples": ["music that comforts me", "music that lifts me up"]
+    },
+    {
+      "intent_name": "emotional awareness",
+      "definition": "To increase emotional awareness through music.",
+      "examples": ["music that helps me understand myself", "music that makes me feel"]
+    },
+    {
+      "intent_name": "creativity stimulation",
+      "definition": "To stimulate creativity and imagination through music.",
+      "examples": ["experimental music", "influential artists"]
+    },
+    {
+      "intent_name": "emotional regulation",
+      "definition": "To manage and regulate emotions through music.",
+      "examples": ["calming music", "uplifting music"]
+    },
+    {
+      "intent_name": "self-reflection",
+      "definition": "To reflect and introspect through music.",
+      "examples": ["music that inspires self-reflection", "music that helps me think"]
+    },
+    {
+      "intent_name": "emotional validation",
+      "definition": "To acknowledge and validate emotions through music.",
+      "examples": ["music that understands me", "music that validates my feelings"]
+    },
+    {
+      "intent_name": "mood enhancement",
+      "definition": "To improve one's current mood through music.",
+      "examples": ["happy music", "uplifting songs"]
+    },
+    {
+      "intent_name": "emotional connection",
+      "definition": "To form an emotional connection with music.",
+      "examples": ["music that resonates with me", "music that speaks to me"]
+    },
+    {
+      "intent_name": "identity exploration",
+      "definition": "To explore and discover new aspects of oneself through music.",
+      "examples": ["music that challenges me", "music that inspires me"]
+    },
+    {
+      "intent_name": "emotional healing",
+      "definition": "To heal and recover from emotional pain through music.",
+      "examples": ["soothing music", "comforting songs"]
+    },
+    {
+      "intent_name": "social support",
+      "definition": "To receive support and comfort through music.",
+      "examples": ["music that comforts me", "music that lifts me up"]
+    },
+    {
+      "intent_name": "emotional awareness",
+      "definition": "To increase emotional awareness through music.",
+      "examples": ["music that helps me understand myself", "music that makes me feel"]
+    },
+    {
+      "intent_name": "creativity stimulation",
+      "definition": "To stimulate creativity and imagination through music.",
+      "examples": ["experimental music", "influential artists"]
+    },
+    {
+      "intent_name": "emotional regulation",
+      "definition": "To manage and regulate emotions through music.",
+      "examples": ["calming music", "uplifting music"]
+    },
+    {
+      "intent_name": "self-reflection",
+      "definition": "To reflect and introspect through music.",
+      "examples": ["music that inspires self-reflection", "music that helps me think"]
+    },
+    {
+      "intent_name": "emotional validation",
+      "definition": "To acknowledge and validate emotions through music.",
+      "examples": ["music that understands me", "music that validates my feelings"]
+    },
+    {
+      "intent_name": "mood enhancement",
+      "definition": "To improve one's current mood through music.",
+      "examples": ["happy music", "uplifting songs"]
+    },
+    {
+      "intent_name": "emotional connection",
+      "definition": "To form an emotional connection with music.",
+      "examples": ["music that resonates with me", "music that speaks to me"]
+    },
+    {
+      "intent_name": "identity exploration",
+      "definition": "To explore and discover new aspects of oneself through music.",
+      "examples": ["music that challenges me", "music that inspires me"]
+    },
+    {
+      "intent_name": "emotional healing",
+      "definition": "To heal and recover from emotional pain through music.",
+      "examples": ["soothing music", "comforting songs"]
+    },
+    {
+      "intent_name": "social support",
+      "definition": "To receive support and comfort through music.",
+      "examples": ["music that comforts me", "music that lifts me up"]
+    },
+    {
+      "intent_name": "emotional awareness",
+      "definition": "To increase emotional awareness through music.",
+      "examples": ["music that helps me understand myself", "music that makes me feel"]
+    },
+    {
+      "intent_name": "creativity stimulation",
+      "definition": "To stimulate creativity and imagination through music.",
+      "examples": ["experimental music", "influential artists"]
+    },
+    {
+      "intent_name": "emotional regulation",
+      "definition": "To manage and regulate emotions through music.",
+      "examples": ["calming music", "uplifting music"]
+    },
+    {
+      "intent_name": "self-reflection",
+      "definition": "To reflect and introspect through music.",
+      "examples": ["music that inspires self-reflection", "music that helps me think"]
+    },
+    {
+      "intent_name": "emotional validation",
+      "definition": "To acknowledge and validate emotions through music.",
+      "examples": ["music that understands me", "music that validates my feelings"]
+    },
+    {
+      "intent_name": "mood enhancement",
+      "definition": "To improve one's current mood through music.",
+      "examples": ["happy music", "uplifting songs"]
+    },
+    {
+      "intent_name": "emotional connection",
+      "definition": "To form an emotional connection with music.",
+      "examples": ["music that resonates with me", "music that speaks to me"]
+    },
+    {
+      "intent_name": "identity exploration",
+      "definition": "To explore and discover new aspects of oneself through music.",
+      "examples": ["music that challenges me", "music that inspires me"]
+    },
+    {
+      "intent_name": "emotional healing",
+      "definition": "To heal and recover from emotional pain through music.",
+      "examples": ["soothing music", "comforting songs"]
+    },
+    {
+      "intent_name": "social support",
+      "definition": "To receive support and comfort through music.",
+      "examples": ["music that comforts me", "music that lifts me up"]
+    },
+    {
+      "intent_name": "emotional awareness",
+      "definition": "To increase emotional awareness through music.",
+      "examples": ["music that helps me understand myself", "music that makes me feel"]
+    },
+    {
+      "intent_name": "creativity stimulation",
+      "definition": "To stimulate creativity and imagination through music.",
+      "examples": ["experimental music", "influential artists"]
+    },
+    {
+      "intent_name": "emotional regulation",
+      "definition": "To manage and regulate emotions through music.",
+      "examples": ["calming music", "uplifting music"]
+    },
+    {
+      "intent_name": "self-reflection",
+      "definition": "To reflect and introspect through music.",
+      "examples": ["music that inspires self-reflection", "music that helps me think"]
+    },
+    {
+      "intent_name": "emotional validation",
+      "definition": "To acknowledge and validate emotions through music.",
+      "examples": ["music that understands me", "music that validates my feelings"]
+    },
+    {
+      "intent_name": "mood enhancement",
+      "definition": "To improve one's current mood through music.",
+      "examples": ["happy music", "uplifting songs"]
+    },
+    {
+      "intent_name": "emotional connection",
+      "definition": "To form an emotional connection with music.",
+      "examples": ["music that resonates with me", "music that speaks to me"]
+    },
+    {
+      "intent_name": "identity exploration",
+      "definition": "To explore and discover new aspects of oneself through music.",
+      "examples": ["music that challenges me", "music that inspires me"]
+    }
+  ]
+}

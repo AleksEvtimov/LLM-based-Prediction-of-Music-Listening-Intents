@@ -1,0 +1,94 @@
+{
+  "intents": [
+    {
+      "intent_name": "Regulate Mood",
+      "intent_name_canon": "regulate mood",
+      "definition": "The act of using music to manage one's emotional state.",
+      "examples": [
+        "Listening to calming songs to reduce anxiety.",
+        "Playing upbeat tracks to boost energy levels."
+      ]
+    },
+    {
+      "intent_name": "Motivate Action",
+      "intent_name_canon": "motivate action",
+      "definition": "The purpose of using music to spur on physical or mental activity.",
+      "examples": [
+        "Using energetic songs to prepare for a workout.",
+        "Playing motivational tunes to study effectively."
+      ]
+    },
+    {
+      "intent_name": "Enhance Focus",
+      "intent_name_canon": "enhance focus",
+      "definition": "The goal of using music to improve concentration and attention.",
+      "examples": [
+        "Listening to instrumental music during work to stay focused.",
+        "Using soft melodies to concentrate while reading."
+      ]
+    },
+    {
+      "intent_name": "Cultivate Identity",
+      "intent_name_canon": "cultivate identity",
+      "definition": "The process of using music to express personal values and beliefs.",
+      "examples": [
+        "Choosing playlists that reflect one’s cultural background.",
+        "Creating a soundtrack that represents different life stages."
+      ]
+    },
+    {
+      "intent_name": "Social Connection",
+      "intent_name_canon": "social connection",
+      "definition": "The intention of using music to foster relationships and community.",
+      "examples": [
+        "Sharing favorite songs with friends to bond.",
+        "Playing music at gatherings to create a shared atmosphere."
+      ]
+    },
+    {
+      "intent_name": "Strengthen Nostalgia",
+      "intent_name_canon": "strengthen nostalgia",
+      "definition": "The aim of using music to evoke memories and feelings from the past.",
+      "examples": [
+        "Listening to old favorites to reminisce about past experiences.",
+        "Creating playlists of songs from childhood to relive those times."
+      ]
+    },
+    {
+      "intent_name": "Nurture Creativity",
+      "intent_name_canon": "nurture creativity",
+      "definition": "The purpose of using music to stimulate imagination and artistic expression.",
+      "examples": [
+        "Listening to ambient music to inspire creative writing.",
+        "Using pop songs as a source of inspiration for art projects."
+      ]
+    },
+    {
+      "intent_name": "Arouse Emotion",
+      "intent_name_canon": "arouse emotion",
+      "definition": "The goal of using music to evoke strong feelings and emotions.",
+      "examples": [
+        "Playing sad songs to feel empathy and understanding.",
+        "Listening to happy tunes to experience joy and excitement."
+      ]
+    },
+    {
+      "intent_name": "Cognitive Enhancement",
+      "intent_name_canon": "cognitive enhancement",
+      "definition": "The intention of using music to improve cognitive functions such as memory and learning.",
+      "examples": [
+        "Listening to classical music to enhance memory retention.",
+        "Using rhythmic beats to improve focus during study sessions."
+      ]
+    },
+    {
+      "intent_name": "Self-Expression",
+      "intent_name_canon": "self-expression",
+      "definition": "The purpose of using music to communicate personal thoughts and feelings.",
+      "examples": [
+        "Creating playlists that reflect one's innermost thoughts.",
+        "Listening to music that aligns with one's personality traits."
+      ]
+    }
+  ]
+}

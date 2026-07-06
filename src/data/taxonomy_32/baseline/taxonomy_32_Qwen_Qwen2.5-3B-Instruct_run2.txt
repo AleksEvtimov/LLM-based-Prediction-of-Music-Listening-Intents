@@ -1,0 +1,212 @@
+{
+  "intents": [
+    {
+      "intent_name": "Relaxation",
+      "definition": "Reduces stress and promotes calmness.",
+      "examples": [
+        "Listening to soft piano music before bed.",
+        "Using ambient sounds to unwind after work."
+      ]
+    },
+    {
+      "intent_name": "Motivation",
+      "definition": "Boosts energy and drives productivity.",
+      "examples": [
+        "Playing upbeat songs during workouts.",
+        "Listening to motivational speeches while studying."
+      ]
+    },
+    {
+      "intent_name": "Focus",
+      "definition": "Enhances concentration and mental clarity.",
+      "examples": [
+        "Listening to instrumental tracks during work.",
+        "Using white noise to concentrate on tasks."
+      ]
+    },
+    {
+      "intent_name": "Cognition",
+      "definition": "Improves memory and learning abilities.",
+      "examples": [
+        "Listening to classical music while studying.",
+        "Using music to enhance brain function exercises."
+      ]
+    },
+    {
+      "intent_name": "Identity",
+      "definition": "Expresses personal style and self-expression.",
+      "examples": [
+        "Wearing music-themed clothing.",
+        "Creating playlists based on favorite bands."
+      ]
+    },
+    {
+      "intent_name": "Emotion",
+      "definition": "Regulates and expresses emotions through music.",
+      "examples": [
+        "Listening to sad songs when feeling down.",
+        "Using happy music to celebrate achievements."
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "definition": "Recalls past experiences and feelings.",
+      "examples": [
+        "Listening to old favorites from childhood.",
+        "Using nostalgic music to reminisce about past events."
+      ]
+    },
+    {
+      "intent_name": "Arousal",
+      "definition": "Increases energy levels and excitement.",
+      "examples": [
+        "Listening to loud electronic dance music at parties.",
+        "Using fast-paced music to energize workouts."
+      ]
+    },
+    {
+      "intent_name": "Social",
+      "definition": "Fosters connections and social bonding.",
+      "examples": [
+        "Sharing playlists with friends.",
+        "Listening to popular songs together in groups."
+      ]
+    },
+    {
+      "intent_name": "Regulation",
+      "definition": "Manages and controls emotional responses.",
+      "examples": [
+        "Listening to calming music to manage anxiety.",
+        "Using uplifting music to boost mood."
+      ]
+    },
+    {
+      "intent_name": "Cognition",
+      "definition": "Improves memory and learning abilities.",
+      "examples": [
+        "Listening to classical music while studying.",
+        "Using music to enhance brain function exercises."
+      ]
+    },
+    {
+      "intent_name": "Mood Repair",
+      "definition": "Rehabilitates negative moods and improves outlook.",
+      "examples": [
+        "Listening to happy music after a bad day.",
+        "Using uplifting tunes to lift spirits."
+      ]
+    },
+    {
+      "intent_name": "Self-Expression",
+      "definition": "Expresses personal thoughts and feelings.",
+      "examples": [
+        "Creating playlists based on personal experiences.",
+        "Using music to convey emotions in conversations."
+      ]
+    },
+    {
+      "intent_name": "Stress Reduction",
+      "definition": "Decreases stress and promotes relaxation.",
+      "examples": [
+        "Listening to soothing music before bed.",
+        "Using calming music to reduce work-related stress."
+      ]
+    },
+    {
+      "intent_name": "Inspiration",
+      "definition": "Encourages creativity and motivation.",
+      "examples": [
+        "Listening to inspiring music for writing.",
+        "Using motivational songs to start projects."
+      ]
+    },
+    {
+      "intent_name": "Identity",
+      "definition": "Expresses personal style and self-expression.",
+      "examples": [
+        "Wearing music-themed clothing.",
+        "Creating playlists based on favorite bands."
+      ]
+    },
+    {
+      "intent_name": "Emotion",
+      "definition": "Regulates and expresses emotions through music.",
+      "examples": [
+        "Listening to sad songs when feeling down.",
+        "Using happy music to celebrate achievements."
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "definition": "Recalls past experiences and feelings.",
+      "examples": [
+        "Listening to old favorites from childhood.",
+        "Using nostalgic music to reminisce about past events."
+      ]
+    },
+    {
+      "intent_name": "Arousal",
+      "definition": "Increases energy levels and excitement.",
+      "examples": [
+        "Listening to loud electronic dance music at parties.",
+        "Using fast-paced music to energize workouts."
+      ]
+    },
+    {
+      "intent_name": "Social",
+      "definition": "Fosters connections and social bonding.",
+      "examples": [
+        "Sharing playlists with friends.",
+        "Listening to popular songs together in groups."
+      ]
+    },
+    {
+      "intent_name": "Regulation",
+      "definition": "Manages and controls emotional responses.",
+      "examples": [
+        "Listening to calming music to manage anxiety.",
+        "Using uplifting music to boost mood."
+      ]
+    },
+    {
+      "intent_name": "Cognition",
+      "definition": "Improves memory and learning abilities.",
+      "examples": [
+        "Listening to classical music while studying.",
+        "Using music to enhance brain function exercises."
+      ]
+    },
+    {
+      "intent_name": "Mood Repair",
+      "definition": "Rehabilitates negative moods and improves outlook.",
+      "examples": [
+        "Listening to happy music after a bad day.",
+        "Using uplifting tunes to lift spirits."
+      ]
+    },
+    {
+      "intent_name": "Self-Expression",
+      "definition": "Expresses personal thoughts and feelings.",
+      "examples": [
+        "Creating playlists based on personal experiences.",
+        "Using music to convey emotions in conversations."
+      ]
+    },
+    {
+      "intent_name": "Stress Reduction",
+      "definition": "Decreases stress and promotes relaxation.",
+      "examples": [
+        "Listening to soothing music before bed.",
+        "Using calming music to reduce work-related stress."
+      ]
+    },
+    {
+      "intent_name": "Inspiration",
+      "definition": "Encourages creativity and motivation.",
+      "examples": [
+        "Listening to inspiring music for writing.",
+        "Using motivational songs to start projects."
+      ]
+    }
+  ]
+}

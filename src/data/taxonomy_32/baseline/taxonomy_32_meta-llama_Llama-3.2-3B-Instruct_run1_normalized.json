@@ -1,0 +1,268 @@
+{
+  "intents": [
+    {
+      "intent_name": "relaxation",
+      "intent_name_canon": "relaxation",
+      "definition": "To calm down and reduce stress.",
+      "examples": [
+        "listen to calming music",
+        "meditate to music"
+      ]
+    },
+    {
+      "intent_name": "focus",
+      "intent_name_canon": "focus",
+      "definition": "To concentrate and be productive.",
+      "examples": [
+        "listen to instrumental music",
+        "avoid lyrics"
+      ]
+    },
+    {
+      "intent_name": "energy boost",
+      "intent_name_canon": "energy boost",
+      "definition": "To increase motivation and energy.",
+      "examples": [
+        "upbeat music",
+        "electronic dance music"
+      ]
+    },
+    {
+      "intent_name": "nostalgia",
+      "intent_name_canon": "nostalgia",
+      "definition": "To evoke memories and emotions from the past.",
+      "examples": [
+        "childhood music",
+        "retro music"
+      ]
+    },
+    {
+      "intent_name": "social bonding",
+      "intent_name_canon": "social bonding",
+      "definition": "To connect with others through music.",
+      "examples": [
+        "sing along",
+        "music with friends"
+      ]
+    },
+    {
+      "intent_name": "mood repair",
+      "intent_name_canon": "mood repair",
+      "definition": "To improve one's current mood.",
+      "examples": [
+        "happy music",
+        "uplifting songs"
+      ]
+    },
+    {
+      "intent_name": "emotional release",
+      "intent_name_canon": "emotional release",
+      "definition": "To express and release emotions through music.",
+      "examples": [
+        "angry music",
+        "emo songs"
+      ]
+    },
+    {
+      "intent_name": "creativity spark",
+      "intent_name_canon": "creativity spark",
+      "definition": "To inspire creativity and imagination.",
+      "examples": [
+        "experimental music",
+        "influential artists"
+      ]
+    },
+    {
+      "intent_name": "identity formation",
+      "intent_name_canon": "identity formation",
+      "definition": "To explore and express one's identity through music.",
+      "examples": [
+        "music that represents me",
+        "personal playlist"
+      ]
+    },
+    {
+      "intent_name": "emotional regulation",
+      "intent_name_canon": "emotional regulation",
+      "definition": "To manage and regulate emotions through music.",
+      "examples": [
+        "calming music",
+        "uplifting music"
+      ]
+    },
+    {
+      "intent_name": "self-care",
+      "intent_name_canon": "self-care",
+      "definition": "To prioritize one's well-being through music.",
+      "examples": [
+        "relaxing music",
+        "meditative music"
+      ]
+    },
+    {
+      "intent_name": "inspiration",
+      "intent_name_canon": "inspiration",
+      "definition": "To be motivated and inspired by music.",
+      "examples": [
+        "influential artists",
+        "music that motivates me"
+      ]
+    },
+    {
+      "intent_name": "catharsis",
+      "intent_name_canon": "catharsis",
+      "definition": "To process and release emotions through music.",
+      "examples": [
+        "sad music",
+        "heartbreak songs"
+      ]
+    },
+    {
+      "intent_name": "arousal modulation",
+      "intent_name_canon": "arousal modulation",
+      "definition": "To adjust one's level of arousal through music.",
+      "examples": [
+        "slow music",
+        "fast music"
+      ]
+    },
+    {
+      "intent_name": "emotional validation",
+      "intent_name_canon": "emotional validation",
+      "definition": "To acknowledge and validate emotions through music.",
+      "examples": [
+        "music that understands me",
+        "music that validates my feelings"
+      ]
+    },
+    {
+      "intent_name": "self-expression",
+      "intent_name_canon": "self-expression",
+      "definition": "To express oneself through music.",
+      "examples": [
+        "music that represents me",
+        "personal playlist"
+      ]
+    },
+    {
+      "intent_name": "mood enhancement",
+      "intent_name_canon": "mood enhancement",
+      "definition": "To improve one's current mood through music.",
+      "examples": [
+        "happy music",
+        "uplifting songs"
+      ]
+    },
+    {
+      "intent_name": "emotional connection",
+      "intent_name_canon": "emotional connection",
+      "definition": "To form an emotional connection with music.",
+      "examples": [
+        "music that resonates with me",
+        "music that speaks to me"
+      ]
+    },
+    {
+      "intent_name": "identity exploration",
+      "intent_name_canon": "identity exploration",
+      "definition": "To explore and discover new aspects of oneself through music.",
+      "examples": [
+        "music that challenges me",
+        "music that inspires me"
+      ]
+    },
+    {
+      "intent_name": "emotional healing",
+      "intent_name_canon": "emotional healing",
+      "definition": "To heal and recover from emotional pain through music.",
+      "examples": [
+        "soothing music",
+        "comforting songs"
+      ]
+    },
+    {
+      "intent_name": "social support",
+      "intent_name_canon": "social support",
+      "definition": "To receive support and comfort through music.",
+      "examples": [
+        "music that comforts me",
+        "music that lifts me up"
+      ]
+    },
+    {
+      "intent_name": "emotional awareness",
+      "intent_name_canon": "emotional awareness",
+      "definition": "To increase emotional awareness through music.",
+      "examples": [
+        "music that helps me understand myself",
+        "music that makes me feel"
+      ]
+    },
+    {
+      "intent_name": "creativity stimulation",
+      "intent_name_canon": "creativity stimulation",
+      "definition": "To stimulate creativity and imagination through music.",
+      "examples": [
+        "experimental music",
+        "influential artists"
+      ]
+    },
+    {
+      "intent_name": "self-reflection",
+      "intent_name_canon": "self-reflection",
+      "definition": "To reflect and introspect through music.",
+      "examples": [
+        "music that inspires self-reflection",
+        "music that helps me think"
+      ]
+    },
+    {
+      "intent_name": "placeholder_1",
+      "intent_name_canon": "placeholder_1",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_2",
+      "intent_name_canon": "placeholder_2",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_3",
+      "intent_name_canon": "placeholder_3",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_4",
+      "intent_name_canon": "placeholder_4",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_5",
+      "intent_name_canon": "placeholder_5",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_6",
+      "intent_name_canon": "placeholder_6",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_7",
+      "intent_name_canon": "placeholder_7",
+      "definition": "",
+      "examples": []
+    },
+    {
+      "intent_name": "placeholder_8",
+      "intent_name_canon": "placeholder_8",
+      "definition": "",
+      "examples": []
+    }
+  ]
+}

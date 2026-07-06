@@ -1,0 +1,84 @@
+{
+  "intents": [
+    {
+      "intent_name": "MoodBoost",
+      "definition": "Listening to music to enhance positive emotions and elevate mood.",
+      "examples": [
+        "Cheer me up",
+        "Feeling down, need a pick-me-up"
+      ]
+    },
+    {
+      "intent_name": "FocusImprovement",
+      "definition": "Listening to music to improve concentration and reduce distractions.",
+      "examples": [
+        "Study music",
+        "Background music for work"
+      ]
+    },
+    {
+      "intent_name": "MotivationBoost",
+      "definition": "Listening to music to increase motivation and energy levels.",
+      "examples": [
+        "Pre-workout music",
+        "Need a boost to finish a project"
+      ]
+    },
+    {
+      "intent_name": "Relaxation",
+      "definition": "Listening to music to promote relaxation and reduce stress.",
+      "examples": [
+        "Chill music",
+        "Relaxing after a long day"
+      ]
+    },
+    {
+      "intent_name": "MemoryRecall",
+      "definition": "Listening to music to aid in memory recall and learning.",
+      "examples": [
+        "Study music",
+        "Music associated with a particular memory"
+      ]
+    },
+    {
+      "intent_name": "IdentityExpression",
+      "definition": "Listening to music to express or explore personal identity.",
+      "examples": [
+        "My music",
+        "Music that defines me"
+      ]
+    },
+    {
+      "intent_name": "SocialConnection",
+      "definition": "Listening to music to facilitate social connections and interactions.",
+      "examples": [
+        "Music for a party",
+        "Music for a group activity"
+      ]
+    },
+    {
+      "intent_name": "EmotionRegulation",
+      "definition": "Listening to music to regulate and manage emotions.",
+      "examples": [
+        "Music to calm down",
+        "Music to express anger"
+      ]
+    },
+    {
+      "intent_name": "CreativityBoost",
+      "definition": "Listening to music to stimulate creativity and inspire new ideas.",
+      "examples": [
+        "Music for brainstorming",
+        "Music for artistic expression"
+      ]
+    },
+    {
+      "intent_name": "MoodRepair",
+      "definition": "Listening to music to repair negative emotions and promote emotional healing.",
+      "examples": [
+        "Music to heal a broken heart",
+        "Music to help cope with loss"
+      ]
+    }
+  ]
+}

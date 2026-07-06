@@ -1,0 +1,324 @@
+{
+  "intents": [
+    {
+      "intent_name": "Anxiety Relief",
+      "definition": "Listening to music to reduce feelings of anxiety or stress.",
+      "examples": [
+        "calm my nerves",
+        "relax me"
+      ]
+    },
+    {
+      "intent_name": "Calm Focus",
+      "definition": "Listening to music to improve concentration and reduce distractions.",
+      "examples": [
+        "help me focus",
+        "stay calm"
+      ]
+    },
+    {
+      "intent_name": "Catharsis",
+      "definition": "Listening to music to express and release strong emotions.",
+      "examples": [
+        "let it out",
+        "emotional release"
+      ]
+    },
+    {
+      "intent_name": "Cognitive Boost",
+      "definition": "Listening to music to improve mental clarity and focus.",
+      "examples": [
+        "boost my energy",
+        "stay alert"
+      ]
+    },
+    {
+      "intent_name": "Confidence Boost",
+      "definition": "Listening to music to increase self-confidence and motivation.",
+      "examples": [
+        "get pumped up",
+        "feel confident"
+      ]
+    },
+    {
+      "intent_name": "Emotional Connection",
+      "definition": "Listening to music to connect with one's emotions and feelings.",
+      "examples": [
+        "feel my emotions",
+        "emotional connection"
+      ]
+    },
+    {
+      "intent_name": "Energy Boost",
+      "definition": "Listening to music to increase physical and mental energy.",
+      "examples": [
+        "get energized",
+        "stay awake"
+      ]
+    },
+    {
+      "intent_name": "Escape",
+      "definition": "Listening to music to temporarily escape from reality.",
+      "examples": [
+        "get away",
+        "escape reality"
+      ]
+    },
+    {
+      "intent_name": "Exploration",
+      "definition": "Listening to music to discover new artists, genres, or styles.",
+      "examples": [
+        "explore new music",
+        "discover new artists"
+      ]
+    },
+    {
+      "intent_name": "Focus Flow",
+      "definition": "Listening to music to enter a state of complete focus and concentration.",
+      "examples": [
+        "get in the zone",
+        "flow state"
+      ]
+    },
+    {
+      "intent_name": "Fun",
+      "definition": "Listening to music for enjoyment and entertainment.",
+      "examples": [
+        "have fun",
+        "enjoy music"
+      ]
+    },
+    {
+      "intent_name": "Inspiration",
+      "definition": "Listening to music to spark creativity and inspiration.",
+      "examples": [
+        "get inspired",
+        "creative spark"
+      ]
+    },
+    {
+      "intent_name": "Mood Boost",
+      "definition": "Listening to music to improve one's mood and reduce negative emotions.",
+      "examples": [
+        "cheer me up",
+        "mood lift"
+      ]
+    },
+    {
+      "intent_name": "Motivation",
+      "definition": "Listening to music to increase motivation and drive.",
+      "examples": [
+        "get motivated",
+        "stay motivated"
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "definition": "Listening to music to reminisce and connect with past memories.",
+      "examples": [
+        "remember the past",
+        "nostalgic feelings"
+      ]
+    },
+    {
+      "intent_name": "Personal Growth",
+      "definition": "Listening to music to reflect on personal growth and self-improvement.",
+      "examples": [
+        "reflect on myself",
+        "personal growth"
+      ]
+    },
+    {
+      "intent_name": "Relaxation",
+      "definition": "Listening to music to relax and reduce physical tension.",
+      "examples": [
+        "relax my body",
+        "unwind"
+      ]
+    },
+    {
+      "intent_name": "Self-Discovery",
+      "definition": "Listening to music to explore and understand oneself.",
+      "examples": [
+        "get to know myself",
+        "self-discovery"
+      ]
+    },
+    {
+      "intent_name": "Social Connection",
+      "definition": "Listening to music to connect with others and share experiences.",
+      "examples": [
+        "connect with others",
+        "social bonding"
+      ]
+    },
+    {
+      "intent_name": "Stress Relief",
+      "definition": "Listening to music to reduce feelings of stress and anxiety.",
+      "examples": [
+        "reduce stress",
+        "relax my mind"
+      ]
+    },
+    {
+      "intent_name": "Upliftment",
+      "definition": "Listening to music to improve one's mood and overall well-being.",
+      "examples": [
+        "feel uplifted",
+        "mood boost"
+      ]
+    },
+    {
+      "intent_name": "Vibes",
+      "definition": "Listening to music to create a specific atmosphere or ambiance.",
+      "examples": [
+        "set the mood",
+        "good vibes"
+      ]
+    },
+    {
+      "intent_name": "Workout",
+      "definition": "Listening to music to enhance physical exercise and performance.",
+      "examples": [
+        "get pumped up",
+        "workout music"
+      ]
+    },
+    {
+      "intent_name": "Yearning",
+      "definition": "Listening to music to express and process longing or desire.",
+      "examples": [
+        "express my feelings",
+        "yearning for something"
+      ]
+    },
+    {
+      "intent_name": "Zen",
+      "definition": "Listening to music to achieve a state of inner peace and calm.",
+      "examples": [
+        "find inner peace",
+        "zen state"
+      ]
+    },
+    {
+      "intent_name": "Adrenaline Rush",
+      "definition": "Listening to music to experience a surge of energy and excitement.",
+      "examples": [
+        "get excited",
+        "adrenaline rush"
+      ]
+    },
+    {
+      "intent_name": "Ambiance",
+      "definition": "Listening to music to create a specific atmosphere or mood.",
+      "examples": [
+        "set the mood",
+        "ambiance music"
+      ]
+    },
+    {
+      "intent_name": "Calmness",
+      "definition": "Listening to music to achieve a state of deep relaxation and calm.",
+      "examples": [
+        "feel calm",
+        "deep relaxation"
+      ]
+    },
+    {
+      "intent_name": "Cathartic Release",
+      "definition": "Listening to music to express and release strong emotions in a healthy way.",
+      "examples": [
+        "let it out",
+        "cathartic release"
+      ]
+    },
+    {
+      "intent_name": "Creative Expression",
+      "definition": "Listening to music to express oneself creatively and authentically.",
+      "examples": [
+        "express myself",
+        "creative expression"
+      ]
+    },
+    {
+      "intent_name": "Emotional Healing",
+      "definition": "Listening to music to process and heal from emotional pain or trauma.",
+      "examples": [
+        "heal my emotions",
+        "emotional healing"
+      ]
+    },
+    {
+      "intent_name": "Empowerment",
+      "definition": "Listening to music to feel strong and confident.",
+      "examples": [
+        "feel empowered",
+        "confidence boost"
+      ]
+    },
+    {
+      "intent_name": "Escape Reality",
+      "definition": "Listening to music to temporarily escape from the stresses of everyday life.",
+      "examples": [
+        "get away",
+        "escape reality"
+      ]
+    },
+    {
+      "intent_name": "Focus Enhancement",
+      "definition": "Listening to music to improve concentration and productivity.",
+      "examples": [
+        "stay focused",
+        "improve productivity"
+      ]
+    },
+    {
+      "intent_name": "Mood Stabilization",
+      "definition": "Listening to music to regulate and stabilize one's mood.",
+      "examples": [
+        "regulate my mood",
+        "mood stabilization"
+      ]
+    },
+    {
+      "intent_name": "Personal Growth Through Music",
+      "definition": "Listening to music to reflect on personal growth and self-improvement.",
+      "examples": [
+        "reflect on myself",
+        "personal growth"
+      ]
+    },
+    {
+      "intent_name": "Relaxation Response",
+      "definition": "Listening to music to trigger a relaxation response and reduce stress.",
+      "examples": [
+        "relax my body",
+        "relaxation response"
+      ]
+    },
+    {
+      "intent_name": "Self-Awareness",
+      "definition": "Listening to music to increase self-awareness and introspection.",
+      "examples": [
+        "know myself",
+        "self-awareness"
+      ]
+    },
+    {
+      "intent_name": "Social Bonding",
+      "definition": "Listening to music to connect with others and share experiences.",
+      "examples": [
+        "connect with others",
+        "social bonding"
+      ]
+    },
+    {
+      "intent_name": "Stress Management",
+      "definition": "Listening to music to manage and reduce stress and anxiety.",
+      "examples": [
+        "reduce stress",
+        "stress management"
+      ]
+    }
+  ]
+}

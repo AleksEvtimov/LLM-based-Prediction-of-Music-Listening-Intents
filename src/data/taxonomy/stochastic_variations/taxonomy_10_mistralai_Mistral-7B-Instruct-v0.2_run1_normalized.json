@@ -1,0 +1,94 @@
+{
+  "intents": [
+    {
+      "intent_name": "MoodBoost",
+      "intent_name_canon": "mood boost",
+      "definition": "Listening to music to enhance positive emotions and improve mood.",
+      "examples": [
+        "Happy music",
+        "Uplifting playlist"
+      ]
+    },
+    {
+      "intent_name": "FocusEnhance",
+      "intent_name_canon": "focus enhance",
+      "definition": "Listening to music to improve concentration and enhance cognitive performance.",
+      "examples": [
+        "Classical music",
+        "Instrumental playlist"
+      ]
+    },
+    {
+      "intent_name": "SocialConnection",
+      "intent_name_canon": "social connection",
+      "definition": "Listening to music with others to strengthen relationships and create shared experiences.",
+      "examples": [
+        "Group listening session",
+        "Collaborative playlist"
+      ]
+    },
+    {
+      "intent_name": "IdentityExpression",
+      "intent_name_canon": "identity expression",
+      "definition": "Listening to music to express personal identity and individuality.",
+      "examples": [
+        "Genre-specific playlist",
+        "Artist-focused playlist"
+      ]
+    },
+    {
+      "intent_name": "MotivationBoost",
+      "intent_name_canon": "motivation boost",
+      "definition": "Listening to music to increase motivation and productivity.",
+      "examples": [
+        "Energetic music",
+        "Motivational playlist"
+      ]
+    },
+    {
+      "intent_name": "ArousalModulation",
+      "intent_name_canon": "arousal modulation",
+      "definition": "Listening to music to manage arousal levels and regulate emotions.",
+      "examples": [
+        "Calming music",
+        "Relaxation playlist"
+      ]
+    },
+    {
+      "intent_name": "NostalgiaEvocation",
+      "intent_name_canon": "nostalgia evocation",
+      "definition": "Listening to music to evoke fond memories and feelings of nostalgia.",
+      "examples": [
+        "Oldies playlist",
+        "Memories mix"
+      ]
+    },
+    {
+      "intent_name": "EmotionRegulation",
+      "intent_name_canon": "emotion regulation",
+      "definition": "Listening to music to manage and cope with negative emotions.",
+      "examples": [
+        "Sad music",
+        "Healing playlist"
+      ]
+    },
+    {
+      "intent_name": "MoodRepair",
+      "intent_name_canon": "mood repair",
+      "definition": "Listening to music to recover from negative emotions and improve mood.",
+      "examples": [
+        "Cheerful music",
+        "Mood-lifting playlist"
+      ]
+    },
+    {
+      "intent_name": "CreativityBoost",
+      "intent_name_canon": "creativity boost",
+      "definition": "Listening to music to stimulate creativity and inspire new ideas.",
+      "examples": [
+        "Experimental music",
+        "Inspiring playlist"
+      ]
+    }
+  ]
+}

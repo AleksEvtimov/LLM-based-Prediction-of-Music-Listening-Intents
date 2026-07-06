@@ -1,0 +1,84 @@
+{
+  "intents": [
+    {
+      "intent_name": "MoodBoost",
+      "definition": "Listening to music to enhance positive emotions and improve mood.",
+      "examples": [
+        "Cheer me up",
+        "Feeling down, need a pick-me-up"
+      ]
+    },
+    {
+      "intent_name": "FocusEnhancement",
+      "definition": "Listening to music to help concentrate and enhance cognitive performance.",
+      "examples": [
+        "Study music",
+        "Concentration music"
+      ]
+    },
+    {
+      "intent_name": "IdentityExpression",
+      "definition": "Listening to music that reflects or reinforces one's personal identity.",
+      "examples": [
+        "My genre",
+        "Music that represents me"
+      ]
+    },
+    {
+      "intent_name": "Relaxation",
+      "definition": "Listening to music to reduce stress and promote relaxation.",
+      "examples": [
+        "Calm music",
+        "Relaxing tunes"
+      ]
+    },
+    {
+      "intent_name": "MotivationBoost",
+      "definition": "Listening to music to increase motivation and energy.",
+      "examples": [
+        "Workout music",
+        "Music to get pumped up"
+      ]
+    },
+    {
+      "intent_name": "SocialConnection",
+      "definition": "Listening to music to facilitate social interactions and strengthen relationships.",
+      "examples": [
+        "Music for a party",
+        "Music to share with friends"
+      ]
+    },
+    {
+      "intent_name": "MemoryRecall",
+      "definition": "Listening to music to evoke memories and emotions from the past.",
+      "examples": [
+        "Nostalgic music",
+        "Music from my childhood"
+      ]
+    },
+    {
+      "intent_name": "EmotionRegulation",
+      "definition": "Listening to music to manage and express emotions, including sadness, anger, or joy.",
+      "examples": [
+        "Music to cry to",
+        "Music to express anger"
+      ]
+    },
+    {
+      "intent_name": "ArousalModulation",
+      "definition": "Listening to music to increase or decrease arousal levels, depending on the situation.",
+      "examples": [
+        "Music to wake up to",
+        "Music to help me relax before bed"
+      ]
+    },
+    {
+      "intent_name": "CreativityBoost",
+      "definition": "Listening to music to stimulate creativity and inspire new ideas.",
+      "examples": [
+        "Inspiring music",
+        "Music for brainstorming"
+      ]
+    }
+  ]
+}

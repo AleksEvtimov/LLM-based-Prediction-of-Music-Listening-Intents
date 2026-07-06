@@ -1,0 +1,94 @@
+{
+  "intents": [
+    {
+      "intent_name": "Relaxation",
+      "intent_name_canon": "relaxation",
+      "definition": "A state of calmness and reduced stress for emotional regulation.",
+      "examples": [
+        "Listening to slow piano music before bed.",
+        "Using ambient sounds to unwind after work."
+      ]
+    },
+    {
+      "intent_name": "Motivation",
+      "intent_name_canon": "motivation",
+      "definition": "Increased energy and drive for personal or professional goals.",
+      "examples": [
+        "Playing upbeat songs to get through a workout.",
+        "Listening to motivational playlists during study sessions."
+      ]
+    },
+    {
+      "intent_name": "Focus",
+      "intent_name_canon": "focus",
+      "definition": "Enhanced concentration and mental clarity for tasks.",
+      "examples": [
+        "Using classical music to concentrate on writing.",
+        "Listening to instrumental tracks while working on a project."
+      ]
+    },
+    {
+      "intent_name": "Identity",
+      "intent_name_canon": "identity",
+      "definition": "Exploration and expression of personal identity through music.",
+      "examples": [
+        "Listening to diverse genres to understand different cultures.",
+        "Creating playlists based on favorite artists' themes."
+      ]
+    },
+    {
+      "intent_name": "Cognition",
+      "intent_name_canon": "cognition",
+      "definition": "Improved cognitive function and memory retention.",
+      "examples": [
+        "Listening to jazz to enhance problem-solving skills.",
+        "Using pop music to memorize new vocabulary."
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "intent_name_canon": "nostalgia",
+      "definition": "Recalling past experiences and emotions through music.",
+      "examples": [
+        "Listening to old favorites to feel connected to the past.",
+        "Creating playlists from childhood memories."
+      ]
+    },
+    {
+      "intent_name": "Emotion",
+      "intent_name_canon": "emotion",
+      "definition": "Expression and management of emotions through music.",
+      "examples": [
+        "Listening to sad songs to process feelings of loss.",
+        "Using happy tunes to boost mood and cheer up."
+      ]
+    },
+    {
+      "intent_name": "Social",
+      "intent_name_canon": "social",
+      "definition": "Enhancing social connections and interactions through music.",
+      "examples": [
+        "Sharing favorite songs with friends to bond.",
+        "Attending concerts to connect with like-minded people."
+      ]
+    },
+    {
+      "intent_name": "Regulation",
+      "intent_name_canon": "regulation",
+      "definition": "Controlling and managing emotions and behaviors.",
+      "examples": [
+        "Listening to calming music to manage anxiety.",
+        "Using upbeat songs to regulate negative moods."
+      ]
+    },
+    {
+      "intent_name": "Arousal",
+      "intent_name_canon": "arousal",
+      "definition": "Stimulation of physical and emotional responses.",
+      "examples": [
+        "Listening to loud electronic music to feel energized.",
+        "Using soft melodies to relax and reduce tension."
+      ]
+    }
+  ]
+}

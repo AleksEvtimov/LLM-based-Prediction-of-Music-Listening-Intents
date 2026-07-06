@@ -1,0 +1,140 @@
+{
+  "intents": [
+    {
+      "intent_name": "MoodBoost",
+      "definition": "Listening to music for improving or elevating mood.",
+      "examples": [
+        "Happy music",
+        "Upbeat playlist"
+      ]
+    },
+    {
+      "intent_name": "FocusImprovement",
+      "definition": "Listening to music for enhancing concentration and focus.",
+      "examples": [
+        "Classical music",
+        "Instrumental playlist"
+      ]
+    },
+    {
+      "intent_name": "Relaxation",
+      "definition": "Listening to music for reducing stress and promoting relaxation.",
+      "examples": [
+        "Calm music",
+        "Ambient playlist"
+      ]
+    },
+    {
+      "intent_name": "MotivationBoost",
+      "definition": "Listening to music for increasing motivation and productivity.",
+      "examples": [
+        "Energetic music",
+        "Power playlist"
+      ]
+    },
+    {
+      "intent_name": "IdentityExpression",
+      "definition": "Listening to music for expressing or exploring personal identity.",
+      "examples": [
+        "Genre-specific playlist",
+        "Artist-focused playlist"
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "definition": "Listening to music for evoking fond memories and feelings.",
+      "examples": [
+        "Oldies playlist",
+        "Throwback music"
+      ]
+    },
+    {
+      "intent_name": "SocialConnection",
+      "definition": "Listening to music for enhancing social connections and bonding.",
+      "examples": [
+        "Shared playlist",
+        "Collaborative listening"
+      ]
+    },
+    {
+      "intent_name": "MoodRepair",
+      "definition": "Listening to music for healing emotional wounds and repairing mood.",
+      "examples": [
+        "Sad music",
+        "Healing playlist"
+      ]
+    },
+    {
+      "intent_name": "CreativityBoost",
+      "definition": "Listening to music for stimulating creativity and inspiration.",
+      "examples": [
+        "Artistic music",
+        "Inspiring playlist"
+      ]
+    },
+    {
+      "intent_name": "MemoryEnhancement",
+      "definition": "Listening to music for improving memory and recall.",
+      "examples": [
+        "Mnemonic music",
+        "Learning playlist"
+      ]
+    },
+    {
+      "intent_name": "ArousalModulation",
+      "definition": "Listening to music for managing arousal levels and emotions.",
+      "examples": [
+        "Calming music",
+        "Exciting playlist"
+      ]
+    },
+    {
+      "intent_name": "Mindfulness",
+      "definition": "Listening to music for practicing mindfulness and meditation.",
+      "examples": [
+        "Meditation music",
+        "Relaxation playlist"
+      ]
+    },
+    {
+      "intent_name": "MoodSwing",
+      "definition": "Listening to music for experiencing a range of emotions and moods.",
+      "examples": [
+        "Variety playlist",
+        "Emotional music"
+      ]
+    },
+    {
+      "intent_name": "MoodStabilization",
+      "definition": "Listening to music for maintaining a consistent mood.",
+      "examples": [
+        "Consistent playlist",
+        "Background music"
+      ]
+    },
+    {
+      "intent_name": "MoodTransition",
+      "definition": "Listening to music for transitioning between moods.",
+      "examples": [
+        "Transitional playlist",
+        "Progressive music"
+      ]
+    },
+    {
+      "intent_name": "MoodSynchronization",
+      "definition": "Listening to music for synchronizing moods with external environments.",
+      "examples": [
+        "Seasonal playlist",
+        "Weather-appropriate music"
+      ]
+    },
+    {
+      "intent_name": "MoodIsolation",
+      "definition": "Listening to music for escaping from external environments.",
+      "examples": [
+        "Isolating music",
+        "Private playlist"
+      ]
+    }
+  ]
+}

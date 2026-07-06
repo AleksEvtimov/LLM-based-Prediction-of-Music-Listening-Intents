@@ -1,0 +1,460 @@
+{
+  "intents": [
+    {
+      "intent_name": "relaxation",
+      "definition": "To calm down and reduce stress, promoting a sense of tranquility and peacefulness.",
+      "examples": [
+        "listen to calming music",
+        " unwind with soothing sounds"
+      ]
+    },
+    {
+      "intent_name": "focus",
+      "definition": "To concentrate and concentrate on a task, improving productivity and mental clarity.",
+      "examples": [
+        "listen to instrumental music",
+        "block distracting sounds"
+      ]
+    },
+    {
+      "intent_name": "energy boost",
+      "definition": "To increase energy levels and motivation, enhancing physical and mental performance.",
+      "examples": [
+        "listen to upbeat music",
+        "dance to energetic beats"
+      ]
+    },
+    {
+      "intent_name": "nostalgia",
+      "definition": "To evoke feelings of fond memories and sentimental value, promoting emotional connection.",
+      "examples": [
+        "listen to childhood favorites",
+        "hear classic hits"
+      ]
+    },
+    {
+      "intent_name": "inspiration",
+      "definition": "To stimulate creativity and imagination, fostering artistic expression and innovation.",
+      "examples": [
+        "listen to ambient music",
+        "explore new sounds"
+      ]
+    },
+    {
+      "intent_name": "calm down",
+      "definition": "To reduce anxiety and stress, promoting relaxation and emotional balance.",
+      "examples": [
+        "listen to calming music",
+        "breathe deeply"
+      ]
+    },
+    {
+      "intent_name": "upbeat",
+      "definition": "To increase happiness and positivity, enhancing mood and social interaction.",
+      "examples": [
+        "listen to happy music",
+        "dance with friends"
+      ]
+    },
+    {
+      "intent_name": "mindfulness",
+      "definition": "To cultivate present-moment awareness, promoting mental clarity and inner peace.",
+      "examples": [
+        "listen to nature sounds",
+        "meditate with music"
+      ]
+    },
+    {
+      "intent_name": "creativity",
+      "definition": "To stimulate imagination and innovation, fostering artistic expression and problem-solving.",
+      "examples": [
+        "listen to experimental music",
+        "explore new genres"
+      ]
+    },
+    {
+      "intent_name": "relate",
+      "definition": "To connect with others, promoting social bonding and emotional understanding.",
+      "examples": [
+        "listen to music with friends",
+        "share favorite songs"
+      ]
+    },
+    {
+      "intent_name": "motivate",
+      "definition": "To increase motivation and drive, enhancing goal-oriented behavior and achievement.",
+      "examples": [
+        "listen to motivational music",
+        "set goals with music"
+      ]
+    },
+    {
+      "intent_name": "emotional regulation",
+      "definition": "To manage and regulate emotions, promoting emotional balance and well-being.",
+      "examples": [
+        "listen to calming music",
+        "reflect on emotions"
+      ]
+    },
+    {
+      "intent_name": "identity",
+      "definition": "To explore and express personal identity, promoting self-awareness and confidence.",
+      "examples": [
+        "listen to music that resonates",
+        "create playlists"
+      ]
+    },
+    {
+      "intent_name": "social connection",
+      "definition": "To feel connected to others, promoting social bonding and community.",
+      "examples": [
+        "listen to music with friends",
+        "share favorite artists"
+      ]
+    },
+    {
+      "intent_name": "arousal",
+      "definition": "To increase or decrease physical and emotional arousal, enhancing or calming the body.",
+      "examples": [
+        "listen to energetic music",
+        "relax with soothing sounds"
+      ]
+    },
+    {
+      "intent_name": "catharsis",
+      "definition": "To release and process emotions, promoting emotional release and healing.",
+      "examples": [
+        "listen to emotional music",
+        "write about feelings"
+      ]
+    },
+    {
+      "intent_name": "insight",
+      "definition": "To gain new understanding and perspective, promoting mental clarity and growth.",
+      "examples": [
+        "listen to thought-provoking music",
+        "reflect on experiences"
+      ]
+    },
+    {
+      "intent_name": "self-care",
+      "definition": "To prioritize personal well-being, promoting relaxation and rejuvenation.",
+      "examples": [
+        "listen to calming music",
+        "take breaks"
+      ]
+    },
+    {
+      "intent_name": "excitement",
+      "definition": "To increase enthusiasm and excitement, enhancing motivation and engagement.",
+      "examples": [
+        "listen to energetic music",
+        "explore new artists"
+      ]
+    },
+    {
+      "intent_name": "healing",
+      "definition": "To promote physical and emotional healing, enhancing well-being and recovery.",
+      "examples": [
+        "listen to soothing music",
+        "meditate with nature"
+      ]
+    },
+    {
+      "intent_name": "inspiration",
+      "definition": "To stimulate creativity and imagination, fostering artistic expression and innovation.",
+      "examples": [
+        "listen to ambient music",
+        "explore new sounds"
+      ]
+    },
+    {
+      "intent_name": "relaxation",
+      "definition": "To calm down and reduce stress, promoting relaxation and emotional balance.",
+      "examples": [
+        "listen to calming music",
+        "breathe deeply"
+      ]
+    },
+    {
+      "intent_name": "focus",
+      "definition": "To concentrate and concentrate on a task, improving productivity and mental clarity.",
+      "examples": [
+        "listen to instrumental music",
+        "block distracting sounds"
+      ]
+    },
+    {
+      "intent_name": "emotional expression",
+      "definition": "To express and communicate emotions, promoting emotional intelligence and connection.",
+      "examples": [
+        "listen to emotional music",
+        "write about feelings"
+      ]
+    },
+    {
+      "intent_name": "creativity boost",
+      "definition": "To stimulate imagination and innovation, fostering artistic expression and problem-solving.",
+      "examples": [
+        "listen to experimental music",
+        "explore new genres"
+      ]
+    },
+    {
+      "intent_name": "self-discovery",
+      "definition": "To explore and understand personal identity, promoting self-awareness and confidence.",
+      "examples": [
+        "listen to music that resonates",
+        "create playlists"
+      ]
+    },
+    {
+      "intent_name": "social bonding",
+      "definition": "To feel connected to others, promoting social bonding and community.",
+      "examples": [
+        "listen to music with friends",
+        "share favorite artists"
+      ]
+    },
+    {
+      "intent_name": "emotional regulation",
+      "definition": "To manage and regulate emotions, promoting emotional balance and well-being.",
+      "examples": [
+        "listen to calming music",
+        "reflect on emotions"
+      ]
+    },
+    {
+      "intent_name": "insight",
+      "definition": "To gain new understanding and perspective, promoting mental clarity and growth.",
+      "examples": [
+        "listen to thought-provoking music",
+        "reflect on experiences"
+      ]
+    },
+    {
+      "intent_name": "healing",
+      "definition": "To promote physical and emotional healing, enhancing well-being and recovery.",
+      "examples": [
+        "listen to soothing music",
+        "meditate with nature"
+      ]
+    },
+    {
+      "intent_name": "relaxation",
+      "definition": "To calm down and reduce stress, promoting relaxation and emotional balance.",
+      "examples": [
+        "listen to calming music",
+        "breathe deeply"
+      ]
+    },
+    {
+      "intent_name": "focus",
+      "definition": "To concentrate and concentrate on a task, improving productivity and mental clarity.",
+      "examples": [
+        "listen to instrumental music",
+        "block distracting sounds"
+      ]
+    },
+    {
+      "intent_name": "emotional expression",
+      "definition": "To express and communicate emotions, promoting emotional intelligence and connection.",
+      "examples": [
+        "listen to emotional music",
+        "write about feelings"
+      ]
+    },
+    {
+      "intent_name": "creativity boost",
+      "definition": "To stimulate imagination and innovation, fostering artistic expression and problem-solving.",
+      "examples": [
+        "listen to experimental music",
+        "explore new genres"
+      ]
+    },
+    {
+      "intent_name": "self-discovery",
+      "definition": "To explore and understand personal identity, promoting self-awareness and confidence.",
+      "examples": [
+        "listen to music that resonates",
+        "create playlists"
+      ]
+    },
+    {
+      "intent_name": "social bonding",
+      "definition": "To feel connected to others, promoting social bonding and community.",
+      "examples": [
+        "listen to music with friends",
+        "share favorite artists"
+      ]
+    },
+    {
+      "intent_name": "emotional regulation",
+      "definition": "To manage and regulate emotions, promoting emotional balance and well-being.",
+      "examples": [
+        "listen to calming music",
+        "reflect on emotions"
+      ]
+    },
+    {
+      "intent_name": "insight",
+      "definition": "To gain new understanding and perspective, promoting mental clarity and growth.",
+      "examples": [
+        "listen to thought-provoking music",
+        "reflect on experiences"
+      ]
+    },
+    {
+      "intent_name": "healing",
+      "definition": "To promote physical and emotional healing, enhancing well-being and recovery.",
+      "examples": [
+        "listen to soothing music",
+        "meditate with nature"
+      ]
+    },
+    {
+      "intent_name": "relaxation",
+      "definition": "To calm down and reduce stress, promoting relaxation and emotional balance.",
+      "examples": [
+        "listen to calming music",
+        "breathe deeply"
+      ]
+    },
+    {
+      "intent_name": "focus",
+      "definition": "To concentrate and concentrate on a task, improving productivity and mental clarity.",
+      "examples": [
+        "listen to instrumental music",
+        "block distracting sounds"
+      ]
+    },
+    {
+      "intent_name": "emotional expression",
+      "definition": "To express and communicate emotions, promoting emotional intelligence and connection.",
+      "examples": [
+        "listen to emotional music",
+        "write about feelings"
+      ]
+    },
+    {
+      "intent_name": "creativity boost",
+      "definition": "To stimulate imagination and innovation, fostering artistic expression and problem-solving.",
+      "examples": [
+        "listen to experimental music",
+        "explore new genres"
+      ]
+    },
+    {
+      "intent_name": "self-discovery",
+      "definition": "To explore and understand personal identity, promoting self-awareness and confidence.",
+      "examples": [
+        "listen to music that resonates",
+        "create playlists"
+      ]
+    },
+    {
+      "intent_name": "social bonding",
+      "definition": "To feel connected to others, promoting social bonding and community.",
+      "examples": [
+        "listen to music with friends",
+        "share favorite artists"
+      ]
+    },
+    {
+      "intent_name": "emotional regulation",
+      "definition": "To manage and regulate emotions, promoting emotional balance and well-being.",
+      "examples": [
+        "listen to calming music",
+        "reflect on emotions"
+      ]
+    },
+    {
+      "intent_name": "insight",
+      "definition": "To gain new understanding and perspective, promoting mental clarity and growth.",
+      "examples": [
+        "listen to thought-provoking music",
+        "reflect on experiences"
+      ]
+    },
+    {
+      "intent_name": "healing",
+      "definition": "To promote physical and emotional healing, enhancing well-being and recovery.",
+      "examples": [
+        "listen to soothing music",
+        "meditate with nature"
+      ]
+    },
+    {
+      "intent_name": "relaxation",
+      "definition": "To calm down and reduce stress, promoting relaxation and emotional balance.",
+      "examples": [
+        "listen to calming music",
+        "breathe deeply"
+      ]
+    },
+    {
+      "intent_name": "focus",
+      "definition": "To concentrate and concentrate on a task, improving productivity and mental clarity.",
+      "examples": [
+        "listen to instrumental music",
+        "block distracting sounds"
+      ]
+    },
+    {
+      "intent_name": "emotional expression",
+      "definition": "To express and communicate emotions, promoting emotional intelligence and connection.",
+      "examples": [
+        "listen to emotional music",
+        "write about feelings"
+      ]
+    },
+    {
+      "intent_name": "creativity boost",
+      "definition": "To stimulate imagination and innovation, fostering artistic expression and problem-solving.",
+      "examples": [
+        "listen to experimental music",
+        "explore new genres"
+      ]
+    },
+    {
+      "intent_name": "self-discovery",
+      "definition": "To explore and understand personal identity, promoting self-awareness and confidence.",
+      "examples": [
+        "listen to music that resonates",
+        "create playlists"
+      ]
+    },
+    {
+      "intent_name": "social bonding",
+      "definition": "To feel connected to others, promoting social bonding and community.",
+      "examples": [
+        "listen to music with friends",
+        "share favorite artists"
+      ]
+    },
+    {
+      "intent_name": "emotional regulation",
+      "definition": "To manage and regulate emotions, promoting emotional balance and well-being.",
+      "examples": [
+        "listen to calming music",
+        "reflect on emotions"
+      ]
+    },
+    {
+      "intent_name": "insight",
+      "definition": "To gain new understanding and perspective, promoting mental clarity and growth.",
+      "examples": [
+        "listen to thought-provoking music",
+        "reflect on experiences"
+      ]
+    },
+    {
+      "intent_name": "healing",
+      "definition": "To promote physical and emotional healing, enhancing well-being and recovery.",
+      "examples": [
+        "listen to soothing music",
+        "meditate with nature"
+      ]
+    }
+  ]
+}

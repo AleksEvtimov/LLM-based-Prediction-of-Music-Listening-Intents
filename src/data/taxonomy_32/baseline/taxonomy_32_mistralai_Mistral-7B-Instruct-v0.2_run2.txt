@@ -1,0 +1,156 @@
+{
+  "intents": [
+    {
+      "intent_name": "MoodBoost",
+      "definition": "Listening to music to enhance positive emotions.",
+      "examples": [
+        "Cheer up",
+        "Feel happy"
+      ]
+    },
+    {
+      "intent_name": "FocusImprovement",
+      "definition": "Listening to music to improve concentration.",
+      "examples": [
+        "Study music",
+        "Work music"
+      ]
+    },
+    {
+      "intent_name": "MotivationBoost",
+      "definition": "Listening to music to increase motivation and energy.",
+      "examples": [
+        "Workout music",
+        "Power music"
+      ]
+    },
+    {
+      "intent_name": "Relaxation",
+      "definition": "Listening to music to reduce stress and promote relaxation.",
+      "examples": [
+        "Calm music",
+        "Spa music"
+      ]
+    },
+    {
+      "intent_name": "MoodRepair",
+      "definition": "Listening to music to repair negative emotions.",
+      "examples": [
+        "Heal sadness",
+        "Cheer up sad"
+      ]
+    },
+    {
+      "intent_name": "MemoryRecall",
+      "definition": "Listening to music to aid in memory recall.",
+      "examples": [
+        "Study music",
+        "Background music"
+      ]
+    },
+    {
+      "intent_name": "IdentityExpression",
+      "definition": "Listening to music to express or explore personal identity.",
+      "examples": [
+        "Self-discovery music",
+        "Identity music"
+      ]
+    },
+    {
+      "intent_name": "CreativityBoost",
+      "definition": "Listening to music to boost creativity.",
+      "examples": [
+        "Inspiring music",
+        "Artistic music"
+      ]
+    },
+    {
+      "intent_name": "SocialConnection",
+      "definition": "Listening to music to facilitate social connections.",
+      "examples": [
+        "Shared music",
+        "Party music"
+      ]
+    },
+    {
+      "intent_name": "ArousalIncrease",
+      "definition": "Listening to music to increase arousal and excitement.",
+      "examples": [
+        "Exciting music",
+        "Adrenaline music"
+      ]
+    },
+    {
+      "intent_name": "ArousalDecrease",
+      "definition": "Listening to music to decrease arousal and calm down.",
+      "examples": [
+        "Calming music",
+        "Relaxing music"
+      ]
+    },
+    {
+      "intent_name": "MoodAlignment",
+      "definition": "Listening to music to align mood with desired state.",
+      "examples": [
+        "Happy music",
+        "Sad music"
+      ]
+    },
+    {
+      "intent_name": "MoodEnhancement",
+      "definition": "Listening to music to enhance existing mood.",
+      "examples": [
+        "Happy music",
+        "Relaxing music"
+      ]
+    },
+    {
+      "intent_name": "MoodTransition",
+      "definition": "Listening to music to transition between moods.",
+      "examples": [
+        "Mellow to upbeat",
+        "Calm to energized"
+      ]
+    },
+    {
+      "intent_name": "MoodSustenance",
+      "definition": "Listening to music to sustain a mood.",
+      "examples": [
+        "Background music",
+        "Study music"
+      ]
+    },
+    {
+      "intent_name": "MoodElevation",
+      "definition": "Listening to music to elevate mood to a higher level.",
+      "examples": [
+        "Euphoric music",
+        "Inspiring music"
+      ]
+    },
+    {
+      "intent_name": "MoodEscape",
+      "definition": "Listening to music to escape from negative emotions.",
+      "examples": [
+        "Escape music",
+        "Distraction music"
+      ]
+    },
+    {
+      "intent_name": "MoodRelief",
+      "definition": "Listening to music to find relief from negative emotions.",
+      "examples": [
+        "Relief music",
+        "Healing music"
+      ]
+    },
+    {
+      "intent_name": "MoodStabilization",
+      "definition": "Listening to music to stabilize mood.",
+      "examples": [
+        "Background music",
+        "Calming music"
+      ]
+    }
+  ]
+}

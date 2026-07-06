@@ -1,0 +1,94 @@
+{
+  "intents": [
+    {
+      "intent_name": "Regulate Mood",
+      "intent_name_canon": "regulate mood",
+      "definition": "The act of using music to manage one's emotional state.",
+      "examples": [
+        "Listening to calming songs to feel relaxed.",
+        "Playing upbeat tracks to boost energy."
+      ]
+    },
+    {
+      "intent_name": "Motivate Action",
+      "intent_name_canon": "motivate action",
+      "definition": "Using music to inspire and energize oneself for tasks.",
+      "examples": [
+        "Playing motivational songs before a workout.",
+        "Listening to inspiring tunes during study sessions."
+      ]
+    },
+    {
+      "intent_name": "Enhance Focus",
+      "intent_name_canon": "enhance focus",
+      "definition": "Utilizing music to concentrate and stay attentive.",
+      "examples": [
+        "Wearing noise-cancelling headphones while studying with instrumental music.",
+        "Listening to classical music while working on complex projects."
+      ]
+    },
+    {
+      "intent_name": "Cognitive Stimulation",
+      "intent_name_canon": "cognitive stimulation",
+      "definition": "Engaging in music to stimulate mental activity and learning.",
+      "examples": [
+        "Listening to educational podcasts while exercising.",
+        "Playing jazz to improve musical skills."
+      ]
+    },
+    {
+      "intent_name": "Identity Exploration",
+      "intent_name_canon": "identity exploration",
+      "definition": "Exploring personal identity through music choices.",
+      "examples": [
+        "Choosing playlists based on favorite bands from different eras.",
+        "Listening to diverse genres to understand various cultural backgrounds."
+      ]
+    },
+    {
+      "intent_name": "Social Connection",
+      "intent_name_canon": "social connection",
+      "definition": "Using music to connect with others socially.",
+      "examples": [
+        "Sharing playlists with friends to bond over shared tastes.",
+        "Attending concerts to meet new people with similar interests."
+      ]
+    },
+    {
+      "intent_name": "Emotional Release",
+      "intent_name_canon": "emotional release",
+      "definition": "Expressing emotions through music to process feelings.",
+      "examples": [
+        "Listening to sad songs to express grief.",
+        "Playing happy tunes to celebrate joy."
+      ]
+    },
+    {
+      "intent_name": "Nostalgia Trigger",
+      "intent_name_canon": "nostalgia trigger",
+      "definition": "Using music to evoke memories and feelings of the past.",
+      "examples": [
+        "Listening to old favorites to reminisce about childhood.",
+        "Playing music from a specific era to relive past experiences."
+      ]
+    },
+    {
+      "intent_name": "Arousal Modulation",
+      "intent_name_canon": "arousal modulation",
+      "definition": "Adjusting one's emotional state through music.",
+      "examples": [
+        "Listening to loud music to feel more energetic.",
+        "Playing soft melodies to feel calmer."
+      ]
+    },
+    {
+      "intent_name": "Mood Repair",
+      "intent_name_canon": "mood repair",
+      "definition": "Using music to recover from negative emotions.",
+      "examples": [
+        "Listening to uplifting songs after a breakup.",
+        "Playing soothing music after a stressful day."
+      ]
+    }
+  ]
+}

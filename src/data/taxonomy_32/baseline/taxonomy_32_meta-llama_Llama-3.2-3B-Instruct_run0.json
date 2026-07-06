@@ -1,0 +1,476 @@
+{
+  "intents": [
+    {
+      "intent_name": "relaxation",
+      "definition": "To calm down and reduce stress or anxiety.",
+      "examples": [
+        "listen to calming music",
+        " unwind with soothing sounds"
+      ]
+    },
+    {
+      "intent_name": "focus",
+      "definition": "To concentrate and improve productivity.",
+      "examples": [
+        "listen to instrumental music",
+        "avoid distracting songs"
+      ]
+    },
+    {
+      "intent_name": "motivation",
+      "definition": "To boost energy and confidence.",
+      "examples": [
+        "listen to uplifting music",
+        "empowering playlists"
+      ]
+    },
+    {
+      "intent_name": "nostalgia",
+      "definition": "To evoke fond memories and emotions.",
+      "examples": [
+        "listen to childhood favorites",
+        "classic music"
+      ]
+    },
+    {
+      "intent_name": "social_connection",
+      "definition": "To connect with others through shared experiences.",
+      "examples": [
+        "listen to music with friends",
+        "group playlists"
+      ]
+    },
+    {
+      "intent_name": "emotional_release",
+      "definition": "To express and process emotions.",
+      "examples": [
+        "listen to emotional music",
+        " cathartic playlists"
+      ]
+    },
+    {
+      "intent_name": "identity_expression",
+      "definition": "To express and explore personal identity.",
+      "examples": [
+        "listen to music that represents me",
+        " discover new artists"
+      ]
+    },
+    {
+      "intent_name": "arousal_modulation",
+      "definition": "To adjust energy levels and mood.",
+      "examples": [
+        "listen to energizing music",
+        "calming music"
+      ]
+    },
+    {
+      "intent_name": "cognitive_stimulation",
+      "definition": "To challenge and engage the mind.",
+      "examples": [
+        "listen to complex music",
+        "brain teasers"
+      ]
+    },
+    {
+      "intent_name": "mood_repair",
+      "definition": "To improve and uplift mood.",
+      "examples": [
+        "listen to happy music",
+        "uplifting playlists"
+      ]
+    },
+    {
+      "intent_name": "emotional_intelligence",
+      "definition": "To understand and manage emotions.",
+      "examples": [
+        "listen to emotional music",
+        "self-reflection"
+      ]
+    },
+    {
+      "intent_name": "self_expression",
+      "definition": "To express and explore personal thoughts.",
+      "examples": [
+        "listen to music that inspires me",
+        "creative playlists"
+      ]
+    },
+    {
+      "intent_name": "inspiration",
+      "definition": "To spark creativity and imagination.",
+      "examples": [
+        "listen to inspiring music",
+        "creative playlists"
+      ]
+    },
+    {
+      "intent_name": "self_reflection",
+      "definition": "To reflect and introspect.",
+      "examples": [
+        "listen to calming music",
+        "meditation"
+      ]
+    },
+    {
+      "intent_name": "emotional_regulation",
+      "definition": "To manage and regulate emotions.",
+      "examples": [
+        "listen to soothing music",
+        "emotional regulation"
+      ]
+    },
+    {
+      "intent_name": "identity_search",
+      "definition": "To explore and discover new identities.",
+      "examples": [
+        "listen to music that represents me",
+        "discovery playlists"
+      ]
+    },
+    {
+      "intent_name": "social_support",
+      "definition": "To seek comfort and support.",
+      "examples": [
+        "listen to comforting music",
+        "soothing playlists"
+      ]
+    },
+    {
+      "intent_name": "cognitive_development",
+      "definition": "To learn and improve cognitive skills.",
+      "examples": [
+        "listen to educational music",
+        "brain training"
+      ]
+    },
+    {
+      "intent_name": "emotional_intimacy",
+      "definition": "To connect with others on an emotional level.",
+      "examples": [
+        "listen to music that evokes emotions",
+        "emotional connections"
+      ]
+    },
+    {
+      "intent_name": "self_improvement",
+      "definition": "To improve and enhance personal growth.",
+      "examples": [
+        "listen to motivational music",
+        "self-improvement playlists"
+      ]
+    },
+    {
+      "intent_name": "cultural_exchange",
+      "definition": "To explore and appreciate different cultures.",
+      "examples": [
+        "listen to international music",
+        "cultural playlists"
+      ]
+    },
+    {
+      "intent_name": "emotional_intelligence_development",
+      "definition": "To develop emotional intelligence.",
+      "examples": [
+        "listen to music that promotes emotional intelligence",
+        "emotional intelligence development"
+      ]
+    },
+    {
+      "intent_name": "self_discovery",
+      "definition": "To explore and understand personal thoughts.",
+      "examples": [
+        "listen to music that inspires me",
+        "self-discovery playlists"
+      ]
+    },
+    {
+      "intent_name": "cognitive_diversity",
+      "definition": "To explore and appreciate cognitive diversity.",
+      "examples": [
+        "listen to diverse music",
+        "cognitive diversity"
+      ]
+    },
+    {
+      "intent_name": "emotional_resilience",
+      "definition": "To develop emotional resilience.",
+      "examples": [
+        "listen to music that promotes resilience",
+        "emotional resilience development"
+      ]
+    },
+    {
+      "intent_name": "identity_expression_through_music",
+      "definition": "To express and explore personal identity through music.",
+      "examples": [
+        "listen to music that represents me",
+        "music as identity"
+      ]
+    },
+    {
+      "intent_name": "self_reflection_through_music",
+      "definition": "To reflect and introspect through music.",
+      "examples": [
+        "listen to calming music",
+        "music as self-reflection"
+      ]
+    },
+    {
+      "intent_name": "cognitive_stimulation_through_music",
+      "definition": "To stimulate cognitive skills through music.",
+      "examples": [
+        "listen to complex music",
+        "music as cognitive stimulation"
+      ]
+    },
+    {
+      "intent_name": "emotional_intimacy_through_music",
+      "definition": "To connect with others on an emotional level through music.",
+      "examples": [
+        "listen to music that evokes emotions",
+        "music as emotional intimacy"
+      ]
+    },
+    {
+      "intent_name": "self_improvement_through_music",
+      "definition": "To improve and enhance personal growth through music.",
+      "examples": [
+        "listen to motivational music",
+        "music as self-improvement"
+      ]
+    },
+    {
+      "intent_name": "cultural_exchange_through_music",
+      "definition": "To explore and appreciate different cultures through music.",
+      "examples": [
+        "listen to international music",
+        "music as cultural exchange"
+      ]
+    },
+    {
+      "intent_name": "emotional_resilience_through_music",
+      "definition": "To develop emotional resilience through music.",
+      "examples": [
+        "listen to music that promotes resilience",
+        "music as emotional resilience"
+      ]
+    },
+    {
+      "intent_name": "identity_search_through_music",
+      "definition": "To explore and discover new identities through music.",
+      "examples": [
+        "listen to music that represents me",
+        "music as identity search"
+      ]
+    },
+    {
+      "intent_name": "self_discovery_through_music",
+      "definition": "To explore and understand personal thoughts through music.",
+      "examples": [
+        "listen to music that inspires me",
+        "music as self-discovery"
+      ]
+    },
+    {
+      "intent_name": "cognitive_diversity_through_music",
+      "definition": "To explore and appreciate cognitive diversity through music.",
+      "examples": [
+        "listen to diverse music",
+        "music as cognitive diversity"
+      ]
+    },
+    {
+      "intent_name": "emotional_intelligence_development_through_music",
+      "definition": "To develop emotional intelligence through music.",
+      "examples": [
+        "listen to music that promotes emotional intelligence",
+        "music as emotional intelligence development"
+      ]
+    },
+    {
+      "intent_name": "self_reflection_through_music_and_meditation",
+      "definition": "To reflect and introspect through music and meditation.",
+      "examples": [
+        "listen to calming music",
+        "music and meditation as self-reflection"
+      ]
+    },
+    {
+      "intent_name": "cognitive_stimulation_through_music_and_cognitive_training",
+      "definition": "To stimulate cognitive skills through music and cognitive training.",
+      "examples": [
+        "listen to complex music",
+        "music and cognitive training as cognitive stimulation"
+      ]
+    },
+    {
+      "intent_name": "emotional_intimacy_through_music_and_emotional_intelligence",
+      "definition": "To connect with others on an emotional level through music and emotional intelligence.",
+      "examples": [
+        "listen to music that evokes emotions",
+        "music and emotional intelligence as emotional intimacy"
+      ]
+    },
+    {
+      "intent_name": "self_improvement_through_music_and_cognitive_training",
+      "definition": "To improve and enhance personal growth through music and cognitive training.",
+      "examples": [
+        "listen to motivational music",
+        "music and cognitive training as self-improvement"
+      ]
+    },
+    {
+      "intent_name": "cultural_exchange_through_music_and_cultural_events",
+      "definition": "To explore and appreciate different cultures through music and cultural events.",
+      "examples": [
+        "listen to international music",
+        "music and cultural events as cultural exchange"
+      ]
+    },
+    {
+      "intent_name": "emotional_resilience_through_music_and_emotional_intelligence",
+      "definition": "To develop emotional resilience through music and emotional intelligence.",
+      "examples": [
+        "listen to music that promotes resilience",
+        "music and emotional intelligence as emotional resilience"
+      ]
+    },
+    {
+      "intent_name": "identity_search_through_music_and_cultural_exchange",
+      "definition": "To explore and discover new identities through music and cultural exchange.",
+      "examples": [
+        "listen to music that represents me",
+        "music and cultural exchange as identity search"
+      ]
+    },
+    {
+      "intent_name": "self_discovery_through_music_and_cognitive_diversity",
+      "definition": "To explore and understand personal thoughts through music and cognitive diversity.",
+      "examples": [
+        "listen to music that inspires me",
+        "music and cognitive diversity as self-discovery"
+      ]
+    },
+    {
+      "intent_name": "cognitive_diversity_through_music_and_emotional_intelligence",
+      "definition": "To explore and appreciate cognitive diversity through music and emotional intelligence.",
+      "examples": [
+        "listen to diverse music",
+        "music and emotional intelligence as cognitive diversity"
+      ]
+    },
+    {
+      "intent_name": "emotional_intelligence_development_through_music_and_cognitive_training",
+      "definition": "To develop emotional intelligence through music and cognitive training.",
+      "examples": [
+        "listen to music that promotes emotional intelligence",
+        "music and cognitive training as emotional intelligence development"
+      ]
+    },
+    {
+      "intent_name": "self_improvement_through_music_and_cultural_exchange",
+      "definition": "To improve and enhance personal growth through music and cultural exchange.",
+      "examples": [
+        "listen to motivational music",
+        "music and cultural exchange as self-improvement"
+      ]
+    },
+    {
+      "intent_name": "cultural_exchange_through_music_and_emotional_intimacy",
+      "definition": "To explore and appreciate different cultures through music and emotional intimacy.",
+      "examples": [
+        "listen to international music",
+        "music and emotional intimacy as cultural exchange"
+      ]
+    },
+    {
+      "intent_name": "emotional_resilience_through_music_and_cognitive_diversity",
+      "definition": "To develop emotional resilience through music and cognitive diversity.",
+      "examples": [
+        "listen to music that promotes resilience",
+        "music and cognitive diversity as emotional resilience"
+      ]
+    },
+    {
+      "intent_name": "identity_search_through_music_and_emotional_intelligence",
+      "definition": "To explore and discover new identities through music and emotional intelligence.",
+      "examples": [
+        "listen to music that represents me",
+        "music and emotional intelligence as identity search"
+      ]
+    },
+    {
+      "intent_name": "self_discovery_through_music_and_cultural_exchange",
+      "definition": "To explore and understand personal thoughts through music and cultural exchange.",
+      "examples": [
+        "listen to music that inspires me",
+        "music and cultural exchange as self-discovery"
+      ]
+    },
+    {
+      "intent_name": "cognitive_diversity_through_music_and_emotional_resilience",
+      "definition": "To explore and appreciate cognitive diversity through music and emotional resilience.",
+      "examples": [
+        "listen to diverse music",
+        "music and emotional resilience as cognitive diversity"
+      ]
+    },
+    {
+      "intent_name": "emotional_intelligence_development_through_music_and_cognitive_stimulation",
+      "definition": "To develop emotional intelligence through music and cognitive stimulation.",
+      "examples": [
+        "listen to music that promotes emotional intelligence",
+        "music and cognitive stimulation as emotional intelligence development"
+      ]
+    },
+    {
+      "intent_name": "self_improvement_through_music_and_cognitive_diversity",
+      "definition": "To improve and enhance personal growth through music and cognitive diversity.",
+      "examples": [
+        "listen to motivational music",
+        "music and cognitive diversity as self-improvement"
+      ]
+    },
+    {
+      "intent_name": "cultural_exchange_through_music_and_emotional_intimacy",
+      "definition": "To explore and appreciate different cultures through music and emotional intimacy.",
+      "examples": [
+        "listen to international music",
+        "music and emotional intimacy as cultural exchange"
+      ]
+    },
+    {
+      "intent_name": "emotional_resilience_through_music_and_cognitive_stimulation",
+      "definition": "To develop emotional resilience through music and cognitive stimulation.",
+      "examples": [
+        "listen to music that promotes resilience",
+        "music and cognitive stimulation as emotional resilience"
+      ]
+    },
+    {
+      "intent_name": "identity_search_through_music_and_emotional_intelligence",
+      "definition": "To explore and discover new identities through music and emotional intelligence.",
+      "examples": [
+        "listen to music that represents me",
+        "music and emotional intelligence as identity search"
+      ]
+    },
+    {
+      "intent_name": "self_discovery_through_music_and_cultural_exchange",
+      "definition": "To explore and understand personal thoughts through music and cultural exchange.",
+      "examples": [
+        "listen to music that inspires me",
+        "music and cultural exchange as self-discovery"
+      ]
+    },
+    {
+      "intent_name": "cognitive_diversity_through_music_and_emotional_resilience",
+      "definition": "To explore and appreciate cognitive diversity through music and emotional resilience.",
+      "examples": [
+        "listen to diverse music",
+        "music and emotional resilience as cognitive diversity"
+      ]
+    }
+  ]
+}

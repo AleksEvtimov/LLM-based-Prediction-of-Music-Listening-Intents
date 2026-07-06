@@ -1,0 +1,94 @@
+{
+  "intents": [
+    {
+      "intent_name": "relaxation",
+      "intent_name_canon": "relaxation",
+      "definition": "Seeking calmness and tranquility through music.",
+      "examples": [
+        "listen to calming music",
+        "unwind with soothing sounds"
+      ]
+    },
+    {
+      "intent_name": "focus",
+      "intent_name_canon": "focus",
+      "definition": "Improving concentration and mental clarity through music.",
+      "examples": [
+        "listen to instrumental music",
+        "block distracting sounds"
+      ]
+    },
+    {
+      "intent_name": "motivation",
+      "intent_name_canon": "motivation",
+      "definition": "Boosting energy and enthusiasm through music.",
+      "examples": [
+        "listen to uplifting music",
+        "get pumped up"
+      ]
+    },
+    {
+      "intent_name": "nostalgia",
+      "intent_name_canon": "nostalgia",
+      "definition": "Revisiting fond memories through music.",
+      "examples": [
+        "listen to childhood favorites",
+        "hear old songs"
+      ]
+    },
+    {
+      "intent_name": "social",
+      "intent_name_canon": "social",
+      "definition": "Connecting with others through music.",
+      "examples": [
+        "listen to music with friends",
+        "share favorite songs"
+      ]
+    },
+    {
+      "intent_name": "emotional",
+      "intent_name_canon": "emotional",
+      "definition": "Expressing or regulating emotions through music.",
+      "examples": [
+        "listen to emotional songs",
+        "process feelings"
+      ]
+    },
+    {
+      "intent_name": "identity",
+      "intent_name_canon": "identity",
+      "definition": "Exploring personal identity through music.",
+      "examples": [
+        "listen to music that defines me",
+        "find music that resonates"
+      ]
+    },
+    {
+      "intent_name": "regulation",
+      "intent_name_canon": "regulation",
+      "definition": "Managing emotions or behaviors through music.",
+      "examples": [
+        "listen to calming music before bed",
+        "use music to calm down"
+      ]
+    },
+    {
+      "intent_name": "creativity",
+      "intent_name_canon": "creativity",
+      "definition": "Inspiring imagination and creativity through music.",
+      "examples": [
+        "listen to experimental music",
+        "find music that sparks ideas"
+      ]
+    },
+    {
+      "intent_name": "arousal",
+      "intent_name_canon": "arousal",
+      "definition": "Modulating excitement and energy through music.",
+      "examples": [
+        "listen to energetic music",
+        "get pumped up"
+      ]
+    }
+  ]
+}

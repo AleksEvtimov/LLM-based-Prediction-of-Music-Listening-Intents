@@ -1,0 +1,94 @@
+{
+  "intents": [
+    {
+      "intent_name": "Mood Boost",
+      "intent_name_canon": "mood boost",
+      "definition": "Seeking a boost in energy and happiness.",
+      "examples": [
+        "Upbeat music",
+        "Happy memories"
+      ]
+    },
+    {
+      "intent_name": "Focus Flow",
+      "intent_name_canon": "focus flow",
+      "definition": "Improving concentration and mental clarity.",
+      "examples": [
+        "Instrumental music",
+        "Nature sounds"
+      ]
+    },
+    {
+      "intent_name": "Relaxation",
+      "intent_name_canon": "relaxation",
+      "definition": "Reducing stress and promoting calmness.",
+      "examples": [
+        "Calming music",
+        "Nature sounds"
+      ]
+    },
+    {
+      "intent_name": "Nostalgia",
+      "intent_name_canon": "nostalgia",
+      "definition": "Evoking memories and emotions from the past.",
+      "examples": [
+        "Childhood songs",
+        "Classic hits"
+      ]
+    },
+    {
+      "intent_name": "Energy Surge",
+      "intent_name_canon": "energy surge",
+      "definition": "Increasing motivation and physical energy.",
+      "examples": [
+        "Upbeat dance tracks",
+        "Energizing playlists"
+      ]
+    },
+    {
+      "intent_name": "Mood Repair",
+      "intent_name_canon": "mood repair",
+      "definition": "Coping with negative emotions and improving mood.",
+      "examples": [
+        "Soothing music",
+        "Comforting melodies"
+      ]
+    },
+    {
+      "intent_name": "Social Connection",
+      "intent_name_canon": "social connection",
+      "definition": "Feeling connected to others through music.",
+      "examples": [
+        "Group playlists",
+        "Collaborative music projects"
+      ]
+    },
+    {
+      "intent_name": "Emotional Expression",
+      "intent_name_canon": "emotional expression",
+      "definition": "Exploring and expressing emotions through music.",
+      "examples": [
+        "Emotional lyrics",
+        "Vocal music"
+      ]
+    },
+    {
+      "intent_name": "Cognitive Stimulation",
+      "intent_name_canon": "cognitive stimulation",
+      "definition": "Improving mental agility and problem-solving.",
+      "examples": [
+        "Complex music",
+        "Musical puzzles"
+      ]
+    },
+    {
+      "intent_name": "Identity Exploration",
+      "intent_name_canon": "identity exploration",
+      "definition": "Discovering and expressing personal identity through music.",
+      "examples": [
+        "Personal playlists",
+        "Music discovery"
+      ]
+    }
+  ]
+}

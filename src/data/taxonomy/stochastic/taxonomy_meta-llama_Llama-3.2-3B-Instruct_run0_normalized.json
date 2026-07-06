@@ -1,0 +1,94 @@
+{
+  "intents": [
+    {
+      "intent_name": "Mood Boost",
+      "intent_name_canon": "mood boost",
+      "definition": "Seeking to improve one's mood or emotional state.",
+      "examples": [
+        "Upbeat music",
+        "Happy memories"
+      ]
+    },
+    {
+      "intent_name": "Focus Flow",
+      "intent_name_canon": "focus flow",
+      "definition": "Desire to concentrate and be fully engaged.",
+      "examples": [
+        "Instrumental music",
+        "Concentration exercises"
+      ]
+    },
+    {
+      "intent_name": "Relaxation Escape",
+      "intent_name_canon": "relaxation escape",
+      "definition": "Seeking to unwind and reduce stress.",
+      "examples": [
+        "Calming music",
+        "Nature sounds"
+      ]
+    },
+    {
+      "intent_name": "Memory Recall",
+      "intent_name_canon": "memory recall",
+      "definition": "Desire to reminisce or reflect on past experiences.",
+      "examples": [
+        "Nostalgic songs",
+        "Childhood memories"
+      ]
+    },
+    {
+      "intent_name": "Social Connection",
+      "intent_name_canon": "social connection",
+      "definition": "Seeking to connect with others through music.",
+      "examples": [
+        "Group playlists",
+        "Music with friends"
+      ]
+    },
+    {
+      "intent_name": "Emotional Validation",
+      "intent_name_canon": "emotional validation",
+      "definition": "Seeking to acknowledge and validate emotions.",
+      "examples": [
+        "Empowering lyrics",
+        "Soothing melodies"
+      ]
+    },
+    {
+      "intent_name": "Energy Boost",
+      "intent_name_canon": "energy boost",
+      "definition": "Desire to increase energy and motivation.",
+      "examples": [
+        "Upbeat playlists",
+        "Energizing music"
+      ]
+    },
+    {
+      "intent_name": "Identity Expression",
+      "intent_name_canon": "identity expression",
+      "definition": "Seeking to express or explore personal identity.",
+      "examples": [
+        "Artistic music",
+        "Experimental sounds"
+      ]
+    },
+    {
+      "intent_name": "Cognitive Stimulation",
+      "intent_name_canon": "cognitive stimulation",
+      "definition": "Desire to challenge or engage cognitive abilities.",
+      "examples": [
+        "Complex music",
+        "Brain teasers"
+      ]
+    },
+    {
+      "intent_name": "Mood Repair",
+      "intent_name_canon": "mood repair",
+      "definition": "Seeking to repair or improve a current emotional state.",
+      "examples": [
+        "Comforting music",
+        "Calming melodies"
+      ]
+    }
+  ]
+}
